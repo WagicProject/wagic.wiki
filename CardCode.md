@@ -21,10 +21,10 @@ For example: Having a file *_Res/sets/MYSet/*cards.dat** will automatically crea
 
 So what does this *cards.dat file look like? Well, you can open one of those with any text editor (Notepad, for example), and you'll see that it is a list of:
 
-<pre>
-[(content)
-[/card](card])
-</pre>
+```
+[card]  (content)
+[/card]
+```
 
 So what can be put in contents?
 
@@ -49,7 +49,10 @@ Contents is a list of keys and values spearated by a "=" sign. the keys can be t
 
 **Description:** name denotes the name of the card
 
-**Example:** name=Grizzly Bears
+**Example:** 
+```
+name=Grizzly Bears
+```
 
 **Further information:** The engine currently adds names to the list of types, to make cards like "Plague Rats" work. This shouldn't affect anything else, but if you're giving a card a name that is also a type (for example, naming a card "Goblin"), we advise thorough testing.
 
@@ -57,7 +60,10 @@ Contents is a list of keys and values spearated by a "=" sign. the keys can be t
 
 **Description:** primitive tells the engine to read all information for that card from a list of "primitives", which already contains an entry of this name.
 
-**Example:** primitive=Grizzly Bears
+**Example:** 
+```
+primitive=Grizzly Bears
+```
 
 **Usage:** The idea of this feature is to allow you to add "reprints" of cards into your set very easily. For example, if you want to add a reprint of "Royal Assassin" to your set, you only have to specify its id, its rarity, and the line "primitive=Royal Assassin". Since Royal Assassin has already been coded (and inlcuded in the primitives file), all other data for the card will be taken from there.
 
@@ -68,7 +74,10 @@ This also means that you don't need to update your set when wechange the coding 
 
 **Description:** gives a hint on the quality of the code of the card, how well the card respects the actual rules printed on it
 
-**Example:** grade=Borderline
+**Example:** 
+```
+grade=Borderline
+```
 
 **Usage:** Currently 5 values are accepted for the grade: **Supported, Borderline, Unofficial, Crappy, Unsupported, Dangerous**. When this line is not specified, the default grade is "Supported".
 Here are the meanings of these values:
@@ -87,11 +96,14 @@ Note: it is possible to assign a grade to an entire primitive file by setting th
 
 # id
 
-*Description:* id is a _unique integer_ identifying the card. This id cannot be the same as any other id used in this set or in any other set.
+**Description:** id is a _unique integer_ identifying the card. This id cannot be the same as any other id used in this set or in any other set.
 
-*Example:* id=174908
+**Example:**
+```
+id=174908
+```
 
-*Usage:* To keep ids unique, it's best (for Magic cards) to use the id referenced at the Gatherer site. For example:
+**Usage:** To keep ids unique, it's best (for Magic cards) to use the id referenced at the Gatherer site. For example:
 http://ww2.wizards.com/gatherer/CardDetails.aspx?&id=49  (Bad Moon alpha), the id is 49, as you can see from the number at the end of the URL.
 
 For your own sets, try to choose an id range that no other sets use. Official sets use ids between 1 and about 250,000, so for your own sets, we suggest using values between 1,000,000 (one million) and 2,000,000,000 (two billion).
@@ -104,17 +116,17 @@ Thumbnails must have a size of 45x64 pixels, and pictures must be 200x285.
 
 # rarity
 
-*Description:* rarity denotes the probability of a card to be found in a booster pack. Valid values are _C, U, R, M, L, T_ and respectively mean Common, Uncommon, Rare, Mythic Rare, Land, Token.
+**Description:** rarity denotes the probability of a card to be found in a booster pack. Valid values are _C, U, R, M, L, T_ and respectively mean Common, Uncommon, Rare, Mythic Rare, Land, Token.
 
-*Example:* rarity=U _(for an Uncommon card)_
+**Example:** `rarity=U` _(for an Uncommon card)_
 
-*Notes:* Currently, a booster pack will have 1 card with rarity L, 10 cards with rarity C, 3 cards with rarity U, one card with rarity R (which has a 1/8 chance to be of of rarity M instead), and no cards of rarity T.
+**Notes:** Currently, a booster pack will have 1 card with rarity L, 10 cards with rarity C, 3 cards with rarity U, one card with rarity R (which has a 1/8 chance to be of of rarity M instead), and no cards of rarity T.
 
 The "T" rarity can be used to create tokens with complex rules (see below).
 
 # mana
 
-*Description:* mana denotes the cost needed to play the card from the hand. Each part of the cost is enclosed in braces {}. Valid values are _{W}, {U}, {B}, {R},_ and _{G}_ (meaning (W)hite, bl(U)e, (B)lack, (R)ed, and (G)reen respectively), and also integers like _{3}, {16},_ or _{0}_, which denote costs that can be paid with mana of any color.
+**Description:** mana denotes the cost needed to play the card from the hand. Each part of the cost is enclosed in braces {}. Valid values are _{W}, {U}, {B}, {R},_ and _{G}_ (meaning (W)hite, bl(U)e, (B)lack, (R)ed, and (G)reen respectively), and also integers like _{3}, {16},_ or _{0}_, which denote costs that can be paid with mana of any color.
 
 To represent _hybrid mana_, you put two mana symbols inside the same braces.
 
@@ -128,13 +140,13 @@ Additional valid values:
 - {X} or {X}{X} _(now 2 {X} are possible! (Card example:Decree of Justice))_
 - {l2e} _(Exiles the top card of you library )_
 
-*Examples:*
+**Examples:**
 - mana={W}{R}{R}   _(one white and two red mana)_
 - mana={3}{G}    _(1 green mana, and 3 mana of any color)_
 - mana={U}{WB}   _(1 blue mana, and one mana which can be either white or black)_
 - mana={2R}{2R}{2R}   _(3 red mana, but each one of those could also be paid by 2 mana of any other colors)_
 
-*Limitation:* While it is possible in kicker costs (see [[#kicker (cost)|kicker (cost)]](card]) for these), alternate costs, buyback or flashback costs, it is currently not possible to specify any additional or alternative costs (like sacrificing or tapping cards) in the mana= line. Some kinds of additional costs can be snuck in by other means, see [cost|cost of activated abilities]]([#auto).
+**Limitation:** While it is possible in kicker costs (see [[#kicker (cost)|kicker (cost)]](card]) for these), alternate costs, buyback or flashback costs, it is currently not possible to specify any additional or alternative costs (like sacrificing or tapping cards) in the mana= line. Some kinds of additional costs can be snuck in by other means, see [cost|cost of activated abilities]]([#auto).
 
 # kicker (cost)
 
@@ -173,46 +185,55 @@ auto=life:1 controller
 
 **Description:** color denotes the color of the card. Usually colors get determined automatically from the [cost, but some cards have special rules which determine their color(s). For these, the color key is provided. Valid values are _white, blue, black, red, green, artifact_
 
-*Example:* color=red
+**Example:** 
+```
+color=red
+```
 
-*Limitation:* You can only set one color this way. It is not possible to specify several different colors.
+**Limitation:** You can only set one color this way. It is not possible to specify several different colors.
 
 # type
 
-*Description:* type denotes the type(s) and supertype(s) of the card, space separated. Although anything's fine in there, most used values are: _Sorcery, Instant, Creature, Artifact, Artifact Creature, Enchantment, Land_. These can be prefixed by the following: "Legendary", "Snow", "Basic",...
+**Description:** type denotes the type(s) and supertype(s) of the card, space separated. Although anything's fine in there, most used values are: _Sorcery, Instant, Creature, Artifact, Artifact Creature, Enchantment, Land_. These can be prefixed by the following: "Legendary", "Snow", "Basic",...
 
-*Examples:* 
-- type=Enchantment
-- type=Legendary Creature
-- type=Basic Land
+**Examples:**
+- `type=Enchantment`
+- `type=Legendary Creature`
+- `type=Basic Land`
 
-*Limitations:*
+**Limitations:**
 - While you can specify types and subtypes on two separate lines, <font color='green'>the engine currently treats only a few specific hardcoded values as "types" or "supertypes", the rest is treated as subtypes</font>.
 
 # subtype
 
-*Description:* subtype denotes all subtypes of the card, separated from each other by a space character.
+**Description:** subtype denotes all subtypes of the card, separated from each other by a space character.
 
-*Examples:*
-- subtype=goblin
-- subtype=human wizard ally
-- subtype=aura
+**Examples:**
+- `subtype=goblin`
+- `subtype=human wizard ally`
+- `subtype=aura`
 
-*Usage:* Just as [[#type|type]]([#mana|mana]])s, you can specify a list of several subtypes.
+**Usage:** Just as [[#type|type]]([#mana|mana]])s, you can specify a list of several subtypes.
 
 # power
 
 **Description:** power is an integer describing the power of the card. It is used for creatures only.
 
-**Example:** power=5
+**Example:** 
+```
+power=5
+```
 
 **Usage:** Some cards have a power of "  `**` ", or "  `**` +1". In this case, specify the value that the term would have if the "  `**` " was a zero - e.g. "power=0" and "power=1" for the two examples above. The functionality of the "  `**` " can be coded by a later [rule.
 
 # toughness
 
-*Description:* toughness is an integer describing the toughness of the card. It is used for creatures only.
+**Description:** toughness is an integer describing the toughness of the card. It is used for creatures only.
 
-*Example:* toughness=5
+**Example:** 
+```
+toughness=5
+```
 
 *Usage:* Some cards have a toughness of "  ``* ", or "  `*` +1". In this case, specify the value that the term would have if the "  `*` " was a zero - e.g. "toughness=0" and "toughness=1" for the two examples above. The functionality of the "  `*` " can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
 
@@ -220,7 +241,10 @@ auto=life:1 controller
 
 **Description:** text is a text describing the effects of the card.
 
-**Example:** text=Flying. First Strike. Whenever this creature attacks, draw a card.
+**Example:** 
+```
+text=Flying. First Strike. Whenever this creature attacks, draw a card.
+```
 
 # abilities
 
