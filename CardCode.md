@@ -131,20 +131,20 @@ The "T" rarity can be used to create tokens with complex rules (see below).
 To represent _hybrid mana_, you put two mana symbols inside the same braces.
 
 Additional valid values:
-- {D} _(Discarding a random card)_
-- {E}/{E(target|zone)} _(Exiles something)_
-- {H}/{H(target|zone)} _(Returns something to your hand)_
-- {L} _(life loss)_
-- {M} _(Puts a card from the top of you library)_
-- {s2l} _(put   * target|whereever  *  on top of your library)_
-- {X} or {X}{X} _(now 2 {X} are possible! (Card example:Decree of Justice))_
-- {l2e} _(Exiles the top card of you library )_
+- `{D}` _(Discarding a random card)_
+- `{E}/{E(target|zone)}` _(Exiles something)_
+- `{H}/{H(target|zone)}` _(Returns something to your hand)_
+- `{L}` _(life loss)_
+- `{M}` _(Puts a card from the top of you library)_
+- `{s2l}` _(put   * target|whereever  *  on top of your library)_
+- `{X}` or `{X}{X}` _(now 2 {X} are possible! (Card example:Decree of Justice))_
+- `{l2e}` _(Exiles the top card of you library )_
 
 **Examples:**
-- mana={W}{R}{R}   _(one white and two red mana)_
-- mana={3}{G}    _(1 green mana, and 3 mana of any color)_
-- mana={U}{WB}   _(1 blue mana, and one mana which can be either white or black)_
-- mana={2R}{2R}{2R}   _(3 red mana, but each one of those could also be paid by 2 mana of any other colors)_
+- `mana={W}{R}{R}`   _(one white and two red mana)_
+- `mana={3}{G}`    _(1 green mana, and 3 mana of any color)_
+- `mana={U}{WB}`   _(1 blue mana, and one mana which can be either white or black)_
+- `mana={2R}{2R}{2R}`   _(3 red mana, but each one of those could also be paid by 2 mana of any other colors)_
 
 **Limitation:** While it is possible in kicker costs (see [[#kicker (cost)|kicker (cost)]](card]) for these), alternate costs, buyback or flashback costs, it is currently not possible to specify any additional or alternative costs (like sacrificing or tapping cards) in the mana= line. Some kinds of additional costs can be snuck in by other means, see [cost|cost of activated abilities]]([#auto).
 
@@ -224,7 +224,7 @@ color=red
 power=5
 ```
 
-**Usage:** Some cards have a power of "  `**` ", or "  `**` +1". In this case, specify the value that the term would have if the "  `**` " was a zero - e.g. "power=0" and "power=1" for the two examples above. The functionality of the "  `**` " can be coded by a later [rule.
+**Usage:** Some cards have a power of `*`, or "  `*+1`. In this case, specify the value that the term would have if the `*` was a zero - e.g. `power=0` and `power=1` for the two examples above. The functionality of the "  `*` can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
 
 # toughness
 
@@ -235,7 +235,7 @@ power=5
 toughness=5
 ```
 
-*Usage:* Some cards have a toughness of "  ``* ", or "  `*` +1". In this case, specify the value that the term would have if the "  `*` " was a zero - e.g. "toughness=0" and "toughness=1" for the two examples above. The functionality of the "  `*` " can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
+*Usage:* Some cards have a toughness of `*`, or "  `* + 1`. In this case, specify the value that the term would have if the `*` was a zero - e.g. "toughness=0" and "toughness=1" for the two examples above. The functionality of the `*` can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
 
 # text
 
@@ -361,15 +361,16 @@ Valid keywords for target_type are:
 
 Adding a "s" to a target means "1 target or more". Otherwise, it is 1 target. Note: This may not work as expected, depending on the effect applied to the targets. (??)
 
-*Examples:*
-|| creature || _(targets one creature)_ ||
-|| goblin,player || _(targets one goblin OR one player)_ ||
-|| wall,land,cat || _(targets one wall or land or cat)_ ||
-||  `*`  || _(targets one card of any type)_ ||
-|| elfs || _(targets one or more elves - note that the parser doesn't understand irregular plurals, so "elves" would not work)_ ||
-|| `*`s || _(targets one or more carda of any type) (??)_  ||
+**Examples:**
 
-*Limitations:* Although you can use "player" as a target, you cannot specify anything about this player. For example, you cannot specify "opponent" (which would be useful for rules like "Whenever this card deals damage to an opponent ...").
+| creature | _(targets one creature)_ |
+| goblin,player | _(targets one goblin OR one player)_ |
+| wall,land,cat | _(targets one wall or land or cat)_ |
+| `*`  | _(targets one card of any type)_ |
+| elfs | _(targets one or more elves - note that the parser doesn't understand irregular plurals, so "elves" would not work)_ |
+| `*`s | _(targets one or more carda of any type) (??)_  |
+
+**Limitations:** Although you can use `player` as a target, you cannot specify anything about this player. For example, you cannot specify `opponent` (which would be useful for rules like "Whenever this card deals damage to an opponent ...").
 
 ## target restrictions
 
@@ -394,22 +395,22 @@ A target can be followed by a string inside brackets (*[]([#subtype|subtype]])*)
 </font>
 
 
-Keywords inside brackets can be prefixed by a minus (**-**) sign that means "not". For example, -tapped means "not tapped", i.e. untapped.
+Keywords inside brackets can be prefixed by a minus (**-**) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped.
 
 Keywords inside brackets are separated by a semicolon (**;**). Currently, the relation between these restrictions is "or" if there is no minus sign inside the brackets and if the restrictions are of the same kind (for example, both are colors, or both are abilities), and "and" otherwise. (??) This has led to confusion and will probably change in the future.
 
-Each of the three keywords "power", "toughness", and "manacost", can be followed by one of three comparison operators: *=* (equal to), *<=* (less than or equal), *<=* (greater than or equal); and then by an integer, to which the value will be compared.
+Each of the three keywords "power", "toughness", and "manacost", can be followed by one of three comparison operators: `=` (equal to), `<=` (less than or equal), `<=` (greater than or equal); and then by an integer, to which the value will be compared.
 
 **Examples:**
-|| creature[|| _(targets one blue creature)_ ||
-|| artifact[-tapped](blue]) || *(targets one untapped artifact)* ||
-|| creature[|| _(targets one creature that is not black AND is not an artifact)_ ||
-|| creature[elf;warrior](-black;-artifact]) || *(targets one creature that is an elf OR a warrior OR both)* ||
-|| cleric[|| _(targets one cleric whose toughness is 4 or less)_ ||
-|| aura[manacost>=3](toughness<=4]) || *(targets one aura which has a converted manacost of 3 or more)* ||
-|| creature[|| _(targets a creature which was a put into the determined zone this turn)_ ||
+| `creature[blue]` | _(targets one blue creature)_ |
+| `artifact[-tapped]` | *(targets one untapped artifact)* |
+| `creature[-black;-artifact]` | _(targets one creature that is not black AND is not an artifact)_ |
+| `creature[elf;warrior]` | *(targets one creature that is an elf OR a warrior OR both)* |
+| `cleric[toughness<=4]` | _(targets one cleric whose toughness is 4 or less)_ |
+| `aura[manacost>=3]` | *(targets one aura which has a converted manacost of 3 or more)* |
+| `creature[fresh]` | _(targets a creature which was a put into the determined zone this turn)_ |
 
-*Limitations:* Target resrictions are currently not available for targets using the keywords _player_, _this_ or _mytgt_. So, unfortunately, it is not yet possible to code cards with rules like "When this card attacks ...", because _aslongas(this[attacking](fresh]))_ cannot be parsed.
+**Limitations:** Target resrictions are currently not available for targets using the keywords `player`, `this` or `mytgt`. So, unfortunately, it is not yet possible to code cards with rules like "When this card attacks ...", because `aslongas(this[attacking;fresh])_` cannot be parsed.
 
 ## target zones
 
@@ -417,9 +418,9 @@ You can limit the targeting of your card to specific zones. The following zones 
 
 *battlefield, graveyard, library, hand, stack, exile,   `**` *
 
-The asterisk ( `**` ) means "all zones". You can also use the term "inplay" synonymous for "battlefield", and "removedfromgame" synonymous for "exile".
+The asterisk ( `*` ) means "all zones". You can also use the term `inplay` synonymous for `battlefield`, and `removedfromgame` synonymous for `exile`.
 
-The default value for zones is "inplay".
+The default value for zones is `inplay`.
 
 "Battlefield" encompasses the whole battlefield, "graveyard" encompasses all graveyards, "library" encompasses all libraries, etc. This is often not desired, so you can limit the zone further by preceding its name with one of the following terms:
 
@@ -449,14 +450,16 @@ These prefixes are always seen from the perspective of the player who controls t
 ## example targets
 
 All this sounds pretty complex, but it's not. Let's see some working examples:
-|| creature || *(any creature in play)* ||
-|| artifact,enchantment || *(any artifact or enchantment in play)* ||
-||  `**` {{{|}}}graveyard || *(any card in any graveyard)* ||
-|| creature,player || *(any creature or player in play)* ||
-|| mountains || *(one or more mountains in play)* ||
-|| artifact,enchantment{{{|}}}mygraveyard || *(any artifact or enchantment in your graveyard)* ||
-|| creature[|| _(any non black, non artifact creature in play (that's what actually used for Terror)_ ||
-||  `*` {{{|}}}stack || _(any spell on the stack)_ ||
+| Keyword | Meaning |
+|--------|---------|
+| `creature` | *(any creature in play)* |
+| `artifact,enchantment` | *(any artifact or enchantment in play)* |
+|  `*|graveyard` | *(any card in any graveyard)* |
+| `creature,player` | *(any creature or player in play)* |
+| `mountains` | *(one or more mountains in play)* |
+| `artifact,enchantment|mygraveyard` | *(any artifact or enchantment in your graveyard)* |
+| `creature[-black;-artifact]` | _(any non black, non artifact creature in play (that's what actually used for Terror)_ |
+|  `*|stack` | _(any spell on the stack)_ |
 
 If you cannot describe the target with the available keywords, then you're doomed, you cannot add the card to the game without coding.
 
