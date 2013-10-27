@@ -1,1 +1,1 @@
-Welcome to the wagic wiki!
+[[CardCode]]
