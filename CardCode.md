@@ -126,7 +126,7 @@ The "T" rarity can be used to create tokens with complex rules (see below).
 
 # mana
 
-**Description:** mana denotes the cost needed to play the card from the hand. Each part of the cost is enclosed in braces {}. Valid values are _{W}, {U}, {B}, {R},_ and _{G}_ (meaning (W)hite, bl(U)e, (B)lack, (R)ed, and (G)reen respectively), and also integers like _{3}, {16},_ or _{0}_, which denote costs that can be paid with mana of any color.
+**Description:** mana denotes the cost needed to play the card from the hand. Each part of the cost is enclosed in braces {}. Valid values are `{W}`, `{U}`, `{B}`, `{R}`, and `{G}` (meaning (W)hite, bl(U)e, (B)lack, (R)ed, and (G)reen respectively), and also integers like `{3}`, `{16}`, or `{0}`, which denote costs that can be paid with mana of any color.
 
 To represent _hybrid mana_, you put two mana symbols inside the same braces.
 
@@ -152,7 +152,7 @@ Additional valid values:
 
 **Description:** kicker denotes an additional cost that may be paid when playing the card. It uses the same format as [cost|cost of activated abilities]]([#auto). You can specify effects for a card which apply only if its kicker cost was paid (see [(condition)|kicker (condition)]]([#kicker) for these).
 
-**Example:** A card that gives you 1 life if you pay its normal cost of {W}, but an additional 4 life if you pay an additional cost of {1}{W}, could be coded like this:
+**Example:** A card that gives you 1 life if you pay its normal cost of `{W}`, but an additional 4 life if you pay an additional cost of `{1}{W}`, could be coded like this:
 
 <pre>
 mana={W}
@@ -173,7 +173,7 @@ auto=kicker life:4 controller
 
 **Description:** buyback denotes an alternate cost that may be paid when playing the card. It uses the same format as [cost|cost of activated abilities]]([#auto). If the buyback cost was paid, the card will go back to your hand instead of going to the graveyard once it resolves. Therefore buyback only makes sense for sorceries and instants. Note that buyback is an additional cost in MTG, but is described as an alternate cost in Wagic. So you need to include the original mana cost as well
 
-**Example:** A card that gives you 1 life if you pay its normal cost of {W}, but goes back to your hand if you pay an additional cost of {1}{W}, could be coded like this:
+**Example:** A card that gives you 1 life if you pay its normal cost of `{W}`, but goes back to your hand if you pay an additional cost of `{1}{W}`, could be coded like this:
 
 <pre>
 mana={W}
@@ -194,7 +194,7 @@ color=red
 
 # type
 
-**Description:** type denotes the type(s) and supertype(s) of the card, space separated. Although anything's fine in there, most used values are: _Sorcery, Instant, Creature, Artifact, Artifact Creature, Enchantment, Land_. These can be prefixed by the following: "Legendary", "Snow", "Basic",...
+**Description:** type denotes the type(s) and supertype(s) of the card, space separated. Although anything's fine in there, most used values are: `Sorcery`, `Instant`, `Creature`, `Artifact`, `Artifact Creature`, `Enchantment`, `Land`. These can be prefixed by the following: `Legendary`, `Snow`, `Basic`,...
 
 **Examples:**
 - `type=Enchantment`
@@ -235,7 +235,7 @@ power=5
 toughness=5
 ```
 
-*Usage:* Some cards have a toughness of `*`, or "  `* + 1`. In this case, specify the value that the term would have if the `*` was a zero - e.g. "toughness=0" and "toughness=1" for the two examples above. The functionality of the `*` can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
+*Usage:* Some cards have a toughness of `*`, or "  `* + 1`. In this case, specify the value that the term would have if the `*` was a zero - e.g. `toughness=0` and `toughness=1` for the two examples above. The functionality of the `*` can be coded by a later [[#auto|auto]]([#auto|auto]]) rule.
 
 # text
 
@@ -328,7 +328,10 @@ The following abilities are supported:
 
 Note that despite being supported, some of the abilities don't work like you would expect them to, due to some limitations in the engine.
 
-**Example:** abilities=flying,first strike,shadow
+**Example:** 
+```
+abilities=flying,first strike,shadow
+```
 
 ## deprecated abilities
 
@@ -354,52 +357,53 @@ target=target_type_1[s]([#auto|auto]])[## target types
 
 Valid keywords for target_type are:
 - any word that can be found in the [[#type|type]](,target_type_2[s]][|zone1[,zone2]]) or [key of any card
-- player (meaning "a player")
+- `player` (meaning "a player")
 - the   `*`  symbol (asterisk), meaning "a card of any type"
-- this (meaning: the one card that has this rule)
-- mytgt (meaning: the target of the card that has this rule. Mytgt uses a very broad definition of "target". For example, an aura can always use mytgt to reference the permanent it enchants as "mytgt", even though - according to the rules - it isn't technically targeting it anymore.)
+- `this` (meaning: the one card that has this rule)
+- `mytgt` (meaning: the target of the card that has this rule. Mytgt uses a very broad definition of "target". For example, an aura can always use mytgt to reference the permanent it enchants as "mytgt", even though - according to the rules - it isn't technically targeting it anymore.)
 
 Adding a "s" to a target means "1 target or more". Otherwise, it is 1 target. Note: This may not work as expected, depending on the effect applied to the targets. (??)
 
 **Examples:**
 
-| creature | _(targets one creature)_ |
-| goblin,player | _(targets one goblin OR one player)_ |
-| wall,land,cat | _(targets one wall or land or cat)_ |
-| `*`  | _(targets one card of any type)_ |
-| elfs | _(targets one or more elves - note that the parser doesn't understand irregular plurals, so "elves" would not work)_ |
-| `*`s | _(targets one or more carda of any type) (??)_  |
+| Keyword | Meaning |
+|---------|---------|
+| `creature` | _targets one creature_ |
+| `goblin,player` | _targets one goblin OR one player_ |
+| `wall,land,cat` | _targets one wall or land or cat_ |
+| `*`  | _targets one card of any type_ |
+| `elfs` | _targets one or more elves - note that the parser doesn't understand irregular plurals, so "elves" would not work_ |
+| `*s` | _targets one or more carda of any type (??)_  |
 
 **Limitations:** Although you can use `player` as a target, you cannot specify anything about this player. For example, you cannot specify `opponent` (which would be useful for rules like "Whenever this card deals damage to an opponent ...").
 
 ## target restrictions
 
 A target can be followed by a string inside brackets (*[]([#subtype|subtype]])*) to give more specific information on it. Keywords allowed inside the brackets are:
-- *attacking*
-- *blocking*
-- *tapped*
+- `attacking`
+- `blocking`
+- `tapped`
 - one or more [(_white, blue, black, red, green, artifact_)
 - one or more [[#abilities|abilities]]([#color|colors]]), such as *flying*.
-- *power*, *toughness*, and/or *manacost*
-- *gear* - looks if a card is equipped [!=0) effect"]("this(gear) or how many artifacts are on a card [effect"]("thisforeach(equip))
-- *fresh* - [donates a card that was placed into the determined zone this turn. [fesh](fresh]|zone) works for the zones "battlefield and "graveyard".
-- *multicolor* denotes multicolored target
-- *leveler* -checks if the card is a level up card
-- *enchanted* -checks if the card is enchanted
+- `power`, `toughness`, and/or `manacost`
+- `gear` - looks if a card is equipped [!=0) effect"]("this(gear) or how many artifacts are on a card [effect"]("thisforeach(equip))
+- `fresh` - [donates a card that was placed into the determined zone this turn. [fesh](fresh]|zone) works for the zones "battlefield and "graveyard".
+- `multicolor` denotes multicolored target
+- `leveler` -checks if the card is a level up card
+- `enchanted` -checks if the card is enchanted
 - the following checks if both the colors are present on the target -
-- *blackandgreen*
-- *blackandwhite*
-- *redandblue*
-- *blueandgreen*
-- *redandwhite*
-</font>
+- `blackandgreen`
+- `blackandwhite`
+- `redandblue`
+- `blueandgreen`
+- `redandwhite`
 
 
 Keywords inside brackets can be prefixed by a minus (**-**) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped.
 
 Keywords inside brackets are separated by a semicolon (**;**). Currently, the relation between these restrictions is "or" if there is no minus sign inside the brackets and if the restrictions are of the same kind (for example, both are colors, or both are abilities), and "and" otherwise. (??) This has led to confusion and will probably change in the future.
 
-Each of the three keywords "power", "toughness", and "manacost", can be followed by one of three comparison operators: `=` (equal to), `<=` (less than or equal), `<=` (greater than or equal); and then by an integer, to which the value will be compared.
+Each of the three keywords `power`, `toughness`, and `manacost`, can be followed by one of three comparison operators: `=` (equal to), `<=` (less than or equal), `<=` (greater than or equal); and then by an integer, to which the value will be compared.
 
 **Examples:**
 
@@ -419,36 +423,36 @@ Each of the three keywords "power", "toughness", and "manacost", can be followed
 
 You can limit the targeting of your card to specific zones. The following zones are available:
 
-*battlefield, graveyard, library, hand, stack, exile,   `**` *
+`battlefield`, `graveyard`, `library`, `hand`, `stack`, `exile`,   `*`
 
 The asterisk ( `*` ) means "all zones". You can also use the term `inplay` synonymous for `battlefield`, and `removedfromgame` synonymous for `exile`.
 
 The default value for zones is `inplay`.
 
-"Battlefield" encompasses the whole battlefield, "graveyard" encompasses all graveyards, "library" encompasses all libraries, etc. This is often not desired, so you can limit the zone further by preceding its name with one of the following terms:
+`Battlefield` encompasses the whole battlefield, `graveyard` encompasses all graveyards, `library` encompasses all libraries, etc. This is often not desired, so you can limit the zone further by preceding its name with one of the following terms:
 
-*my, opponent, owner, targetcontroller, targetowner*
+`my`, `opponent`, `owner`, `targetcontroller`, `targetowner`
 
-The prefix and the zone name form a single word, e.g. "mybattlefield" (for: anything on the battlefield under my control) or "opponentgraveyard".
+The prefix and the zone name form a single word, e.g. `mybattlefield` (for: anything on the battlefield under my control) or `opponentgraveyard`.
 
 These prefixes are always seen from the perspective of the player who controls the card that uses them in its code. Let's say I'm playing against "Sheila", and I control a creature called "Painter", which lets me target a graveyard and change the color of all cards inside to green. The following table shows which graveyard would be affected by this ability, depending on the prefix used before "graveyard":
 
 <table>
   <tr><td>Prefix</td><td>Meaning</td><td>"Painter" affects ...</td></tr>
   <tr><td>(none)</td><td>*(the whole zone)*</td><td>... all graveyards of all players</td></tr>
-  <tr><td>my</td><td>*(zone/cards controlled by the controller of the targeting card)*</td><td>... my graveyard, because I'm controlling Painter</td></tr>
-  <tr><td>opponent</td><td>*(zone/cards controlled by the opponent of the targeting card's controller)*</td><td>... Sheila's graveyard, because she's the opponent of Painter</td></tr>
-  <tr><td>owner</td><td>*(zone/cards controlled by the owner of the targeting card)*</td><td>... usually my graveyard, assuming that Painter was originally part of my deck. If Painter was originally part of Sheila's deck, and I merely took control of it during play, then Sheila is Painter's owner, and her graveyard would be targeted.</td></tr>
-  <tr><td>targetcontroller</td><td>*(zone/cards controlled by the controller of the targeted card)*</td><td>If target is a player, targetcontroller will be that player. If target is a card, targetcontroller will be that card's controller</td></tr>
-  <tr><td>targetowner</td><td>*(zone/cards controlled by the owner of the targeted card)*</td><td>If target is a player, targetcontroller will be that player. If target is a card, targetcontroller will be that card's owner</td></tr>
+  <tr><td>`my`</td><td>*(zone/cards controlled by the controller of the targeting card)*</td><td>... my graveyard, because I'm controlling Painter</td></tr>
+  <tr><td>`opponent`</td><td>*(zone/cards controlled by the opponent of the targeting card's controller)*</td><td>... Sheila's graveyard, because she's the opponent of Painter</td></tr>
+  <tr><td>`owner`</td><td>*(zone/cards controlled by the owner of the targeting card)*</td><td>... usually my graveyard, assuming that Painter was originally part of my deck. If Painter was originally part of Sheila's deck, and I merely took control of it during play, then Sheila is Painter's owner, and her graveyard would be targeted.</td></tr>
+  <tr><td>`targetcontroller`</td><td>*(zone/cards controlled by the controller of the targeted card)*</td><td>If target is a player, targetcontroller will be that player. If target is a card, targetcontroller will be that card's controller</td></tr>
+  <tr><td>`targetowner`</td><td>*(zone/cards controlled by the owner of the targeted card)*</td><td>If target is a player, targetcontroller will be that player. If target is a card, targetcontroller will be that card's owner</td></tr>
 </table>
 
 **Limitations:**
 - Anything that allows a player to look into a library will cause the library to be shuffled after the effect has resolved.
 
-- Some zones are not supported by the interface (although the engine can handle them). For example, the "exile" zone cannot be displayed at all, although the engine can address it and move cards to it.
+- Some zones are not supported by the interface (although the engine can handle them). For example, the `exile` zone cannot be displayed at all, although the engine can address it and move cards to it.
 
-- "mybattlefield" really means "the zone formed by all permanents on the battlefield which I control". It does *not* mean "my half of the duel screen". This is important for auras cast on opponent creatures: these are displayed in their opponent's half of the screen, but nevertheless belong to their controller's *battlefield*.
+- `mybattlefield` really means "the zone formed by all permanents on the battlefield which I control". It does *not* mean "my half of the duel screen". This is important for auras cast on opponent creatures: these are displayed in their opponent's half of the screen, but nevertheless belong to their controller's `battlefield`.
 
 ## example targets
 
@@ -503,31 +507,31 @@ For most effects, cost is an optional parameter. If an auto rule has no cost, th
 If an auto rule has a cost, then this denotes an activated ability of this card. In an auto rule, cost may contain any of the following elements:
 
 - any kind and number of mana costs, specified with the same syntax as for [keys
-- one {T} symbol, for "tap this permanent", or {T([[#target|target]]([#mana|mana]]))}, where target is anything that could be represented in a [key.
+- one `{T}` symbol, for "tap this permanent", or {T([[#target|target]]([#mana|mana]]))}, where target is anything that could be represented in a [key.
 - one sacrifice, which can be specified either as {S} (for "sacrifice this permanent"), or {S([[#target|target]]([#target|target]]))}, where target is anything that could be represented in a [key.
-- {E}/{E(target|zone)} _(Exiles something as additional casting/activation cost)_
-- {H}/{H(target|zone)} _(Returns something to your hand as additional casting/activation cost)_
-- {L} _(life loss as additional casting/activation cost)_
-- {D} _(Discarding a random card as additional casting/activation cost)_
-- {M} _(Puts a card from the top of you library as additional casting/activation cost)_
-- {N} _(cost of returning an unblocked attacker to your hand)_
-- {discard(target|zone)} _targeted discard cost
+- `{E}/{E(target|zone)}` _(Exiles something as additional casting/activation cost)_
+- `{H}/{H(target|zone)}` _(Returns something to your hand as additional casting/activation cost)_
+- `{L}` _(life loss as additional casting/activation cost)_
+- `{D}` _(Discarding a random card as additional casting/activation cost)_
+- `{M}` _(Puts a card from the top of you library as additional casting/activation cost)_
+- `{N}` _(cost of returning an unblocked attacker to your hand)_
+- `{discard(target|zone)}` _targeted discard cost
 Note: 
-You have to type in one {L} for each single point of life to pay for the autoline's activation (see "Examples"). The same is true for {D} and {M}.
+You have to type in one `{L}` for each single point of life to pay for the autoline's activation (see "Examples"). The same is true for `{D}` and `{M}`.
 
-- {s2l} _(put   * target|whereever  *  on top of your library as additional casting/activation cost)_
-- {l2e} _(Exiles the top card of you library as additional casting/activation cost.Card example:Arc-Slogger)_
+- `{s2l}` _(put   * target|whereever  *  on top of your library as additional casting/activation cost)_
+- `{l2e}` _(Exiles the top card of you library as additional casting/activation cost.Card example:Arc-Slogger)_
 
 
 *Examples:*
-- {T}: - _(tap this card)_
-- {G}{T}: - _(pay one green mana and tap this card)_
-- {1}{S(goblin|mybattlefield)}: - _(pay 1 mana and sacrifice a goblin you control)_
-- {S(  `*` |myhand)}: - _(choose and discard a card - discarding is technically very similar to "sacrificing from the hand")_ (??)
-- {0}: - _(This ability can be activated without any cost, but it needs to be activated, it does not fire automatically or continuously)_
-- {L}{L}{L}{B}{S(creature|mybattlefield)}: - _(pay 3 life, 1 black mana and sacrifice a creature you control)_
-- {E(  `*` |mygraveyard)}{T}: - _(exile a card from your graveyard and tap this card)_
-- {T(elf|mybattlefield)}{T(elf|mybattlefield)}: - _(tap 2 elves you control)_
+- `{T}:` - _(tap this card)_
+- `{G}{T}:` - _(pay one green mana and tap this card)_
+- `{1}{S(goblin|mybattlefield)}:` - _(pay 1 mana and sacrifice a goblin you control)_
+- `{S(  `*` |myhand)}:` - _(choose and discard a card - discarding is technically very similar to "sacrificing from the hand")_ (??)
+- `{0}:` - _(This ability can be activated without any cost, but it needs to be activated, it does not fire automatically or continuously)_
+- `{L}{L}{L}{B}{S(creature|mybattlefield)}:` - _(pay 3 life, 1 black mana and sacrifice a creature you control)_
+- `{E(  * |mygraveyard)}{T}:` - _(exile a card from your graveyard and tap this card)_
+- `{T(elf|mybattlefield)}{T(elf|mybattlefield)}:` - _(tap 2 elves you control)_
 As you can see, there are no limitations in combining the different auto costs.
 
 **Limitations:**
@@ -588,9 +592,9 @@ The keywords "my", "opponent", and "targetcontroller"(??) determine whether only
 
 **Limitations:**
 
-It is curently not possible to trigger an effect at the *end* of a phase or step. A workaround is to let the effect trigger at the beginning of the following step (for example, instead of trying to trigger at the end of upkeep, let the effect trigger at the begin of the draw phase phase). This will work as long as Wagic has no cards which skip steps. (In the above example, skipping the draw phase would skip the trigger, which wouldn't be the desired outcome).
+It is currently not possible to trigger an effect at the *end* of a phase or step. A workaround is to let the effect trigger at the beginning of the following step (for example, instead of trying to trigger at the end of upkeep, let the effect trigger at the begin of the draw phase phase). This will work as long as Wagic has no cards which skip steps. (In the above example, skipping the draw phase would skip the trigger, which wouldn't be the desired outcome).
 
-Some phases are currently "messy", and it's not guaranteed that triggers upon them will work. Specifically, the phase "beginofturn" may be over before all triggers had a chance to fire. The phases from "draw" to "secondmain" (including the two themselves) should be safe; for all others, thorough testing is advised.
+Some phases are currently "messy", and it's not guaranteed that triggers upon them will work. Specifically, the phase `beginofturn` may be over before all triggers had a chance to fire. The phases from `draw` to `secondmain` (including the two themselves) should be safe; for all others, thorough testing is advised.
 
 ### @movedto
 
@@ -631,15 +635,17 @@ The conditions in this section govern whether or not an effect will be executed.
 An effect that uses the term "kicker" in its auto= rule will only be executed if this card's [[#kicker (cost)|kicker cost]]([#may|may]].) was paid. Usually "kicker" is the first word in the auto= rule. See [(cost)|kicker (cost)]]([#kicker) for an example.
 
 kicker payment can be checked through restrictions using the following restriction check
+```
 auto=if paid(kicker) then **ability**
 auto=ifnot paid(kicker) then **ability**
+```
 this allows you a very flexible way of coding effects, even those that replace a cards original form.
 
-MultiKicker is also supported, simply add the word "multi" before the cost to denote that we will try to pay it more than once.
+MultiKicker is also supported, simply add the word `multi` before the cost to denote that we will try to pay it more than once.
 ```
 kicker=multi{b}{b}
 ```
-you can access the variable for how many times payment was made by using the variable "kicked"
+you can access the variable for how many times payment was made by using the variable `kicked`
 
 ## Dredge
 
@@ -655,9 +661,13 @@ This will automatically give you the choice to draw or dredge when a draw event 
 ## Draw replacement effects
 
 using the following lines allows you to denote that draw abilities will be replaced by a specified ability.
+```
 auto=replacedraw ABILITY
+```
 or for your opponent
+```
 auto=opponentreplacedraw ABILITY
+```
 
 it is important that the draw replacement be the first thing in the string to parse. it can be used in other abilities such as transforms subkeyword newability[however it still has to be the first thing parsed, the replacement ability is parsed after the white space.
 
@@ -665,7 +675,7 @@ it is important that the draw replacement be the first thing in the string to pa
 draw events and drawn card events are separate. 
 ### may
 
-The _may_ keyword is used to represent the text "When ... comes into play, you may ... ". When this rule is executed, then player will see a menu pop up, which will allow him to choose the rule's effect or cancel. The effect following the "may" keyword will only be executed if the player chose to do so.
+The `may` keyword is used to represent the text "When ... comes into play, you may ... ". When this rule is executed, then player will see a menu pop up, which will allow him to choose the rule's effect or cancel. The effect following the `may` keyword will only be executed if the player chose to do so.
 
 **Example:**
 - `auto=may life:2` - _(When this comes into play, you may gain 2 life.)_
@@ -673,9 +683,9 @@ The _may_ keyword is used to represent the text "When ... comes into play, you m
 - `auto=@movedTo( *|stack[white]: may life:1 controller` - *(Whenever a white spell is cast, you may gain 1 life.)*
 
 **Limitations:**
-- "May" was designed for "comes into play" effects. It also works for triggers like the one in the last example. It may not work in other circumstances (e.g. in activated abilities), so thorough testing is advised for these cases.
+- `May` was designed for "comes into play" effects. It also works for triggers like the one in the last example. It may not work in other circumstances (e.g. in activated abilities), so thorough testing is advised for these cases.
 
-- If a card has more than one "may" rule active in a given situation, then these rules will compete with each other (see [effects|competing effects]]([#competing)). The player may choose one of them, but not more.
+- If a card has more than one `may` rule active in a given situation, then these rules will compete with each other (see [effects|competing effects]]([#competing)). The player may choose one of them, but not more.
 
 ## auto effects
 
@@ -921,7 +931,7 @@ You may want one cost to activate several actions. This is done by putting the k
 
 **target** defines a group of cards that share some characteristics (for example, all black or artifact creatures on the battlefield). Wagic uses such targets in four ways:
 
-+ If the target is part of another command, then it defines a group of cards that this command operates on. For example, in *lord(elf|mybattlefield) 1/1*, the target elf|mybattlefield defines a group of cards (all elves on the player's battlefield) that the command operates upon (i.e. every card belonging to this group will receive a 1/1 bonus). In the syntax definitions of this reference, such targets are *always* enclosed in parantheses and attached directly to the command to which they belong. For example, the target for lord commands is written like this: **lord([target|targets]]([#auto)) [effects|effect]]([#auto)**
++ If the target is part of another command, then it defines a group of cards that this command operates on. For example, in `lord(elf|mybattlefield) 1/1`, the target elf|mybattlefield defines a group of cards (all elves on the player's battlefield) that the command operates upon (i.e. every card belonging to this group will receive a 1/1 bonus). In the syntax definitions of this reference, such targets are *always* enclosed in parantheses and attached directly to the command to which they belong. For example, the target for lord commands is written like this: **lord([target|targets]]([#auto)) [effects|effect]]([#auto)**
 + If the target is **not** part of another command, then it defines a group of cards from which the player needs to choose one (or more). For example, in *bury target(goblin|mybattlefield)*, the target goblin|mybattlefield defines a group of cards (goblins on the player's battlefield), and the player must then choose one of those, which will be buried. In the syntax definitions of this reference, such targets are *never* enclosed in parantheses and are preceded by a space. For example, the target for bury commands is written like this: **bury {{{[target|target]](}}}[[#auto){{{]}}}**. In card code, such targets explicitly need the term "target()" written out, they are coded like this: **target(goblin|mybattlefield)**
 + As an alternative to the notation in the paragraph above, Wagic also allows you to define targets with the keyword "notatarget()", e.g. *copy notatarget(goblin|mybattlefield)*. The only difference between target() and notatarget() is that target() excludes cards which cannot be legally targeted (e.b. because they have the "shroud" ability), while notatarget() includes those. This is useful for cards like Clone, which allow the player to choose a card without technically targeting it.
 # A fourth usage of "target" is the way how targets appear in a [line. This line always defines targets of the second kind, but does not need the term "target" or parantheses around it. Example: `target=zombie|graveyard`.
@@ -965,9 +975,9 @@ For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) s
 
 **Description:** Activated phase restrictions allow the effect to be activated only at certain times. The following keywords are available:
 
-- myturnonly - *(only usable in the card controller's turn)*
-- assorcery - *(only usable when a sorcery could be played, i.e. in the card controller's first and second main phase)*
-- my[- _(only usable in the respective phase in the card controller's turn. [phasename](phasename]only) is written without the square brackets and can be any phase name. You can see a list of available phase names in the section for [triggers|phase-based triggers]]([#phase-based))*
+- `myturnonly` - *(only usable in the card controller's turn)*
+- `assorcery` - *(only usable when a sorcery could be played, i.e. in the card controller's first and second main phase)*
+- `my[phasename]only` - _(only usable in the respective phase in the card controller's turn. `[phasename]` is written without the square brackets and can be any phase name. You can see a list of available phase names in the section for [triggers|phase-based triggers]]([#phase-based))*
 
 **Examples:**
 - `{T}:add{B} asSorcery` - *(Tap this card: Add one black mana. Use this ability only when you could play a sorcery.)*
@@ -1005,12 +1015,12 @@ auto=lord(cat) unblockable ueot
 
 Many [effects|effects]]([#auto) in [rules have numbers as parameters: how many cards to draw, how much life to give, how much power to add, etc. Usually, you simply write a fixed number into the rule. In many places, you can also use a variable instead of a fixed number. The following variables are available:
 
-- X - _(the amount of mana paid for the "X" of the spell cost of this card)_
-- p - _(the power of this card's target)_
-- t - _(the toughness of this card's target)_
-- manacost - _(the converted manacost of this card's target)_
-- lifetotal
-- opponentlifetotal
+- `X` - _(the amount of mana paid for the "X" of the spell cost of this card)_
+- `p` - _(the power of this card's target)_
+- `t` - _(the toughness of this card's target)_
+- `manacost` - _(the converted manacost of this card's target)_
+- `lifetotal`
+- `opponentlifetotal`
 
 **Examples:**
 - `auto=draw:X controller` - _(draw one card for each mana paid for the "X" cost of this spell)_
@@ -1064,14 +1074,14 @@ autohand={2}{cycle}:name(cycling) draw:1
 
 **Description:** autohand is a recently introduced key that allows you to specify effects which can be activated while the card is in your hand.
 
-Regular auto= rules are only active when the card is on the battlefield, they are ignored if the card is in any other zone. However, you may want to code effects which can be activated from the hand (without actually playing them), for example to code Cycling effects. For such effects, autohand= has been introduced.
+Regular auto= rules are only active when the card is on the battlefield, they are ignored if the card is in any other zone. However, you may want to code effects which can be activated from the hand (without actually playing them), for example to code Cycling effects. For such effects, `autohand=` has been introduced.
 
 **Example:** 
 ```
 autohand={2}:cycling
 ```
 
-**Limitations:** Currently, autohand= only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in autohand= lines.
+**Limitations:** Currently, `autohand=` only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in `autohand=` lines.
 
 This is a new feature, thorough testing is advised.
 
@@ -1094,7 +1104,7 @@ For example, the effect of Control Magic (id 1194) currently cannot be coded wit
 
 There's another card called Persuasion which has exactly the same effect as Control Magic. So we want to make Persuasion behave just like Control Magic. Usually we could just copy any rules and effects over from Control Magic's card data to make Persuasion work, but in this case there's nothing to copy, since the code is stored in the engine, not in the card's data. So, to make Persuasion work, we have to tell it that it needs to access the hardcoded functions that were meant for the card with id 1194 (Control Magic).
 
-This is exactly what the "alias=" key does. So to make Persuasion work, we would add the line "alias=1194" to its code. Note that we still need to specify *all* other data for Persuasion (type, mana, even the target) - the "alias"   ** only  **  makes the Persuasion access a hardcoded function, it copies no information over from the aliased card.
+This is exactly what the "alias=" key does. So to make Persuasion work, we would add the line `alias=1194` to its code. Note that we still need to specify *all* other data for Persuasion (type, mana, even the target) - the "alias"   ** only  **  makes the Persuasion access a hardcoded function, it copies no information over from the aliased card.
 
 **Limitations:** Use alias with care. The only time you can be 100% sure that it's correct to use alias is when the card is a reprint of an existing card, or functionally identical.
 
