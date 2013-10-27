@@ -279,77 +279,72 @@ You can specify several abilities by separating them with commas.
 
 The following abilities are supported:
 
-- absorb
-- affinityartifacts / affinityforests / affinitygreencreatures / affinityislands / affinitymountains / affinityplains / affinityswamps
-- cantattack
-- cantblock
-- cantlifelose *(controller can't lose by getting to 0 life or below)*
-- cantlose *(controller can't lose - Card example:Platinum Angel)*
-- cantmillose *(controller can't lose by getting milled)*
-- cantregen *(creature can't regnerate)*
-- cantwin *(controller cant win the game / opponent cant lose)*
-- changeling
-- cloud *(can only block creatures with flying)*
-- controllershroud *(Card example:True Believer)*
-- deathtouch
-- defender
-- doesnotuntap *(... during it's controller's untap phase)*
-- double strike
-- exalted
-- exiledeath *(will send the card to exile instead of to graveyard opon death. Treated as a replacement effect.)*
-- fear
-- first strike
-- flash
-- flanking
-- flying
-- foresthome / islandhome / mountainhome / plainshome / swamphome
-- forestwalk / islandwalk / mountainwalk / plainswalk / swampwalk
-- frozen *(card/target will not untap on its controllers next untap phase. Card example:Tangle)_
-- haste
-- horsemanship
-- indestructible
-- infect
-- intimidate
-- leyline *Enables the coding of the Leyline cycles*
-- lifelink
-- mustattack
-- nofizzle *(cannot be countered)*
-- nomaxhand *(controller has no maximum max hand)*
-- opponentshroud *(cannot be targeted by spells or abilities that the opponent controls)*
-- persist
-- phantom *(prevents damage and remove one +1/+1 counter. Card examples:Phantom Centaur,Phantom Nishoba)*
-- playershroud *???*
-- poisontoxic / posiontwotoxic / poisonthreetoxis *(card adds 1,2 or 3 poison counters to the player if damaged)*
-- protection from white / protection from blue / protection from black / protection from red / protection from green _(note that there's also "protection from(target_type)" available as an auto rule)*
-- rampage (??) *(note that there's also "rampage(p/t,n)" available as an auto rule)*
-- reach
-- reachshadow *(can block creatures with shadow)*
-- retrace
-- shadow
-- shroud
-- storm
-- sunburst
-- trample
-- treason *(card with abilities=treason will be sacrificed at the end of the turn. Card example:Sneak Attack)*
-- unblockable *(note that there's also "cantbeblockedby(target_type)" available as an auto rule)*
-- vigilance
-- vigor *(instead of taking damage the source gains +1/+1 counters. Card examples:Phytohydra)*
-- wilting *(source takes damage in the form of -1/-1 counters)*
-- wither
-- legendarylandwalk
-- desertlandwalk
-- snowforestlandwalk
-- snowplainslandwalk
-- snowmountainlandwalk
-- snowislandlandwalk
-- snowswamplandwalk
-- snowlandwalk
-- nonbasiclandwalk
-- strong *(cant be blocked by creature with less power)*
-- weak *(cant block creatures with more power)*
-- phasing
-- split second
-
+- `absorb`
+- `affinityartifacts` / `affinityforests` / `affinitygreencreatures` / `affinityislands` / `affinitymountains` / `affinityplains` / `affinityswamps`
+- `cantattack`
+- `cantblock`
+- `cantlifelose` *(controller can't lose by getting to 0 life or below)*
+- `cantlose` *(controller can't lose - Card example:Platinum Angel)*
+- `cantmillose` *(controller can't lose by getting milled)*
+- `cantregen` *(creature can't regnerate)*
+- `cantwin` *(controller cant win the game / opponent cant lose)*
+- `changeling`
+- `cloud` *(can only block creatures with flying)*
+- `controllershroud` *(Card example:True Believer)*
+- `deathtouch`
+- `defender`
+- `doesnotuntap` *(... during it's controller's untap phase)*
+- `double strike`
+- `exalted`
+- `exiledeath` *(will send the card to exile instead of to graveyard opon death. Treated as a replacement effect.)*
+- `fear`
+- `first strike`
+- `flash`
+- `flanking`
+- `flying`
+- `foresthome` / `islandhome` / `mountainhome` / `plainshome` / `swamphome`
+- `forestwalk` / `islandwalk` / `mountainwalk` / `plainswalk` / `swampwalk`
+- `frozen` *(card/target will not untap on its controllers next untap phase. Card example:Tangle)_
+- `haste`
+- `horsemanship`
+- `indestructible`
+- `infect`
+- `intimidate`
+- `leyline` *Enables the coding of the Leyline cycles*
+- `lifelink`
+- `mustattack`
+- `nofizzle` *(cannot be countered)*
+- `nomaxhand` *(controller has no maximum max hand)*
+- `opponentshroud` *(cannot be targeted by spells or abilities that the opponent controls)*
+- `persist`
+- `phantom` *(prevents damage and remove one +1/+1 counter. Card examples:Phantom Centaur,Phantom Nishoba)*
+- `playershroud` *???*
+- `poisontoxic` / `posiontwotoxic` / `poisonthreetoxis` *(card adds 1,2 or 3 poison counters to the player if damaged)*
+- `protection from white` / `protection from blue` / `protection from black` / `protection from red` / `protection from green` _(note that there's also `protection from(target_type)` available as an auto rule)*
+- `rampage` (??) *(note that there's also `rampage(p/t,n)` available as an auto rule)*
+- `reach`
+- `reachshadow` *(can block creatures with shadow)*
+- `retrace`
+- `shadow`
+- `shroud`
+- `storm`
+- `sunburst`
+- `trample`
+- `treason` *(card with `abilities=treason` will be sacrificed at the end of the turn. Card example:Sneak Attack)*
+- `unblockable` *(note that there's also `cantbeblockedby(target_type)` available as an auto rule)*
+- `vigilance`
+- `vigor` *(instead of taking damage the source gains +1/+1 counters. Card examples:Phytohydra)*
+- `wilting` *(source takes damage in the form of -1/-1 counters)*
+- `wither`
+- `legendarylandwalk`
+- `desertlandwalk`
+- `snowforestlandwalk` / `snowplainslandwalk` / `snowmountainlandwalk` / `snowislandlandwalk` / `snowswamplandwalk`
+- `snowlandwalk`
+- `nonbasiclandwalk`
+- `strong` *(cant be blocked by creature with less power)*
+- `weak` *(cant block creatures with more power)*
+- `phasing`
+- `split second`
 
 Note that despite being supported, some of the abilities don't work like you would expect them to, due to some limitations in the engine.
 
@@ -373,16 +368,16 @@ The following abilities were once available, but never worked right and have bee
 
 **Description:** target defines the potential targets for the card.
 
-There is an important distinction between instants/sorceries and other cards. *Only* instants/sorceries can use the target= key. All other cards specify targets in their [rules.
+There is an important distinction between instants/sorceries and other cards. *Only* instants/sorceries can use the `target=` key. All other cards specify targets in their [auto](#auto) rules.
 
-The syntax for the target specification is the same though, no matter whether a target is specified with a target= key or inside an auto= rule. Therefore, the complete syntax is explained here.
+The syntax for the target specification is the same though, no matter whether a target is specified with a `target=` key or inside an `auto=` rule. Therefore, the complete syntax is explained here.
 
 The syntax is the following:
 
 target=target_type_1[s]([#auto|auto]])[## target types
 
 Valid keywords for target_type are:
-- any word that can be found in the [[#type|type]](,target_type_2[s]][|zone1[,zone2]]) or [key of any card
+- any word that can be found in the [type](#type) or [subtype](#subtype) key of any card
 - `player` (meaning "a player")
 - the   `*`  symbol (asterisk), meaning "a card of any type"
 - `this` (meaning: the one card that has this rule)
@@ -405,18 +400,18 @@ Adding a "s" to a target means "1 target or more". Otherwise, it is 1 target. No
 
 ## target restrictions
 
-A target can be followed by a string inside brackets (*[]([#subtype|subtype]])*) to give more specific information on it. Keywords allowed inside the brackets are:
+A target can be followed by a string inside brackets (`[]`) to give more specific information on it. Keywords allowed inside the brackets are:
 - `attacking`
 - `blocking`
 - `tapped`
-- one or more [(_white, blue, black, red, green, artifact_)
-- one or more [[#abilities|abilities]]([#color|colors]]), such as *flying*.
+- one or more [colors](#color) (`white`, `blue`, `black`, `red`, `green`, `artifact`)
+- one or more [abilities](#ability), such as `flying`.
 - `power`, `toughness`, and/or `manacost`
-- `gear` - looks if a card is equipped [!=0) effect"]("this(gear) or how many artifacts are on a card [effect"]("thisforeach(equip))
-- `fresh` - [donates a card that was placed into the determined zone this turn. [fesh](fresh]|zone) works for the zones "battlefield and "graveyard".
+- `gear` looks if a card is equipped `this(gear !=0) effect` or how many artifacts are on a card `thisforeach(equip) effect`
+- `fresh` - `fresh|zone` donates a card that was placed into the determined zone this turn. `fresh` works for the zones `battlefield` and `graveyard`.
 - `multicolor` denotes multicolored target
-- `leveler` -checks if the card is a level up card
-- `enchanted` -checks if the card is enchanted
+- `leveler` checks if the card is a level up card
+- `enchanted` checks if the card is enchanted
 - the following checks if both the colors are present on the target -
 - `blackandgreen`
 - `blackandwhite`
@@ -425,15 +420,15 @@ A target can be followed by a string inside brackets (*[]([#subtype|subtype]])*)
 - `redandwhite`
 
 
-Keywords inside brackets can be prefixed by a minus (**-**) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped.
+Keywords inside brackets can be prefixed by a minus (`-`) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped.
 
-Keywords inside brackets are separated by a semicolon (**;**). Currently, the relation between these restrictions is "or" if there is no minus sign inside the brackets and if the restrictions are of the same kind (for example, both are colors, or both are abilities), and "and" otherwise. (??) This has led to confusion and will probably change in the future.
+Keywords inside brackets are separated by a semicolon (`;`). Currently, the relation between these restrictions is "or" if there is no minus sign inside the brackets and if the restrictions are of the same kind (for example, both are colors, or both are abilities), and "and" otherwise. (??) This has led to confusion and will probably change in the future.
 
 Each of the three keywords `power`, `toughness`, and `manacost`, can be followed by one of three comparison operators: `=` (equal to), `<=` (less than or equal), `<=` (greater than or equal); and then by an integer, to which the value will be compared.
 
 **Examples:**
 
-| Keyword | Meaning |
+| Expression | Meaning |
 |---------|---------|
 | `creature[blue]` | _(targets one blue creature)_ |
 | `artifact[-tapped]` | *(targets one untapped artifact)* |
@@ -483,7 +478,7 @@ These prefixes are always seen from the perspective of the player who controls t
 
 All this sounds pretty complex, but it's not. Let's see some working examples:
 
-| Keyword | Meaning |
+| Expression | Meaning |
 |--------|---------|
 | `creature` | *(any creature in play)* |
 | `artifact,enchantment` | *(any artifact or enchantment in play)* |
@@ -613,7 +608,7 @@ The keywords "my", "opponent", and "targetcontroller"(??) determine whether only
 
 **Examples:**
 
-| Keyword | Meaning |
+| Expression | Meaning |
 |---------|---------|
 | `@each my upkeep:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
 | `@each combatbegins:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
@@ -1071,16 +1066,23 @@ Many [effects|effects]]([#auto) in [rules have numbers as parameters: how many c
 With time, the Wagic syntax for auto lines has evolved from a very simple series of keywords to a convoluted system, close to a programming language, with lots of exceptions and tribal knowledge.
 In an attempt to simplify this, we introduced auto macros, a system that allows to "summarize" a complex auto line into a simple keyword, actually a function accepting parameters. This is useful especially if you plan to code dozens of cards that share a complex ability.
 
-Let's for example look at the code for cycling (as of 2011/11/12): *autohand={2}{cycle}:name(cycling) draw:1*. It is not super long to type, but ideally we would prefer to type cycling({2}) or something similar. The macros system allows to simplify things by writing the complex ability once, and associating it to a keyword.
+Let's for example look at the code for cycling (as of 2011/11/12): 
+```
+autohand={2}{cycle}:name(cycling) draw:1
+```
+It is not super long to type, but ideally we would prefer to type `cycling({2})` or something similar. The macros system allows to simplify things by writing the complex ability once, and associating it to a keyword.
 
 Here's and example:
 ```
 #AUTO_DEFINE __CYCLING__($cost) $cost{cycle}:name(cycling) draw:1
 ```
 
-The syntax is simple: #AUTO_DEFINE [name and parameters](function) [ability code](actual).
+The syntax is simple: 
+```
+#AUTO_DEFINE [name and parameters] [ability code].
+```
 
-In our example, we define the keyword ___CYCLING___ which takes a variable *$cost*. We then tell the engine to "rewrite" that keyword and parameter into *$cost{cycle}:name(cycling) draw:1* (note the $cost variable in there).
+In our example, we define the keyword  `___CYCLING___` which takes a variable `$cost`. We then tell the engine to "rewrite" that keyword and parameter into `$cost{cycle}:name(cycling) draw:1` (note the `$cost` variable in there).
 
 This then allows card coders to write:
 
@@ -1097,7 +1099,7 @@ autohand={2}{cycle}:name(cycling) draw:1
 ### Important Notes
 
 - The keyword used for a macro cannot contain any space
-- it is recommended to prefix parameters for the macros with the symbol "$", to avoid any weird replacement
+- it is recommended to prefix parameters for the macros with the symbol `$`, to avoid any weird replacement
 - Macros are global. Wherever you define them in your card files, they will apply everywhere
 - **  We suggest to write all the macros in a single text file, inside the sets/primitives folder
 - Macros are simply "replaced" with the code they describe, through a simple text replacement algorithm.
@@ -1115,7 +1117,7 @@ Regular auto= rules are only active when the card is on the battlefield, they ar
 autohand={2}:cycling
 ```
 
-**Limitations:** Currently, `autohand=` only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in `autohand=` lines.
+**Limitations:** Currently, `autohand=` only works for activated abilities (i.e. rules with a [cost](#auto cost) segment). Continuous effects or triggers cannot be coded in `autohand=` lines.
 
 This is a new feature, thorough testing is advised.
 
@@ -1138,7 +1140,7 @@ For example, the effect of Control Magic (id 1194) currently cannot be coded wit
 
 There's another card called Persuasion which has exactly the same effect as Control Magic. So we want to make Persuasion behave just like Control Magic. Usually we could just copy any rules and effects over from Control Magic's card data to make Persuasion work, but in this case there's nothing to copy, since the code is stored in the engine, not in the card's data. So, to make Persuasion work, we have to tell it that it needs to access the hardcoded functions that were meant for the card with id 1194 (Control Magic).
 
-This is exactly what the "alias=" key does. So to make Persuasion work, we would add the line `alias=1194` to its code. Note that we still need to specify *all* other data for Persuasion (type, mana, even the target) - the "alias"   ** only  **  makes the Persuasion access a hardcoded function, it copies no information over from the aliased card.
+This is exactly what the `alias=` key does. So to make Persuasion work, we would add the line `alias=1194` to its code. Note that we still need to specify *all* other data for Persuasion (type, mana, even the target) - the "alias"   ** only  **  makes the Persuasion access a hardcoded function, it copies no information over from the aliased card.
 
 **Limitations:** Use alias with care. The only time you can be 100% sure that it's correct to use alias is when the card is a reprint of an existing card, or functionally identical.
 
