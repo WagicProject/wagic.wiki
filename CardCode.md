@@ -648,7 +648,7 @@ Dredge is supported with no extra code except `dredge=dredge(NUMBER)`
 **Examples:**
 ```
 dredge=dredge(3)
-``` 
+```
 
 This will automatically give you the choice to draw or dredge when a draw event occurs, it than handles the depletion on it's own.
 
