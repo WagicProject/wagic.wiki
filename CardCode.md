@@ -402,6 +402,9 @@ Keywords inside brackets are separated by a semicolon (**;**). Currently, the re
 Each of the three keywords "power", "toughness", and "manacost", can be followed by one of three comparison operators: `=` (equal to), `<=` (less than or equal), `<=` (greater than or equal); and then by an integer, to which the value will be compared.
 
 **Examples:**
+
+| Keyword | Meaning |
+|---------|---------|
 | `creature[blue]` | _(targets one blue creature)_ |
 | `artifact[-tapped]` | *(targets one untapped artifact)* |
 | `creature[-black;-artifact]` | _(targets one creature that is not black AND is not an artifact)_ |
@@ -450,6 +453,7 @@ These prefixes are always seen from the perspective of the player who controls t
 ## example targets
 
 All this sounds pretty complex, but it's not. Let's see some working examples:
+
 | Keyword | Meaning |
 |--------|---------|
 | `creature` | *(any creature in play)* |
@@ -526,7 +530,7 @@ You have to type in one {L} for each single point of life to pay for the autolin
 - {T(elf|mybattlefield)}{T(elf|mybattlefield)}: - _(tap 2 elves you control)_
 As you can see, there are no limitations in combining the different auto costs.
 
-*Limitations:*
+**Limitations:**
 - previously only one targeted cost was possible, this is no longer the case. it is now possible to denote as many targeted cost in a single cost line as you wish.
 
 - Note that for targeted sacrifice costs, you always have to add a target zone (usually _|myinplay_), otherwise the player will be able to sacrifice cards controlled by the opponent.
@@ -561,7 +565,7 @@ The following triggers are available in Wagic:
 - [[#@sacrificed|@sacrificed]]([#@discarded|@discarded]]:trigger):trigger related to cards being sacrificed
 - [related to when a card attacked alone
 
-*Limitation:*
+**Limitation:**
 - It is currently not possible to pay a [[#auto cost|cost]]([#@attackedalone|@attackedalone]]:trigger) during a triggered effect.
 
 ### phase-based triggers
@@ -574,10 +578,13 @@ The keywords "next" and "each" determine whether the effect will trigger only th
 
 The keywords "my", "opponent", and "targetcontroller"(??) determine whether only phases of the card's controller are counted ("my"), or only phases of the card controller's opponent ("opponent"). If neither of the three is specified, then both players' turns can fire the trigger.
 
-Examples:
-|| @each my upkeep:life:2 controller || *(gives the card's controller 2 life at each of his upkeep phases)* ||
-|| @each combatbegins:life:2 controller || *(gives the card's controller 2 life at each of his upkeep phases)* ||
-|| @next opponent end:draw:2 opponent || *(lets the opponent draw 2 cards at the end of his next turn)* ||
+**Examples:**
+
+| Keyword | Meaning |
+|---------|---------|
+| `@each my upkeep:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
+| `@each combatbegins:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
+| `@next opponent end:draw:2 opponent` | *(lets the opponent draw 2 cards at the end of his next turn)* |
 
 **Limitations:**
 
@@ -591,7 +598,7 @@ Some phases are currently "messy", and it's not guaranteed that triggers upon th
 
 The effect will be executed whenever a card matching the target specifications comes from "zone". The "from" parameter is optional and defaults to "anywhere".
 
-Note that the first parameter is a target specification, not just a zone name. This means you can code rules like "Whenever a goblin comes into play ..." with a trigger *@movedTo(goblin|battlefield)*.
+Note that the first parameter is a target specification, not just a zone name. This means you can code rules like "Whenever a goblin comes into play ..." with a trigger `@movedTo(goblin|battlefield)`.
 
 ### @damaged
 
@@ -629,16 +636,23 @@ auto=ifnot paid(kicker) then **ability**
 this allows you a very flexible way of coding effects, even those that replace a cards original form.
 
 MultiKicker is also supported, simply add the word "multi" before the cost to denote that we will try to pay it more than once.
+```
 kicker=multi{b}{b}
+```
 you can access the variable for how many times payment was made by using the variable "kicked"
 
-## =Dredge
+## Dredge
 
-dredge is supported with no extra code accept
-dredge=dredge(NUMBER)
-dredge=dredge(3) will automatically give you the choice to draw or dredge when a draw event occurs, it than handles the depletion on it's own.
+Dredge is supported with no extra code except `dredge=dredge(NUMBER)`
 
-## =draw replacement effects
+**Examples:**
+```
+dredge=dredge(3)
+``` 
+
+This will automatically give you the choice to draw or dredge when a draw event occurs, it than handles the depletion on it's own.
+
+## Draw replacement effects
 
 using the following lines allows you to denote that draw abilities will be replaced by a specified ability.
 auto=replacedraw ABILITY
@@ -647,16 +661,16 @@ auto=opponentreplacedraw ABILITY
 
 it is important that the draw replacement be the first thing in the string to parse. it can be used in other abilities such as transforms subkeyword newability[however it still has to be the first thing parsed, the replacement ability is parsed after the white space.
 
-LIMITATION:if you replace a draw with a draw ability, you need to use a subkeyword of draw:X , draw:2 noreplace. noreplace denotes that the draw was located in an ability that replaces draw effects, it runs the run ability a second time without sending a draw event.
+**Limitations:** if you replace a draw with a draw ability, you need to use a subkeyword of draw:X , draw:2 noreplace. noreplace denotes that the draw was located in an ability that replaces draw effects, it runs the run ability a second time without sending a draw event.
 draw events and drawn card events are separate. 
 ### may
 
 The _may_ keyword is used to represent the text "When ... comes into play, you may ... ". When this rule is executed, then player will see a menu pop up, which will allow him to choose the rule's effect or cancel. The effect following the "may" keyword will only be executed if the player chose to do so.
 
-*Example:*
-- auto=may life:2 - _(When this comes into play, you may gain 2 life.)_
-- auto=may bury target(creature) - _(When this comes into play, you may bury target creature.)_
-- auto=@movedTo(  `*` [white](,)|stack): may life:1 controller - *(Whenever a white spell is cast, you may gain 1 life.)*
+**Example:**
+- `auto=may life:2` - _(When this comes into play, you may gain 2 life.)_
+- `auto=may bury target(creature)` - _(When this comes into play, you may bury target creature.)_
+- `auto=@movedTo( *|stack[white]: may life:1 controller` - *(Whenever a white spell is cast, you may gain 1 life.)*
 
 **Limitations:**
 - "May" was designed for "comes into play" effects. It also works for triggers like the one in the last example. It may not work in other circumstances (e.g. in activated abilities), so thorough testing is advised for these cases.
@@ -755,8 +769,8 @@ be used in anything if you use the ueot ability wrapper.
 - effect is any effect that would work in an "auto=" line.
 - other is used if the ability should not be applied the lord card itself.
 - criterion is an optional element consisting of a space character, then a "<" or ">" sign, and then a number n. If a "<n" criterion is specified, then effect is only applied if the number of matching targets m is smaller than n, and only n-m times. If a ">n" criterion is specified, then effect is only applied if the number of matching targets m is greater than n, and only m-n times. This is a fairly new feature, testing is advised.
-- (Example: Keldon Warlord is _foreach([1/1_)
-- (Example 2: Black Vise uses _foreach(  * |opponenthand) damage:1 opponent >4_)
+- (Example: Keldon Warlord is `foreach(creature[-wall]|myinplay) 1/1`)
+- (Example 2: Black Vise uses `foreach(  * |opponenthand) damage:1 opponent >4`)
 
 *{{{[}}}[[#auto cost|cost]](creature[-wall]|myinplay)):]aslongas([target|targets]]([#auto)) [effects|effect]]([#auto) [[criterion](other])*
 - Applies effect once, but only if there is at least one card matching the target description.
@@ -773,20 +787,20 @@ be used in anything if you use the ueot ability wrapper.
 
 Note: Land:n does only work on instants and sorceries right now!
 
-**<font color="#008000">{{{[cost|cost]]({N}}}}[[#auto):]ninjutsu** - Return an unblocked attacker you control to hand: Put the card with ninjutsu onto the battlefield from your hand tapped and attacking.
+**{{{[cost|cost]]({N}}}}[[#auto):]ninjutsu** - Return an unblocked attacker you control to hand: Put the card with ninjutsu onto the battlefield from your hand tapped and attacking.
 
 Note: For a card with Ninjutsu, you basically need 2 things: {N} as cost which means *return an unblocked attacker as a cost* + the keyword ninjutsu.
-- (Example: Higure, the Still Wind uses * {N}{2}{U}{U}:ninjutsu*)</font>
+- (Example: Higure, the Still Wind uses `{N}{2}{U}{U}:ninjutsu`)
 
-**<font color="#008000">{{{[cost|cost]](}}}[[#auto):]twist {{{[target|target]](}}}[[#auto){{{]}}}** - switches a creatures current power and toughness with each other.</font>
+**{{{[cost|cost]](}}}[[#auto):]twist {{{[target|target]](}}}[[#auto){{{]}}}** - switches a creatures current power and toughness with each other.
 
-**<font color="#008000">removemana({{{[* {{{](}}})}}}{{{[cost|cost]](}}}[[#auto){{{]}}}** - Removes mana from target player's manapool. if "  ** " is set, all mana matching the "cost" is removed. If   **  is set alone the manapool is emptied. If cost is set alone, this exact cost gets removed from the manapool
+**removemana({{{[* {{{](}}})}}}{{{[cost|cost]](}}}[[#auto){{{]}}}** - Removes mana from target player's manapool. if "  ** " is set, all mana matching the "cost" is removed. If   **  is set alone the manapool is emptied. If cost is set alone, this exact cost gets removed from the manapool
 
 **resetDamage** - Removes all damage received so far by a creature
 
 **loseAbilities** - Target Card loses all the abilities printed on it (BETA, needs testing)
 
-*loseSubtypesOf([- Target Card loses its subtypes of a given type. Valid values for the type are currently hardcoded. e.g: _loseSubtypesOf(land)_
+*loseSubtypesOf([#type|type])- Target Card loses its subtypes of a given type. Valid values for the type are currently hardcoded. e.g: `loseSubtypesOf(land)`
 </font>
 
 ### Cost Reduction/Manapool munipulation
@@ -802,36 +816,39 @@ doesntempty tag on mana producers tells the game that until end of turn this man
 
 **altercost( [| red | white | black | blue | green](colorless) , -x )** - reduces the target card casting cost by x. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.)
 
-- (Example: Edgewalker "auto=lord(cleric|myhand) altercost( white, -1)
-auto=lord(cleric|myhand) altercost( black, -1)"
+  *  (Example: Edgewalker uses
+```
+auto=lord(cleric|myhand) altercost(white, -1)
+auto=lord(cleric|myhand) altercost(black, -1)
+```
 
 The follow 4 lines have to be added in order to reset the cost if the coded permanent leaves play.
 
-autoexile=all(  ** |myhand) resetcost
-
-autograveyard=all(  ** |myhand) resetcost
-
-autohand=all(  ** |myhand) resetcost
-
-autolibrary=all(  ** |myhand) resetcost
+```
+autoexile=all( *|myhand ) resetcost
+autograveyard=all( *|myhand ) resetcost
+autohand=all( *|myhand ) resetcost
+autolibrary=all( *|myhand ) resetcost
+```
 
 ### Cost Increase
 
 **altercost( [| red | white | black | blue | green](colorless) , +x )** - increases the target card casting cost by x. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.).
 
-- (Example: chill" auto=lord(  ** [altercost( colorless, +2 )"
-auto=lord(  * [red](red]|myhand))|opponenthand) altercost( colorless, +2 )
-)
+- Example: chill uses 
+```
+auto=lord(  * [red]|myhand) altercost( colorless, +2 )
+auto=lord(  * [red]|opponenthand) altercost( colorless, +2 )
+```
 
 Likewise, the follow 4 lines have to be added in order to reset the cost if the coded permanent leaves play.
 
-autoexile=all(  ** |myhand) resetcost
-
-autograveyard=all(  ** |myhand) resetcost
-
-autohand=all(  ** |myhand) resetcost
-
-autolibrary=all(  * |myhand) resetcost
+```
+autoexile=all( *|myhand ) resetcost
+autograveyard=all( *|myhand ) resetcost
+autohand=all( *|myhand ) resetcost
+autolibrary=all( *|myhand ) resetcost
+```
 
 ### Misc
 
@@ -885,18 +902,18 @@ auto=-1/-1
 
 You may want one cost to activate several actions. This is done by putting the keyword *&&* between two effects.
 
-*Examples:*
-- auto={T}:add{W} && damage:1 controller - _(Tap this card: You gain 1 white mana and receive 1 damage.)_
-- auto={2}:bury target(ooze) && regenerate all(treefolk) - _(Pay 2 mana: bury target ooze, and regenerate all treefolk.)_
+**Examples:**
+- `auto={T}:add{W} && damage:1 controller` - _(Tap this card: You gain 1 white mana and receive 1 damage.)_
+- `auto={2}:bury target(ooze) && regenerate all(treefolk)` - _(Pay 2 mana: bury target ooze, and regenerate all treefolk.)_
 
-*Limitations:*
+**Limitations:**
 - The && keyword is only available for activated abilities, i.e. for auto= rules that actually do have a [[#auto cost|cost]]([#may|may]]) segment.
 
 - You can only specify one explicit target (i.e. a target that requires a choice by the player) per auto= line. So, a rule like "Tap: Bury target elf, then bury target goblin" cannot be coded yet - you would need code like *bury target(elf) && bury target(goblin)*, and you cannot have two "target()" specifications in the same auto= line.
 
-- The engine cannot easily handle auto= lines which combine an effect on a target with an effect on the card itself. This happens because the usual way to tell an engine to apply an effect to the card itself is to simply not specify a target, like this: *{2}:flying*. If you add a targeted effect to this line, like this: *{2}:flying *&& -1/-1 target(wall)**, then the "no target specified" condition isn't fulfilled anymore, and the game will give the "flying" ability to the wall. You can get around this problem by specifying the card itself as a target for the first effect (but without using a [target|target()]]([#auto) command), like this: *{2}:flying **all(this)** && -1/-1 target(wall)*.
+- The engine cannot easily handle auto= lines which combine an effect on a target with an effect on the card itself. This happens because the usual way to tell an engine to apply an effect to the card itself is to simply not specify a target, like this: `{2}:flying`. If you add a targeted effect to this line, like this: `{2}:flying *&& -1/-1 target(wall)`, then the "no target specified" condition isn't fulfilled anymore, and the game will give the "flying" ability to the wall. You can get around this problem by specifying the card itself as a target for the first effect (but without using a [target|target()]]([#auto) command), like this: `{2}:flying **all(this)** && -1/-1 target(wall)`.
 
-- The above workaround might work with all(mytgt) too if required, but this has not been tested yet. (There's a risk that "mytgt" and target() confuse each other.)
+- The above workaround might work with `all(mytgt)` too if required, but this has not been tested yet. (There's a risk that `mytgt` and target() confuse each other.)
 
 - The sequence of actions is not always from left to right. The game requires you to specify your target before any effects are executed, even when the target specification is the last element in your auto= line. This is according to the rules - the target needs to be specified when the ability is put on the stack, not when it resolves.
 
@@ -904,10 +921,10 @@ You may want one cost to activate several actions. This is done by putting the k
 
 **target** defines a group of cards that share some characteristics (for example, all black or artifact creatures on the battlefield). Wagic uses such targets in four ways:
 
-# If the target is part of another command, then it defines a group of cards that this command operates on. For example, in *lord(elf|mybattlefield) 1/1*, the target elf|mybattlefield defines a group of cards (all elves on the player's battlefield) that the command operates upon (i.e. every card belonging to this group will receive a 1/1 bonus). In the syntax definitions of this reference, such targets are *always* enclosed in parantheses and attached directly to the command to which they belong. For example, the target for lord commands is written like this: **lord([target|targets]]([#auto)) [effects|effect]]([#auto)**
-# If the target is **not** part of another command, then it defines a group of cards from which the player needs to choose one (or more). For example, in *bury target(goblin|mybattlefield)*, the target goblin|mybattlefield defines a group of cards (goblins on the player's battlefield), and the player must then choose one of those, which will be buried. In the syntax definitions of this reference, such targets are *never* enclosed in parantheses and are preceded by a space. For example, the target for bury commands is written like this: **bury {{{[target|target]](}}}[[#auto){{{]}}}**. In card code, such targets explicitly need the term "target()" written out, they are coded like this: **target(goblin|mybattlefield)**
-# As an alternative to the notation in the paragraph above, Wagic also allows you to define targets with the keyword "notatarget()", e.g. *copy notatarget(goblin|mybattlefield)*. The only difference between target() and notatarget() is that target() excludes cards which cannot be legally targeted (e.b. because they have the "shroud" ability), while notatarget() includes those. This is useful for cards like Clone, which allow the player to choose a card without technically targeting it.
-# A fourth usage of "target" is the way how targets appear in a [line. This line always defines targets of the second kind, but does not need the term "target" or parantheses around it. Example: _target=zombie|graveyard_.
++ If the target is part of another command, then it defines a group of cards that this command operates on. For example, in *lord(elf|mybattlefield) 1/1*, the target elf|mybattlefield defines a group of cards (all elves on the player's battlefield) that the command operates upon (i.e. every card belonging to this group will receive a 1/1 bonus). In the syntax definitions of this reference, such targets are *always* enclosed in parantheses and attached directly to the command to which they belong. For example, the target for lord commands is written like this: **lord([target|targets]]([#auto)) [effects|effect]]([#auto)**
++ If the target is **not** part of another command, then it defines a group of cards from which the player needs to choose one (or more). For example, in *bury target(goblin|mybattlefield)*, the target goblin|mybattlefield defines a group of cards (goblins on the player's battlefield), and the player must then choose one of those, which will be buried. In the syntax definitions of this reference, such targets are *never* enclosed in parantheses and are preceded by a space. For example, the target for bury commands is written like this: **bury {{{[target|target]](}}}[[#auto){{{]}}}**. In card code, such targets explicitly need the term "target()" written out, they are coded like this: **target(goblin|mybattlefield)**
++ As an alternative to the notation in the paragraph above, Wagic also allows you to define targets with the keyword "notatarget()", e.g. *copy notatarget(goblin|mybattlefield)*. The only difference between target() and notatarget() is that target() excludes cards which cannot be legally targeted (e.b. because they have the "shroud" ability), while notatarget() includes those. This is useful for cards like Clone, which allow the player to choose a card without technically targeting it.
+# A fourth usage of "target" is the way how targets appear in a [line. This line always defines targets of the second kind, but does not need the term "target" or parantheses around it. Example: `target=zombie|graveyard`.
 
 Which values a target can have and how they are specified is explained in the [[#target|target]]([#target|target=]]) section.
 
@@ -918,9 +935,9 @@ If an auto= line requires a target, but none is specified, and a target= line is
 For some effects, you can specify a special kind of target: a playertarget. This is an optional value for effects that indirectly target a player. For example, if an effect specifies to draw cards, then the playertarget defines *which* player does that.
 
 Valid values for playertarget are:
-- *controller* - (the player who controls the card that has this rule)
-- *opponent* - (the player who does *not* control the card that has this rule)
-- *targetcontroller* - (the player who controls the [target|target]]([#auto) of this auto= rule)
+- `controller` - (the player who controls the card that has this rule)
+- `opponent` - (the player who does *not* control the card that has this rule)
+- `targetcontroller` - (the player who controls the [target|target]]([#auto) of this auto= rule)
 
 When playertarget is not specified, Wagic tries to use the most logical value for it: if a "target=" line is specified for an effect, Wagic will use this target if it's a player, or the target's controller if it is a card.
 
@@ -934,19 +951,18 @@ For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) s
 
 ### phase restrictions
 
-<font color="#008000">
 **Description:** Non-activated restrictions allows the effect to be active only at certain times. The following variable tags are available:
 
-- controllerturn - *(only active in the card controller's turn)*
-- opponentturn - *(only active in the card opponent's turn)*
+- `controllerturn` - *(only active in the card controller's turn)*
+- `opponentturn` - *(only active in the card opponent's turn)*
 
 **Examples:**
-- auto=this(variable{controllerturn}) 1/5 - *(During your turn, the 1/5 effect is always active)*
-- auto=this(variable{opponentturn}) 5/1 - *(During opponents turn, the 5/1 effect is always active)*
+- `auto=this(variable{controllerturn}) 1/5` - *(During your turn, the 1/5 effect is always active)*
+- `auto=this(variable{opponentturn}) 5/1` - *(During opponents turn, the 5/1 effect is always active)*
   
 **Limitations:**
 - These restrictions were designed for continuous effects only.
-</font>  
+
 **Description:** Activated phase restrictions allow the effect to be activated only at certain times. The following keywords are available:
 
 - myturnonly - *(only usable in the card controller's turn)*
@@ -954,8 +970,8 @@ For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) s
 - my[- _(only usable in the respective phase in the card controller's turn. [phasename](phasename]only) is written without the square brackets and can be any phase name. You can see a list of available phase names in the section for [triggers|phase-based triggers]]([#phase-based))*
 
 **Examples:**
-- {T}:add{B} asSorcery - *(Tap this card: Add one black mana. Use this ability only when you could play a sorcery.)*
-- {3}:untap myupkeeponly - *(In your upkeep phase, you may pay 3 mana to untap this card.)*
+- `{T}:add{B} asSorcery` - *(Tap this card: Add one black mana. Use this ability only when you could play a sorcery.)*
+- `{3}:untap myupkeeponly` - *(In your upkeep phase, you may pay 3 mana to untap this card.)*
 
 **Limitations:**
 - These restrictions were designed for activated abilities so they probably won't work for continuous effects.
@@ -967,7 +983,7 @@ For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) s
 **Description:** limit limits how often the ability can be activated per turn
 
 **Example:**
-- {B}:add{W} limit:2 - *(activating this card lets the player turn 1 black mana into 1 white mana, but no more than 2 times per turn)_
+- `{B}:add{W} limit:2` - *(activating this card lets the player turn 1 black mana into 1 white mana, but no more than 2 times per turn)_
 
 ### ueot
 
@@ -996,12 +1012,12 @@ Many [effects|effects]]([#auto) in [rules have numbers as parameters: how many c
 - lifetotal
 - opponentlifetotal
 
-*Examples*:
-- auto=draw:X controller - _(draw one card for each mana paid for the "X" cost of this spell)_
-- auto=bury target(goblin) && life:p targetcontroller - _(bury target goblin, and give its controller an amount of life equal to that goblin's power)_
-- auto={T}:0/manacost target(elf) - _(target elf gains an amount of toughness equal to his converted manacost)_
+**Examples:**
+- `auto=draw:X controller` - _(draw one card for each mana paid for the "X" cost of this spell)_
+- `auto=bury target(goblin) && life:p targetcontroller` - _(bury target goblin, and give its controller an amount of life equal to that goblin's power)_
+- `auto={T}:0/manacost target(elf)` - _(target elf gains an amount of toughness equal to his converted manacost)_
 
-*Limitations:*
+**Limitations:**
 - Some [[#auto effects|effects]]([#auto|auto]]) can use this functionality, others can't. Thorough testing is advised.
 - For at least the following effects, this feature has been implemented: becomes, damage, draw, life, power/toughness modifiers (excluding counters), token (for the number of tokens)
 
@@ -1014,8 +1030,9 @@ In an attempt to simplify this, we introduced auto macros, a system that allows 
 Let's for example look at the code for cycling (as of 2011/11/12): *autohand={2}{cycle}:name(cycling) draw:1*. It is not super long to type, but ideally we would prefer to type cycling({2}) or something similar. The macros system allows to simplify things by writing the complex ability once, and associating it to a keyword.
 
 Here's and example:
-
-**#AUTO_DEFINE __CYCLING__($cost) $cost{cycle}:name(cycling) draw:1**
+```
+#AUTO_DEFINE __CYCLING__($cost) $cost{cycle}:name(cycling) draw:1
+```
 
 The syntax is simple: #AUTO_DEFINE [name and parameters](function) [ability code](actual).
 
@@ -1023,11 +1040,15 @@ In our example, we define the keyword ___CYCLING___ which takes a variable *$cos
 
 This then allows card coders to write:
 
-**autohand=__CYCLING__({2})**
+```
+autohand=__CYCLING__({2})
+```
 
 instead of 
 
-**autohand={2}{cycle}:name(cycling) draw:1**
+```
+autohand={2}{cycle}:name(cycling) draw:1
+```
 
 ### Important Notes
 
@@ -1045,7 +1066,10 @@ instead of
 
 Regular auto= rules are only active when the card is on the battlefield, they are ignored if the card is in any other zone. However, you may want to code effects which can be activated from the hand (without actually playing them), for example to code Cycling effects. For such effects, autohand= has been introduced.
 
-**Example:** autohand={2}:cycling
+**Example:** 
+```
+autohand={2}:cycling
+```
 
 **Limitations:** Currently, autohand= only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in autohand= lines.
 
@@ -1055,7 +1079,10 @@ This is a new feature, thorough testing is advised.
 
 **Description:** autograveyard is a key that allows you to specify effects which can be activated while the card is in your graveyard.
 
-**Example:** autograveyard={B}{B}:moveTo(myBattlefield)
+**Example:** 
+```
+autograveyard={B}{B}:moveTo(myBattlefield)
+```
 
 **Limitations:** Currently, autograveyard= only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in autohand= lines.
 
