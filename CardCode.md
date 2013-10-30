@@ -563,53 +563,58 @@ As you can see, there are no limitations in combining the different auto costs.
 - Note that for targeted sacrifice costs, you always have to add a target zone (usually _|myinplay_), otherwise the player will be able to sacrifice cards controlled by the opponent.
 
 <a name="auto triggers"/>
-## auto triggers
+==auto triggers==
 
 Triggers are effects that are executed not immediately, but when a certain event occurs. Each trigger defines the event that triggers it.
 
-Triggers are declared with the keyword _@_, and end with a colon _:_. The most basic trigger syntax is:
+Triggers are declared with the keyword `@`, and end with a colon `:` The most basic trigger syntax is:
 
-*@[trigger]([#target|target]]):{{{[effects|effect]](}}}[[#auto){{{]}}}**
+```
+*@[trigger]:{{{[}}}[[#auto effects|effect]]{{{]}}}*
+```
 
 The following triggers are available in Wagic:
-- [triggers|(various names)]]([#phase-based): trigger on phase start
-- [trigger on a card having changed zones
-- [[#@attacking|@attacking]]([#@movedto|@movedto]]:):trigger on a card declared as an attacker
-- [on a card declared as an blocker
-- [[#@blocked|@blocked]]([#@blocking|@blocking]]:trigger):trigger on an attacking card being blocked
-- [on an unblocked attacking card
-- [[#@damaged|@damaged]]([#@notblocked|@notblocked]]:trigger): trigger on a card or player being damaged
-- [on a card or player being combat damaged
-- [[#@noncombatdamaged|@noncombatdamaged]]([#@combatdamaged|@combatdamaged]]:trigger):trigger on a card or player being damaged by a noncombat source.
-- [trigger on a card becoming tapped
-- [[#@tappedformana|@tappedformana]]([#@tapped|@tapped]]:):trigger on a card becoming tapped for mana
-- [on a card becoming untapped
-- [[#@drawn|@drawn]]([#@untapped|@untapped]]:trigger):trigger related to each card draw
-- [when a card is put in graveyard this turn that was damaged by source
-- [[#@lifed|@lifed]]([#@vampired|@vampired]]:triggers):trigger related to life gain
-- [related to lifeloss
-- [[#@targeted|@targeted]]([#@lifeloss|@lifeloss]]:trigger):trigger related to a card being targeted
-- [related to cards being discarded
-- [[#@sacrificed|@sacrificed]]([#@discarded|@discarded]]:trigger):trigger related to cards being sacrificed
-- [related to when a card attacked alone
+  *  [phase-based triggers](#phase-based triggers): trigger on phase start
+  *  [`@movedto`](#@movedto): trigger on a card having changed zones
+  *  [`@attacking`](#@attacking): trigger on a card declared as an attacker
+  *  [`@blocking`](#@blocking): trigger on a card declared as an blocker
+  *  [`@blocked`](#@blocked): trigger on an attacking card being blocked
+  *  [`@notblocked`](#@notblocked): trigger on an unblocked attacking card
+  *  [`@damaged`](#@damaged): trigger on a card or player being damaged
+  *  [`@combatdamaged`](#@combatdamaged): trigger on a card or player being combat damaged
+  *  [`@noncombatdamaged`](#@noncombatdamaged): trigger on a card or player being damaged by a noncombat source.
+  *  [`@tapped`](#@tapped): trigger on a card becoming tapped
+  *  [`@tappedformana`](#@tappedformana): trigger on a card becoming tapped for mana
+  *  [`@untapped`](#@untapped): trigger on a card becoming untapped
+  *  [`@drawn`](#@drawn): trigger related to each card draw
+  *  [`@vampired`](#@vampired): triggers when a card is put in graveyard this turn that was damaged by source
+  *  [`@lifed`](#@lifed): trigger related to life gain
+  *  [`@lifeloss`](#@lifeloss): trigger related to lifeloss
+  *  [`@targeted`](#@targeted:): trigger related to a card being targeted
+  *  [`@discarded`](#@discarded): trigger related to cards being discarded
+  *  [`@sacrificed`](#@sacrificed): trigger related to cards being sacrificed
+  *  [`@attackedalone`](#@attackedalone): trigger related to when a card attacked alone
 
-**Limitation:**
-- It is currently not possible to pay a [[#auto cost|cost]]([#@attackedalone|@attackedalone]]:trigger) during a triggered effect.
+*Limitation:*
+  *  It is currently not possible to pay a [[#auto cost|cost]] during a triggered effect.
 
+<a name="phase-based triggers"/>
 ### phase-based triggers
 
-**@[[my|opponent|targetcontroller](next|each]) (beginofturn|untap|upkeep|draw|firstmain|combatbegins|attackers|blockers|combatdamage|combatends|secondmain|endofturn|cleanup|beforenextturn): [effect|effect]]([#auto)**
+```
+*@[next|each] [my|opponent|targetcontroller] (beginofturn|untap|upkeep|draw|firstmain|combatbegins|attackers|blockers|combatdamage|combatends|secondmain|endofturn|cleanup|beforenextturn): [[#auto effect|effect]]*
+```
 
 The effect will trigger at the beginning of the respective phase or step.
 
-The keywords "next" and "each" determine whether the effect will trigger only the "next" time that the given phase begins, or "each" time that a phase of this name begins (as long as the rule is active).
+The keywords `next` and `each` determine whether the effect will trigger only the "next" time that the given phase begins, or "each" time that a phase of this name begins (as long as the rule is active).
 
-The keywords "my", "opponent", and "targetcontroller"(??) determine whether only phases of the card's controller are counted ("my"), or only phases of the card controller's opponent ("opponent"). If neither of the three is specified, then both players' turns can fire the trigger.
+The keywords `my`, `opponent`, and `targetcontroller`(??) determine whether only phases of the card's controller are counted ("my"), or only phases of the card controller's opponent ("opponent"). If neither of the three is specified, then both players' turns can fire the trigger.
 
 **Examples:**
 
 | Expression | Meaning |
-|---------|---------|
+|------------|---------|
 | `@each my upkeep:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
 | `@each combatbegins:life:2 controller` | *(gives the card's controller 2 life at each of his upkeep phases)* |
 | `@next opponent end:draw:2 opponent` | *(lets the opponent draw 2 cards at the end of his next turn)* |
@@ -620,48 +625,58 @@ It is currently not possible to trigger an effect at the *end* of a phase or ste
 
 Some phases are currently "messy", and it's not guaranteed that triggers upon them will work. Specifically, the phase `beginofturn` may be over before all triggers had a chance to fire. The phases from `draw` to `secondmain` (including the two themselves) should be safe; for all others, thorough testing is advised.
 
+<a name="@movedto"/>
 ### @movedto
 
-**@movedTo([[from([[#target zones|zone]]([#target|target]])))]: [effects|effect]]([#auto)**
+```
+*@movedTo([[#target|target]]) [from([[#target zones|zone]])]: [[#auto effects|effect]]*
+```
 
 The effect will be executed whenever a card matching the target specifications comes from "zone". The "from" parameter is optional and defaults to "anywhere".
 
 Note that the first parameter is a target specification, not just a zone name. This means you can code rules like "Whenever a goblin comes into play ..." with a trigger `@movedTo(goblin|battlefield)`.
 
+<a name="@damaged"/>
 ### @damaged
 
-**@damaged([[from([[#target|target2]]([#target|target1]])))]: [effects|effect]]([#auto)**
+```
+*@damaged([[#target|target1]]) [from([[#target|target2]])]: [[#auto effects|effect]]*
+```
 
 The effect will be executed whenever a card (or player) matching the target1 specifications is damaged by a card matching the target2 specifications. The "from" part is optional and defaults to "any source".
 
 This trigger will fire on any kind of damage being dealt, not only combat damage. An activated ability "Tap this card to deal 1 damage to target player" would cause the trigger to fire as well.
 
+<a name="@tapped"/>
 ### @tapped
 
-**@tapped([[[#auto effects|effect]]([#target|target]]):)**
+```
+*@tapped([[#target|target]]): [[#auto effects|effect]]*
+```
 
 The effect will be executed whenever a card matching the target specifications get tapped.
 
 ## Special case trigger restrictions
-
-- note that not all of the triggers can use all of the restrictions, these were added on a "needed" basis.
-
-- [once: -this trigger will only fire once in its life time then become inactive
-- [trigger](trigger]) sourcenottap: -this trigger will only fire if the source is not tapped.
-- [sourcetap: -this trigger will only fire if the source is tapped.
-- [trigger](trigger]) opponentpoisoned:-this trigger will only fire if the opponent is poisoned.
-- [turnlimited:-this trigger will only fire once per turn.
+  *  note that not all of the triggers can use all of the restrictions, these were added on a "needed" basis.
+  *  `[trigger] once`: this trigger will only fire once in its life time then become inactive
+  *  `[trigger] sourcenottap`: this trigger will only fire if the source is not tapped.
+  *  `[trigger] sourcetap`: this trigger will only fire if the source is tapped.
+  *  `[trigger] opponentpoisoned`: this trigger will only fire if the opponent is poisoned.
+  *  `[trigger] turnlimited`: this trigger will only fire once per turn.
 
 ## auto conditions
 
-The conditions in this section govern whether or not an effect will be executed. Currently Wagic knows two special conditions, [[#kicker (condition)|kicker]](trigger]) and [### kicker (condition)
+The conditions in this section govern whether or not an effect will be executed. Currently Wagic knows two special conditions, [[#kicker (condition)|kicker]] and [[#may|may]].
 
-An effect that uses the term "kicker" in its auto= rule will only be executed if this card's [[#kicker (cost)|kicker cost]]([#may|may]].) was paid. Usually "kicker" is the first word in the auto= rule. See [(cost)|kicker (cost)]]([#kicker) for an example.
+
+### kicker (condition)
+
+An effect that uses the term "kicker" in its `auto=` rule will only be executed if this card's [[#kicker (cost)|kicker cost]] was paid. Usually `kicker` is the first word in the `auto=` rule. See [[#kicker (cost)|kicker (cost)]] for an example.
 
 kicker payment can be checked through restrictions using the following restriction check
 ```
-auto=if paid(kicker) then **ability**
-auto=ifnot paid(kicker) then **ability**
+auto=if paid(kicker) then [ability]
+auto=ifnot paid(kicker) then [ability]
 ```
 this allows you a very flexible way of coding effects, even those that replace a cards original form.
 
@@ -697,6 +712,8 @@ it is important that the draw replacement be the first thing in the string to pa
 
 **Limitations:** if you replace a draw with a draw ability, you need to use a subkeyword of draw:X , draw:2 noreplace. noreplace denotes that the draw was located in an ability that replaces draw effects, it runs the run ability a second time without sending a draw event.
 draw events and drawn card events are separate. 
+
+
 ### may
 
 The `may` keyword is used to represent the text "When ... comes into play, you may ... ". When this rule is executed, then player will see a menu pop up, which will allow him to choose the rule's effect or cancel. The effect following the `may` keyword will only be executed if the player chose to do so.
@@ -709,24 +726,24 @@ The `may` keyword is used to represent the text "When ... comes into play, you m
 **Limitations:**
 - `May` was designed for "comes into play" effects. It also works for triggers like the one in the last example. It may not work in other circumstances (e.g. in activated abilities), so thorough testing is advised for these cases.
 
-- If a card has more than one `may` rule active in a given situation, then these rules will compete with each other (see [effects|competing effects]]([#competing)). The player may choose one of them, but not more.
+- If a card has more than one `may` rule active in a given situation, then these rules will compete with each other (see [[#competing effects|competing effects]]). The player may choose one of them, but not more.
 
 <a name="auto effects"/>
-==auto effects==
+## auto effects
 
 A wide (and ever-increasing) range of effects is available for auto= rules. The following effects are currently supported:
 
 * [`cost:`](#auto cost)` bury `[`target`](#auto target) - destroys target, it cannot be regenerated
 
-*{{{[}}}[[#auto cost|cost]]:]destroy {{{[}}}[[#auto target|target]]{{{]}}}* - destroys target
+* [`cost:`](#auto cost)` destroy `[`target`](#auto target) - destroys target
 
-*{{{[}}}[[#auto cost|cost]]:]damage:n {{{[}}}[[#auto target|target]]|[[#auto playertarget|playertarget]]{{{]}}}* - does n damage to target. n may be a [[#auto parsed integers|variable]].
+* [`cost:`](#auto cost)` damage:n `[`target`](#auto target)|[`playertarget`](#auto playertarget) - does n damage to target. n may be a [variable](#auto parsed integers).
 
-*{{{[}}}[[#auto cost|cost]]:]regenerate {{{[}}}[[#auto target|target]]{{{]}}}* - regenerates target creature
+* [`cost:`](#auto cost)` regenerate `[`target`](#auto target) - regenerates target creature
 
-*{{{[}}}[[#auto cost|cost]]:]tap {{{[}}}[[#auto target|target]]{{{]}}}* - taps a target. If no target is available, taps the card itself
+* [`cost:`](#auto cost)` tap `[`target`](#auto target) - taps a target. If no target is available, taps the card itself
 
-*{{{[}}}[[#auto cost|cost]]:]untap {{{[}}}[[#auto target|target]]{{{]}}}* - untaps a target. If no target is available, untaps the card itself
+* [`cost:`](#auto cost)` untap `[`target`](#auto target) - untaps a target. If no target is available, untaps the card itself
 
 *{{{[}}}[[#auto cost|cost]]:]moveTo([[#target zones|zone]]) {{{[}}}[[#auto target|target]]{{{]}}}* - moves target card into specified zone. Allowed keywords for zone are those listed under [[#target zones|target zones]].
 
@@ -841,16 +858,16 @@ Note: For a card with Ninjutsu, you basically need 2 things: {N} as cost which m
 
 ### Cost Reduction/Manapool munipulation
 
-*mypoolsave([colorless | red | white | black | blue | green](#type|type])*))
-is a static ability for perminents that tells the game that while this is in play, the manapool is not to empty the listed color, the parameter
+`mypoolsave([colorless | red | white | black | blue | green])` is a static ability for perminents that tells the game that while this is in play, the manapool is not to empty the listed color, the parameter
 only allows listing one color at a time. multiple lines might be needed for some cards.
-*opponentpoolsave([| red | white | black | blue | green](colorless))
+
+`opponentpoolsave([colorless | red | white | black | blue | green])`
 same as above but for opponent manapool.
 
-add{MANA} doesntempty
+`add{MANA} doesntempty`
 doesntempty tag on mana producers tells the game that until end of turn this mana is not to be emptied from the manapool, it will empty all other untagged mana as normal.
 
-**altercost( [| red | white | black | blue | green](colorless) , -x )** - reduces the target card casting cost by x. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.)
+`altercost( [colorless | red | white | black | blue | green] , -x )` - reduces the target card casting cost by x. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.)
 
   *  (Example: Edgewalker uses
 ```
@@ -888,15 +905,15 @@ autolibrary=all( *|myhand ) resetcost
 
 ### Misc
 
-**name(...) && effect** - When used in an autoline it replaces an autoline's "ability" text with a custom ability name.
+`name(...) && effect` - When used in an autoline it replaces an autoline's "ability" text with a custom ability name.
 
 ### Deprecated keywords
 
-<strike>**{{{[cost|cost]](}}}[[#auto):]nocreatures** - target player cant play creatures this turn.</strike> (Please use maxCast instead)
+- <strike>**{{{[cost|cost]](}}}[[#auto):]nocreatures** - target player cant play creatures this turn.</strike> (Please use maxCast instead)
 
-<strike>**{{{[cost|cost]](}}}[[#auto):]nospells** - target player cant play spells this turn.</strike> (Please use maxCast instead)
+- <strike>**{{{[cost|cost]](}}}[[#auto):]nospells** - target player cant play spells this turn.</strike> (Please use maxCast instead)
 
-<strike>**{{{[cost|cost]](}}}[[#auto):]onlyonecast** - target player can only play 1 spell this turn</strike> (Please use maxCast instead)
+- <strike>**{{{[cost|cost]](}}}[[#auto):]onlyonecast** - target player can only play 1 spell this turn</strike> (Please use maxCast instead)
 
 ## multiple effects
 
@@ -911,28 +928,28 @@ Effects compete with each other if they have a cost and if that cost can be paid
 *Examples:*
 
 The following two effects (from a dual land) will compete. When the land is tapped for mana, the game will open a menu, which lets the player choose between the two effects:
-<pre>
+```
 auto={T}:add{B}
 auto={T}:add{G}
-</pre>
+```
 
 The following two effects would also compete, since the cost for both could be paid, so the game cannot know which effect the player wants to activate:
-<pre>
+```
 auto={G}:damage:1 target(goblin)
 auto={G}:untap target(elf)
-</pre>
+```
 
 The following two effects _would_ compete if the player has green mana in his manapool when selecting the card (because then both effects could be paid for, but _not_ if he has no green mana available (in that case there's only one effect available, and the game will execute this one automatically):
-<pre>
+```
 auto={1}:tap target(artifact)
 auto={G}:untap target(elf)
-</pre>
+```
 
 The following two effects would _not_ compete because they have no cost - both of them would be executed (although this would make the card a bit silly). The effects contradict each other, but that does _not_ cause them to compete. Effects only compete under the conditions described above.
-<pre>
+```
 auto=1/1
 auto=-1/-1
-</pre>
+```
 
 ### multiple effects for one cost
 
@@ -982,11 +999,11 @@ When playertarget is not specified, Wagic tries to use the most logical value fo
 <a name="auto restrictions"/>
 ## auto restrictions
 
-For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) segment) you can restrict when or how often they can be activated or how long they last. The following keywords are available:
+For activated abilities (i.e. [[#auto|auto]] rules with a [[#auto cost|cost]] segment) you can restrict when or how often they can be activated or how long they last. The following keywords are available:
 
-- [restrictions|phase restrictions]]([#phase) - allow the effect to be activated only at certain times
-- [- limits how often the ability can be activated per turn
-- [[#ueot|ueot]]([#limit|limit]]) - "until end of turn", forces the effect to end when the turn ends
+  *  [[#phase restrictions|phase restrictions]] - allow the effect to be activated only at certain times
+  *  [[#limit|limit]] - limits how often the ability can be activated per turn
+  *  [[#ueot|ueot]] - "until end of turn", forces the effect to end when the turn ends
 
 ### phase restrictions
 
@@ -1006,7 +1023,7 @@ For activated abilities (i.e. [rules with a [[#auto cost|cost]]([#auto|auto]]) s
 
 - `myturnonly` - *(only usable in the card controller's turn)*
 - `assorcery` - *(only usable when a sorcery could be played, i.e. in the card controller's first and second main phase)*
-- `my[phasename]only` - _(only usable in the respective phase in the card controller's turn. `[phasename]` is written without the square brackets and can be any phase name. You can see a list of available phase names in the section for [triggers|phase-based triggers]]([#phase-based))*
+- `my[phasename]only` - *(only usable in the respective phase in the card controller's turn. [phasename] is written without the square brackets and can be any phase name. You can see a list of available phase names in the section for [[#phase-based triggers|phase-based triggers]])*
 
 **Examples:**
 - `{T}:add{B} asSorcery` - *(Tap this card: Add one black mana. Use this ability only when you could play a sorcery.)*
@@ -1035,14 +1052,14 @@ Sometimes, however, the guess may be wrong, and you may want to explicitly tell 
 **Example**:
 
 An Enchantment that gives all cats +1/+1 (as long as it is in play), and also makes those cats unblockable for the turn in which it entered the battlefield, can be coded like this:
-<pre>
+```
 auto=lord(cat) 1/1
 auto=lord(cat) unblockable ueot
-</pre>
+```
 
 ## auto parsed integers
 
-Many [effects|effects]]([#auto) in [rules have numbers as parameters: how many cards to draw, how much life to give, how much power to add, etc. Usually, you simply write a fixed number into the rule. In many places, you can also use a variable instead of a fixed number. The following variables are available:
+Many [[#auto effects|effects]] in [[#auto|auto]] rules have numbers as parameters: how many cards to draw, how much life to give, how much power to add, etc. Usually, you simply write a fixed number into the rule. In many places, you can also use a variable instead of a fixed number. The following variables are available:
 
 - `X` - _(the amount of mana paid for the "X" of the spell cost of this card)_
 - `p` - _(the power of this card's target)_
@@ -1057,12 +1074,11 @@ Many [effects|effects]]([#auto) in [rules have numbers as parameters: how many c
 - `auto={T}:0/manacost target(elf)` - _(target elf gains an amount of toughness equal to his converted manacost)_
 
 **Limitations:**
-- Some [[#auto effects|effects]]([#auto|auto]]) can use this functionality, others can't. Thorough testing is advised.
-- For at least the following effects, this feature has been implemented: becomes, damage, draw, life, power/toughness modifiers (excluding counters), token (for the number of tokens)
+- Some [[#auto effects|effects]] can use this functionality, others can't. Thorough testing is advised.
+- For at least the following effects, this feature has been implemented: `becomes`, `damage`, `draw`, `life`, `power/toughness` modifiers (excluding counters), `token` (for the number of tokens)
 
 ## Auto Macros
 
-<font color="#008000">
 With time, the Wagic syntax for auto lines has evolved from a very simple series of keywords to a convoluted system, close to a programming language, with lots of exceptions and tribal knowledge.
 In an attempt to simplify this, we introduced auto macros, a system that allows to "summarize" a complex auto line into a simple keyword, actually a function accepting parameters. This is useful especially if you plan to code dozens of cards that share a complex ability.
 
@@ -1103,7 +1119,7 @@ autohand={2}{cycle}:name(cycling) draw:1
 - Macros are global. Wherever you define them in your card files, they will apply everywhere
 - **  We suggest to write all the macros in a single text file, inside the sets/primitives folder
 - Macros are simply "replaced" with the code they describe, through a simple text replacement algorithm.
-- **  For this reason, it is important to use unique macro names that cannot "conflict". For example, having a macro named "MACRO" and another one named "MACRO2" is a bad idea, because the string "MACRO" exists in the string "MACRO2". As a convention, we start and end all our macro names by "__", and we guarantee that we don't use "__" inside of the macro name anyplace else.
+- **  For this reason, it is important to use unique macro names that cannot "conflict". For example, having a macro named "MACRO" and another one named "MACRO2" is a bad idea, because the string "MACRO" exists in the string "MACRO2". As a convention, we start and end all our macro names by `__`, and we guarantee that we don't use `__` inside of the macro name anyplace else.
 </font>
 
 # autohand
