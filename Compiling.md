@@ -1,6 +1,6 @@
 # This page explains how to compile wagic
 
-Wagic's source code is currently hosted at [Googlecode](http://code.google.com/p/wagic/source/list).
+Wagic's source code is currently hosted at [Github](https://github.com/WagicProject/wagic).
 
 You might want to compile the game from the sources for various reasons. You want to play the game with the newest features which aren't present in the official release yet, or perhaps you want to add features to the game, or you want to see how to create a game with the JGE library, or you're trying to port Wagic to another platform, or trying to create a Pokemon card game, who knows ...
 
@@ -15,22 +15,20 @@ Thanks to JGE++, Wagic can be compiled for both Windows and the PSP. Compiling a
 ### Compiling for Windows
 
 1. Download and install Microsoft's [Visual C++ Express 2010](http://www.microsoft.com/express/Downloads/) (freeware)
-1. Download and install an SVN client - [Tortoise](http://tortoisesvn.tigris.org) is a popular one, and step 4 of this guide assumes that you're using either Tortoise or another SVN client that integrates with Windows Explorer.
-1. Somewhere on your hard disk, make a new folder for the Wagic source code. I'll call that folder "WagTheSource" in this guide, but you can (and may even want to ;) ) choose a different name.
-1. In Windows Explorer, right-click on the folder "WagTheSource". A context menu pops up. Click on "SVN Checkout...".
-1. A dialogue box pops up. In this dialogue box, under "URL of repository", enter the following address: http://wagic.googlecode.com/svn/trunk/ . Don't change any other settings, and click on "Ok".
-1. Tortoise will now download the latest revision of the Wagic source code to the folder "WagTheSource". *Note: If you use any other method to download the source, make sure that you get the source code for Wagic **and** the source code for JGE. If you've followed these instructions, then you don't have to worry about that.*
-1. Start Visual C++ Express. In the top menu bar, click on "File -> Open -> Project/Solution". Navigate to the file "WagTheSource\projects\mtg\mtg_vs2010.sln" and open it.
-1. Visual C++ Express will now read the structure of the source code files and folders, and display that structure in the "Solution Explorer" to the left of the screen.
-1. In the Solution Explorer, right-click on the topmost entry (which should read "Solution 'mtg' (2 projects)"). A context menu opens, click on "Clean Solution". The Output Window at the bottom on the screen should now show the information "Clean: 2 succeeded, 0 failed, 0 skipped"
-1. Still in the Solution Explorer, right-click on the folder "mtg" and choose "Build". Wait while Visual C++ compiles the source code. You will probably see some warnings (which you can ignore at this stage). When the process has finished, the bottom line in the output window should start with "Build: 2 succeeded, 0 failed". If the build has failed instead, then copy the error from the output window and ask for help in the [forum](http://wololo.net/forum/viewforum.php?f=6).
-1. You have now successfully built the program from the SVN sources. To actually play it, you have several alternatives:
-1. #  "**Clean**" method: Create a Wagic installation solely for playing the game. Copy everything from "WagTheSource\projects\mtg\bin" (including folders and subfolders) to a different location. There, start the file "template.exe" that has been created by the steps above. this "template.exe" is your Wagic executable. You can now play Wagic. Whenever you update the sources from the SVN, and/or compile them again, you have to repeat this step, to update the files in your "playing" installation.
-1. #  "**Easy**" method: Just start the file "template.exe" that has been created in "WagTheSource\projects\mtg\bin". This means that you use the files in your WagTheSource folder for playing. This has a small risk that your files get overwritten if you update the sources - for example if you have added a new AI deck from the forums, gave it the name deck51.txt, and we add a differrent deck51.txt to the SVN. Tortoise will detect such conflicts and either try to merge the files, or inform you that it can't solve the conflict.
-1. #  "**Debug**" method: You can further simplify the process by just clicking on the green "play" symbol (a green triangle pointing to the right) in VC 2008's icon bar. (If it doesn't work the first time, try it again, sometimes the program tries to build JGE and Wagic in the wrong order, but it will then work on the second attempt. Also, you'll have to specify Wagic's working directory - to do so, right-click on "mtg" in the solution explorer, click on "Properties" in the context menu that pops up, then (in the left pane of the dialogue that appears) double-click on "Configuration Properties", then click on "Debugging" slightly below, then (in the right pane) click into the empty space to the right of "Working Directory", and enter "bin" (*without* the quotes), then close the dialog with "Ok". If you don't do this, Wagic will not find its files and crash.) This will start Wagic in "Debug" mode. This is the same as option (b), with the additional advantage that *if* something goes wrong, you'll get a more meaningful error message, and the Visual C++ editor will show you the file and the line of code that caused the problem. All three are valuable pieces of information for the programmers, so please add them to your bug report if you post one.
-1. Enjoy the bleeding edge of Wagic development. Whenever you want to update Wagic, just right-click on the "WagTheSource" folder in Windows Explorer, and click on "SVN Update". Tortoise will then automatically update all files that need to. Then repeat steps 10 and 11. If Wagic does not work afterwards, repeat steps 9 to 11. If nothing else helps, one thing to try is to rename the WagTheSource folder, create a new one, and checkout the complete sources again as per step (4).
+2. Download and install a Git client - [Github for windows](http://windows.github.com/) is a popular one, and step 4 of this guide assumes that you're using it.
+3. Create a github account. TODO
+4. in Github for Windows, click on Clone repository. TODO: how to actually display the project to clone?
+5. Start Visual C++ Express. In the top menu bar, click on "File -> Open -> Project/Solution". Navigate to the file "WagTheSource\projects\mtg\mtg_vs2010.sln" and open it.
+6. Visual C++ Express will now read the structure of the source code files and folders, and display that structure in the "Solution Explorer" to the left of the screen.
+7. In the Solution Explorer, right-click on the topmost entry (which should read "Solution 'mtg' (2 projects)"). A context menu opens, click on "Clean Solution". The Output Window at the bottom on the screen should now show the information "Clean: 2 succeeded, 0 failed, 0 skipped"
+8. Still in the Solution Explorer, right-click on the folder "mtg" and choose "Build". Wait while Visual C++ compiles the source code. You will probably see some warnings (which you can ignore at this stage). When the process has finished, the bottom line in the output window should start with "Build: 2 succeeded, 0 failed". If the build has failed instead, then copy the error from the output window and ask for help in the [forum](http://wololo.net/forum/viewforum.php?f=6).
+9. You have now successfully built the program from the git sources. To actually play it, you have several alternatives:
+10. #  "**Clean**" method: Create a Wagic installation solely for playing the game. Copy everything from "WagTheSource\projects\mtg\bin" (including folders and subfolders) to a different location. There, start the file "template.exe" that has been created by the steps above. this "template.exe" is your Wagic executable. You can now play Wagic. Whenever you update the sources from the SVN, and/or compile them again, you have to repeat this step, to update the files in your "playing" installation.
+11. #  "**Easy**" method: Just start the file "template.exe" that has been created in "WagTheSource\projects\mtg\bin". This means that you use the files in your WagTheSource folder for playing. This has a small risk that your files get overwritten if you update the sources - for example if you have added a new AI deck from the forums, gave it the name deck51.txt, and we add a differrent deck51.txt to the SVN. Tortoise will detect such conflicts and either try to merge the files, or inform you that it can't solve the conflict.
+12. #  "**Debug**" method: You can further simplify the process by just clicking on the green "play" symbol (a green triangle pointing to the right) in VC 2008's icon bar. (If it doesn't work the first time, try it again, sometimes the program tries to build JGE and Wagic in the wrong order, but it will then work on the second attempt. Also, you'll have to specify Wagic's working directory - to do so, right-click on "mtg" in the solution explorer, click on "Properties" in the context menu that pops up, then (in the left pane of the dialogue that appears) double-click on "Configuration Properties", then click on "Debugging" slightly below, then (in the right pane) click into the empty space to the right of "Working Directory", and enter "bin" (*without* the quotes), then close the dialog with "Ok". If you don't do this, Wagic will not find its files and crash.) This will start Wagic in "Debug" mode. This is the same as option (b), with the additional advantage that *if* something goes wrong, you'll get a more meaningful error message, and the Visual C++ editor will show you the file and the line of code that caused the problem. All three are valuable pieces of information for the programmers, so please add them to your bug report if you post one.
+13. Enjoy the bleeding edge of Wagic development. Whenever you want to update Wagic, just right-click on the "WagTheSource" folder in Windows Explorer, and click on "SVN Update". Tortoise will then automatically update all files that need to. Then repeat steps 10 and 11. If Wagic does not work afterwards, repeat steps 9 to 11. If nothing else helps, one thing to try is to rename the WagTheSource folder, create a new one, and checkout the complete sources again as per step (4).
 
-*Note: The SVN builds are always a work in progress, and therefore the exe may have problems, or may not even start in the first place. If this happens to you, first reduce potential error sources by testing your new template.exe in a fresh unmodded install of Wagic, instead of a using a modded installation. If the problem persists, ask in the [forum](http://wololo.net/forum/) for help.*
+*Note: The Git repository always a work in progress, and therefore the binaries may have problems, or may not even start in the first place. If this happens to you, first reduce potential error sources by testing your new template.exe in a fresh unmodded install of Wagic, instead of a using a modded installation. If the problem persists, ask in the [forum](http://wololo.net/forum/) for help.*
 
 *Note 2: Compiling the sources for the first time may take quite long. Compiling them again after an update will be much quicker, since the compiler will only update the files that are affected by the changes.*
 
@@ -67,21 +65,21 @@ Target audience: users that know a bit how to use command line tools and have no
 ### Common Steps for all Platforms
 
 The steps to do:
-1. Have a compile environment on Linux (standard c libs, gcc and subversion command line tools installed)
+1. Have a compile environment on Linux (standard c libs, gcc and git command line tools installed)
 1. Installing Wagic dependancies (freetype, jpeg, gif, png, zip, glut & fmod3.75)
-1. Grab the Wagic sources from SVN
+1. Grab the Wagic sources from github
 
 The steps I did on Ubuntu:
 1. Have a compile environment on Linux
 1. **  I already had that but I guess:
 1. **   # “apt-get install gcc” should do the trick
-1. **   #  “apt-get install subversion” to get SVN command line tool
+1. **   #  “apt-get install git” to get git command line tool
 1. Installing Wagic dependancies
 1. #  apt-get install libfreetype-dev libjpeg-dev libgif-dev libpng-dev libz-dev libglut-dev
 1. # If you are running a newer version of Ubuntu you might have to do sudo apt-get install libfreetype6-dev libjpeg-dev libgif-dev libpng-dev libz-dev freeglut3-dev instead of what is above
 1. #  download fmod3.75 and put it in /usr/lib
-1. Grab the Wagic sources from SVN
-1. #  “svn checkout http://wagic.googlecode.com/svn/trunk/ wagic-read-only“ as written in googlecode Web site.
+1. Grab the Wagic sources from git
+1. #  git clone TODO
 
 ### Compiling for GNU/Linux
 
