@@ -12,7 +12,7 @@ This part of the article deals with compilation under a Windows environment.
 
 Thanks to JGE++, Wagic can be compiled for both Windows and the PSP. Compiling a Windows version helps a lot for debugging.
 
-### Compiling for Windows
+### Compiling on Windows for Windows
 
 1. Download and install Microsoft's [Visual C++ Express 2010](http://www.microsoft.com/express/Downloads/) (freeware)
 2. Download and install a Git client - [Github for windows](http://windows.github.com/) is a popular one, and step 4 of this guide assumes that you're using it.
@@ -32,7 +32,7 @@ Thanks to JGE++, Wagic can be compiled for both Windows and the PSP. Compiling a
 
 *Note 2: Compiling the sources for the first time may take quite long. Compiling them again after an update will be much quicker, since the compiler will only update the files that are affected by the changes.*
 
-### Compiling for the PSP
+### Compiling on Windows for the PSP
 
 To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method described here has successfully been tested on Vista and Windows XP machines (with version 0.11.1 of the minimalist PSP SDK). Please report any issues or success!
 
@@ -62,7 +62,7 @@ This comes from info from Jean on the forum and my personnal experience.
 
 Target audience: users that know a bit how to use command line tools and have notions of what a versionning system is. (I’m not sure I’m correct there)
 
-### Common Steps for all Platforms
+### Common Linux Steps for all target Platforms
 
 The steps to do:
 1. Have a compile environment on Linux (standard c libs, gcc and git command line tools installed)
@@ -81,7 +81,7 @@ The steps I did on Ubuntu:
 1. Grab the Wagic sources from git
 1. #  git clone TODO
 
-### Compiling for GNU/Linux
+### Compiling on Linux for GNU/Linux
 
 The steps to do:
 1. Compile JGE
@@ -100,7 +100,7 @@ Troubleshooting:
 1. To continue the compilation, edit the "Makefile", and then search for "-Werror", removing it from anywhere you find it.
 1. Sometimes, when generating the executable, the console may output a message saying that it skipped an incompatible "libboost_thread.a". This is generally not an issue. None the less, in some 64 bits systems, the compiled executable will give a "Segmentation Fault" error when trying to run it.
 
-### Compiling for PSP
+### Compiling on Linux for PSP
 
 The steps to do:
 1. Installing PSP SDK
@@ -144,7 +144,7 @@ Steps to do:
  pack-pbp EBOOT.PBP PARAM.SFO icon.png NULL pic0.png pic1.png NULL  data.psp NULL
 1. It will pack the EBOOT.PBP file with the signing on it.
 
-### Compiling for Windows
+### Compiling on Linux for Windows
 
 That should be doable with g++ but the make need to be changed and I don’t know how to do that.
 
