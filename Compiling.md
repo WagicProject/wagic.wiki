@@ -148,6 +148,51 @@ Steps to do:
 
 That should be doable with g++ but the make need to be changed and I don’t know how to do that.
 
+## Compiling for Android
+
+These instructions are command-line compiling on Linux for Android, but will also work on Windows using the appropriate command-line format.
+
+#### Required installations
+- Wagic source tree
+- Java JDK
+- Android NDK
+- Android SDK
+- Apache Ant
+
+#### Assumptions (change as required)
+- Wagic source directory = /wagic
+- Android NDK directory = /android-ndk
+- Android SDK directory = /android-sdk
+- Apache Ant directory = /apache-ant
+
+#### Steps
+1. Compile the Wagic source using the NDK.
+In the terminal type:
+```
+$ /android-ndk/ndk-build -C /wagic/projects/mtg/Android
+```
+where **-C** sets the Wagic Android source directory. After it has finished compiling, you will have two folders (armeabi and armeabi-v7a) in /wagic/projects/mtg/Android/libs.
+
+1. Set target Android platform.
+In the terminal type:
+```
+$ /android-sdk/tools/android list targets
+```
+It will list all of the installed Android target IDs for the platform we will use. In my case the target id is 11 (yours will most likely be different) for Android 2.3.3, so in the terminal type:
+```
+$ /android-sdk/tools/android update project -t 11 -p /wagic/projects/mtg/Android
+```
+where **-t** is the target ID and **-p** is the path for the Wagic Android source directory.
+
+1. Compile apk using Apache Ant. 
+In the terminal type:
+```
+$ /apache-ant/bin/ant debug -f /wagic/projects/mtg/Android
+```
+where **-f** indicates the path of the Wagic Android source directory and **debug** is for the debug version.  Alternatively, you can compile a release build by using **release** instead of **debug**.  You will have to enter in 2 passwords for the signing key,  which at this time are both 'password'.
+
+If successful, the apk (named Wagic-debug.apk or Wagic-release.apk) will be located in the /wagic/projects/mtg/Android/bin folder.
+
 ## General Notes
 
 This is probably obvious, but you don't need two different copies of the sources if you want to create both a Windows/Linux and a PSP version.
