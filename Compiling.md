@@ -6,27 +6,31 @@ You might want to compile the game from the sources for various reasons. You wan
 
 Compiling Wagic shouldn't be difficult, however you might need to have some basic in PSP programming or at least in bash or DOS shell commands to compile it for the PSP.
 
+## Getting the sources
+### For non-developers
+The simplest way is to get the latest Wagic master branch code located [here](https://github.com/WagicProject/wagic/archive/master.zip). It's a simple zip file that you can decompress it wherever you want. This method does not allow source update. Each time you want to update the sources, you need to re-download the zip file.
+
+### For developers
+No excuse for you to not use the full git power. So, if you're not familiar with Git, just read [GitHub help](https://help.github.com/), create an account, select your prefer Git client, fork or clone Wagic repository and start hacking around.
+
 ## Compiling on Windows
 
 This part of the article deals with compilation under a Windows environment.
 
-Thanks to JGE++, Wagic can be compiled for both Windows and the PSP. Compiling a Windows version helps a lot for debugging.
+Thanks to various portability layers, Wagic can be compiled for Mac, Windows, Linux, Android, iOS and of course PSP. Compiling a Windows version helps a lot for debugging.
 
 ### Compiling on Windows for Windows
 
 1. Download and install Microsoft's [Visual C++ Express 2010](http://www.microsoft.com/express/Downloads/) (freeware)
-2. Download and install a Git client - [Github for windows](http://windows.github.com/) is a popular one, and step 4 of this guide assumes that you're using it.
-3. Create a github account. TODO
-4. in Github for Windows, click on Clone repository. TODO: how to actually display the project to clone?
-5. Start Visual C++ Express. In the top menu bar, click on "File -> Open -> Project/Solution". Navigate to the file "WagTheSource\projects\mtg\mtg_vs2010.sln" and open it.
-6. Visual C++ Express will now read the structure of the source code files and folders, and display that structure in the "Solution Explorer" to the left of the screen.
-7. In the Solution Explorer, right-click on the topmost entry (which should read "Solution 'mtg' (2 projects)"). A context menu opens, click on "Clean Solution". The Output Window at the bottom on the screen should now show the information "Clean: 2 succeeded, 0 failed, 0 skipped"
-8. Still in the Solution Explorer, right-click on the folder "mtg" and choose "Build". Wait while Visual C++ compiles the source code. You will probably see some warnings (which you can ignore at this stage). When the process has finished, the bottom line in the output window should start with "Build: 2 succeeded, 0 failed". If the build has failed instead, then copy the error from the output window and ask for help in the [forum](http://wololo.net/forum/viewforum.php?f=6).
-9. You have now successfully built the program from the git sources. To actually play it, you have several alternatives:
-  1.  "**Clean**" method: Create a Wagic installation solely for playing the game. Copy everything from "WagTheSource\projects\mtg\bin" (including folders and subfolders) to a different location. There, start the file "template.exe" that has been created by the steps above. this "template.exe" is your Wagic executable. You can now play Wagic. Whenever you update the sources from the SVN, and/or compile them again, you have to repeat this step, to update the files in your "playing" installation.
-  2.  "**Easy**" method: Just start the file "template.exe" that has been created in "WagTheSource\projects\mtg\bin". This means that you use the files in your WagTheSource folder for playing. This has a small risk that your files get overwritten if you update the sources - for example if you have added a new AI deck from the forums, gave it the name deck51.txt, and we add a differrent deck51.txt to the SVN. Tortoise will detect such conflicts and either try to merge the files, or inform you that it can't solve the conflict.
-  3.  "**Debug**" method: You can further simplify the process by just clicking on the green "play" symbol (a green triangle pointing to the right) in VC 2008's icon bar. (If it doesn't work the first time, try it again, sometimes the program tries to build JGE and Wagic in the wrong order, but it will then work on the second attempt. Also, you'll have to specify Wagic's working directory - to do so, right-click on "mtg" in the solution explorer, click on "Properties" in the context menu that pops up, then (in the left pane of the dialogue that appears) double-click on "Configuration Properties", then click on "Debugging" slightly below, then (in the right pane) click into the empty space to the right of "Working Directory", and enter "bin" (*without* the quotes), then close the dialog with "Ok". If you don't do this, Wagic will not find its files and crash.) This will start Wagic in "Debug" mode. This is the same as option (b), with the additional advantage that *if* something goes wrong, you'll get a more meaningful error message, and the Visual C++ editor will show you the file and the line of code that caused the problem. All three are valuable pieces of information for the programmers, so please add them to your bug report if you post one.
-13. Enjoy the bleeding edge of Wagic development. Whenever you want to update Wagic, just right-click on the "WagTheSource" folder in Windows Explorer, and click on "SVN Update". Tortoise will then automatically update all files that need to. Then repeat steps 10 and 11. If Wagic does not work afterwards, repeat steps 9 to 11. If nothing else helps, one thing to try is to rename the WagTheSource folder, create a new one, and checkout the complete sources again as per step (4).
+2. Start Visual C++ Express. In the top menu bar, click on "File -> Open -> Project/Solution". Navigate to the file "{where you stored Wagic sources}\projects\mtg\mtg_vs2010.sln" and open it.
+3. Visual C++ Express will now read the structure of the source code files and folders, and display that structure in the "Solution Explorer" to the left of the screen.
+4. In the Solution Explorer, right-click on the topmost entry (which should read "Solution 'mtg' (2 projects)"). A context menu opens, click on "Clean Solution". The Output Window at the bottom on the screen should now show the information "Clean: 2 succeeded, 0 failed, 0 skipped"
+5. Still in the Solution Explorer, right-click on the folder "mtg" and choose "Build". Wait while Visual C++ compiles the source code. You will probably see some warnings (which you can ignore at this stage). When the process has finished, the bottom line in the output window should start with "Build: 2 succeeded, 0 failed". If the build has failed instead, then copy the error from the output window and ask for help in the [forum](http://wololo.net/forum/viewforum.php?f=6).
+6. You have now successfully built the program from the git sources. To actually play it, you have several alternatives:
+  1.  "**Clean**" method: Create a Wagic installation solely for playing the game. Copy everything from "{where you stored Wagic sources}\projects\mtg\bin" (including folders and subfolders) to a different location. There, start the file "template.exe" that has been created by the steps above. this "template.exe" is your Wagic executable. You can now play Wagic. Whenever you update the sources from the SVN, and/or compile them again, you have to repeat this step, to update the files in your "playing" installation.
+  2.  "**Easy**" method: Just start the file "template.exe" that has been created in "{where you stored Wagic sources}\projects\mtg\bin". This means that you use the files in your {where you stored Wagic sources} folder for playing. This has a small risk that your files get overwritten if you update the sources using git.
+  3.  "**Debug**" method: You can further simplify the process by just clicking on the green "play" symbol (a green triangle pointing to the right) in VC 2008's icon bar. (If it doesn't work the first time, try it again, sometimes the program tries to build JGE and Wagic in the wrong order, but it will then work on the second attempt. This will start Wagic in "Debug" mode. This is the same as option (2), with the additional advantage that *if* something goes wrong, you'll get a more meaningful error message, and the Visual C++ editor will show you the file and the line of code that caused the problem. All three are valuable pieces of information for the programmers, so please add them to your bug report if you post one.
+7. Enjoy the bleeding edge of Wagic development.
 
 *Note: The Git repository always a work in progress, and therefore the binaries may have problems, or may not even start in the first place. If this happens to you, first reduce potential error sources by testing your new template.exe in a fresh unmodded install of Wagic, instead of a using a modded installation. If the problem persists, ask in the [forum](http://wololo.net/forum/) for help.*
 
@@ -36,13 +40,12 @@ Thanks to JGE++, Wagic can be compiled for both Windows and the PSP. Compiling a
 
 To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method described here has successfully been tested on Vista and Windows XP machines (with version 0.11.1 of the minimalist PSP SDK). Please report any issues or success!
 
-1. Obtain the Wagic source  code as described in steps 2-6 of the "Compiling for Windows" guide. Make sure that you get both the "JGE" and the "projects" directory.
 1. Download and install a PSPSDK environment for windows, such as the [Minimalist PSP SDK](http://sourceforge.net/project/showfiles.php?group_id=223830) by Heimdall. Let the PSPSDK add its path to the system paths (the Minimalist SDK has an option for that which is on by default, just don't turn it off).
-1. Using a DOS command line shell, navigate to the JGE directory, and type "make clean" (and ENTER). This is to remove the old JGE library. (*Note: If you get a message "command not found" at this stage, then the PSPSDK's path information has not been installed correctly; repeat step (2).*)
-1. In the same directory, type "make" (and ENTER). It should create some files. The important one is named libjge300.a in the lib/psp/ folder. If there is no lib/psp/libjge300.a file in your JGE directory, or if this file is old, then something went bad.
-1. Go to the directory projects/mtg with a DOS shell
-1. Type "make clean" (and ENTER)
-1. Type "make" (and ENTER). This should create an EBOOT.PBP file in your projects/mtg folder. That's it!
+2. Using a DOS command line shell, navigate to the JGE directory, and type "make clean" (and ENTER). This is to remove the old JGE library. (*Note: If you get a message "command not found" at this stage, then the PSPSDK's path information has not been installed correctly; repeat step (2).*)
+3. In the same directory, type "make" (and ENTER). It should create some files. The important one is named libjge300.a in the lib/psp/ folder. If there is no lib/psp/libjge300.a file in your JGE directory, or if this file is old, then something went bad.
+4. Go to the directory projects/mtg with a DOS shell
+5. Type "make clean" (and ENTER)
+6. Type "make" (and ENTER). This should create an EBOOT.PBP file in your projects/mtg folder. That's it!
 
 *Note: If there haven't been any changes to the JGE library itself, then you obviously don't need to recreate it each time, so steps 3 and 4 are not necessary in this case. If you're not sure whether you need to compile JGE, then it's better to do it, to be on the safe side.*
 
@@ -55,55 +58,20 @@ To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method describ
 - _So, if you want to navigate to a directory called Games\WagTheSource\JGE, which sits on drive E:, you have to first type **E:** (and press Enter) and then type **cd \Games\WagTheSource\JGE** (and press Enter).
 
 ## Compiling on GNU/Linux
+Linux is one of the main development environment of Wagic developers. So, Linux has not one but 3 possible projects using either X, Qt or SDL. The most maintained Wagic frontend is Qt, so we'll cover only this method. Note that the same method works on Mac and Windows as well.
 
-This part describes how to compile on GNU/Linux. It may possible to compile on BSD systems by following a similar pattern (update this page if you manage to do it).
-
-This comes from info from Jean on the forum and my personnal experience.
-
-Target audience: users that know a bit how to use command line tools and have notions of what a versionning system is. (I’m not sure I’m correct there)
-
-### Common Linux Steps for all target Platforms
-
-The steps to do:
-
-1. Have a compile environment on Linux (standard c libs, gcc and git command line tools installed)
-1. Installing Wagic dependancies (freetype, jpeg, gif, png, zip, glut & fmod3.75)
-1. Grab the Wagic sources from github
-
-The steps I did on Ubuntu:
-
-1. Have a compile environment on Linux
-1. **  I already had that but I guess:
-1. **   # “apt-get install gcc” should do the trick
-1. **   #  “apt-get install git” to get git command line tool
-1. Installing Wagic dependancies
-1. #  apt-get install libfreetype-dev libjpeg-dev libgif-dev libpng-dev libz-dev libglut-dev
-1. # If you are running a newer version of Ubuntu you might have to do sudo apt-get install libfreetype6-dev libjpeg-dev libgif-dev libpng-dev libz-dev freeglut3-dev instead of what is above
-1. #  download fmod3.75 and put it in /usr/lib
-1. Grab the Wagic sources from git
-1. #  git clone TODO
-
-### Compiling on Linux for GNU/Linux
-
-The steps to do:
-
-1. Compile JGE
-1. Compile Wagic
-
-The steps I did on Ubuntu:
-
-1. Compile JGE
-1. #  If I compiled for another platform before, I usually do a “make clean”
-1. #  I went to JGE dir (cd JGE) and launch a “make linux“ (“make” works if no PSP SDK is installed)
-1. Compile Wagic
-1. #  If I compiled for another platform before, I usually do a “make clean”
-1. #  I went to Wagic dir (cd projects/mtg) and launch a “make linux“ (“make” works if no PSP SDK is installed)
+## Using QtCreator
+1. Install QtCreator using your Linux distribution package installation mechanism.
+2. Open QtCreator
+3. Navigate where you stored wagic sources and open "{where you stored Wagic sources}/projects/mtg/wagic-qt.pro"
+4. Go into "build" menu and select "rebuild all".
+5. To run the program simply press the green "run" arrow.
 
 Troubleshooting:
 
 1. Sometimes, the compiler might just not complete the compilation because of WARNING messages getting treated as ERRORS. If you come across one of those warnings, report it on the forums.
-1. To continue the compilation, edit the "Makefile", and then search for "-Werror", removing it from anywhere you find it.
-1. Sometimes, when generating the executable, the console may output a message saying that it skipped an incompatible "libboost_thread.a". This is generally not an issue. None the less, in some 64 bits systems, the compiled executable will give a "Segmentation Fault" error when trying to run it.
+2. To continue the compilation, edit the "wagic-qt.pro", and then search for "-Werror", removing it from anywhere you find it.
+3. Sometimes, when generating the executable, the console may output a message saying that it skipped an incompatible "libboost_thread.a". This is generally not an issue. None the less, in some 64 bits systems, the compiled executable will give a "Segmentation Fault" error when trying to run it.
 
 ### Compiling on Linux for PSP
 
