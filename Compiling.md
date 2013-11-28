@@ -65,11 +65,13 @@ Target audience: users that know a bit how to use command line tools and have no
 ### Common Linux Steps for all target Platforms
 
 The steps to do:
+
 1. Have a compile environment on Linux (standard c libs, gcc and git command line tools installed)
 1. Installing Wagic dependancies (freetype, jpeg, gif, png, zip, glut & fmod3.75)
 1. Grab the Wagic sources from github
 
 The steps I did on Ubuntu:
+
 1. Have a compile environment on Linux
 1. **  I already had that but I guess:
 1. **   # “apt-get install gcc” should do the trick
@@ -84,10 +86,12 @@ The steps I did on Ubuntu:
 ### Compiling on Linux for GNU/Linux
 
 The steps to do:
+
 1. Compile JGE
 1. Compile Wagic
 
 The steps I did on Ubuntu:
+
 1. Compile JGE
 1. #  If I compiled for another platform before, I usually do a “make clean”
 1. #  I went to JGE dir (cd JGE) and launch a “make linux“ (“make” works if no PSP SDK is installed)
@@ -96,6 +100,7 @@ The steps I did on Ubuntu:
 1. #  I went to Wagic dir (cd projects/mtg) and launch a “make linux“ (“make” works if no PSP SDK is installed)
 
 Troubleshooting:
+
 1. Sometimes, the compiler might just not complete the compilation because of WARNING messages getting treated as ERRORS. If you come across one of those warnings, report it on the forums.
 1. To continue the compilation, edit the "Makefile", and then search for "-Werror", removing it from anywhere you find it.
 1. Sometimes, when generating the executable, the console may output a message saying that it skipped an incompatible "libboost_thread.a". This is generally not an issue. None the less, in some 64 bits systems, the compiled executable will give a "Segmentation Fault" error when trying to run it.
@@ -103,11 +108,13 @@ Troubleshooting:
 ### Compiling on Linux for PSP
 
 The steps to do:
+
 1. Installing PSP SDK
 1. Compile JGE
 1. Compile Wagic
 
 The steps in details:
+
 1. Installing PSP SDK
 1. #  Go to [Minimalist PSPSDK Project Download Page on sourceforge](http://sourceforge.net/projects/minpspw/files/SDK%20%2B%20devpak/pspsdk%200.11.1/) and then grab the correct RPM or DEB that matches your system. Once you have the file, install it manually with your system installer (dpkg for Debian software packages). On some distributions, double clicking the RPM or DEB file gives you the option to install the package.
 1. #  Once installed, you need to add several environment variables.
@@ -131,17 +138,21 @@ The steps in details:
 ### Signing the EBOOT file on Linux
 
 Software required:
+
 1. wine. Install it typing "sudo apt-get install wine" on your console.
 
 Steps to do:
+
 1. Once the PSP EBOOT has finished compiling, you need to copy the "wagic.prx" file generated on your "projects/mtg/" folder to "pspsdk/" (inside your checked out source code of wagic). There you'll see a file named "signing.zip", unpack the zip file there. Once done, move the "wagic.prx" onto the bin folder, and on the bin folder remember to set the "execution" permission on the two exe files there.
 1. On your console, head to the bin folder ("pspsdk/bin", or either press F4 if your File Manager supports the Terminal feature) and then execute the next commands:
  wine fix-relocations.exe wagic.prx
  wine prxEncrypter.exe wagic.prx
 
-1. The two commands will show little, or no feedback, but they will generate an additional file. Then, copy the "wagic.prx" and "data.psp" back to the "projects/mtg/" folder, overriding any previous files.
+1. The two commands will show little, or no feedback, but they will generate an additional file. Then, copy
+the "wagic.prx" and "data.psp" back to the "projects/mtg/" folder, overriding any previous files.
 1. On your console then, into the "projects/mtg/" folder, execute the next command:
  pack-pbp EBOOT.PBP PARAM.SFO icon.png NULL pic0.png pic1.png NULL  data.psp NULL
+
 1. It will pack the EBOOT.PBP file with the signing on it.
 
 ### Compiling on Linux for Windows
