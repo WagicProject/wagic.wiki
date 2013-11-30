@@ -803,15 +803,15 @@ be used in anything if you use the ueot ability wrapper.
 
 * [`cost:`](#auto cost)`prevent:x` - damage prevention to single creatures and players. (Card examples:`Healing Salve`, `Battlefield Medic`)
 
-* [`cost:`](#auto cost)`rampage(p/t,n) `[[`target`](#auto target)] - Whenever target creature gets blocked, it gets `+p/+t` for each blocker beyond the `n`th. `n` defaults to `1`.
+* [`cost:`](#auto cost)`rampage(p/t,n) `[`target`](#auto target) - Whenever target creature gets blocked, it gets `+p/+t` for each blocker beyond the `n`th. `n` defaults to `1`.
 
-* [`cost:`](#auto cost)`draw:n `[[`playertarget`](#auto playertarget)] - draw `n` cards. `n` may be a [variable](#auto parsed integers).
+* [`cost:`](#auto cost)`draw:n `[`playertarget`](#auto playertarget) - draw `n` cards. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`life:n  `[[`playertarget`](#auto playertarget)] - gain `n` life. If `n` is negative, lose `-n` life. `n` may be a [variable](#auto parsed integers).
+* [`cost:`](#auto cost)`life:n  `[`playertarget`](#auto playertarget) - gain `n` life. If `n` is negative, lose `-n` life. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`deplete:n `[[`playertarget`](#auto playertarget)] - move `n` cards from the top of the library to the graveyard. `n` may be a [variable](#auto parsed integers).
+* [`cost:`](#auto cost)`deplete:n `[`playertarget`](#auto playertarget) - move `n` cards from the top of the library to the graveyard. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`discard:n `[[`playertarget`](#auto playertarget)] - randomly discard `n` cards
+* [`cost:`](#auto cost)`discard:n `[`playertarget`](#auto playertarget) - randomly discard `n` cards
 
 * `[$cost:] shuffle  [$playertarget]` - shuffles the library of playertarget. Usually used in conjunction with other effect that affect the library without shuffling it by themselves. For example, "Pay {U}: Shuffle this card back into your library" can be coded as `{U}:moveto(this|mylibrary) && shuffle`
 
