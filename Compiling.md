@@ -60,7 +60,7 @@ To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method describ
 ## Compiling on GNU/Linux
 Linux is one of the main development environment of Wagic developers. So, Linux has not one but 3 possible projects using either X, Qt or SDL. The most maintained Wagic frontend is Qt, so we'll cover only this method. Note that the same method works on Mac and Windows as well.
 
-## Using QtCreator
+## Compiling on Linux for Linux using QtCreator
 1. Install QtCreator using your Linux distribution package installation mechanism.
 2. Open QtCreator
 3. Navigate where you stored wagic sources and open "{where you stored Wagic sources}/projects/mtg/wagic-qt.pro"
