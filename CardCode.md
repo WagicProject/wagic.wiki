@@ -1128,7 +1128,7 @@ autohand={2}{cycle}:name(cycling) draw:1
 
 **Description:** autohand is a recently introduced key that allows you to specify effects which can be activated while the card is in your hand.
 
-Regular auto= rules are only active when the card is on the battlefield, they are ignored if the card is in any other zone. However, you may want to code effects which can be activated from the hand (without actually playing them), for example to code Cycling effects. For such effects, `autohand=` has been introduced.
+Regular `auto=` rules are only active when the card is on the battlefield, they are ignored if the card is in any other zone. However, you may want to code effects which can be activated from the hand (without actually playing them), for example to code Cycling effects. For such effects, `autohand=` has been introduced.
 
 **Example:** 
 ```
@@ -1148,7 +1148,7 @@ This is a new feature, thorough testing is advised.
 autograveyard={B}{B}:moveTo(myBattlefield)
 ```
 
-**Limitations:** Currently, autograveyard= only works for activated abilities (i.e. rules with a [cost|cost]]([#auto) segment). Continuous effects or triggers cannot be coded in autohand= lines.
+**Limitations:** Currently, `autograveyard=` only works for activated abilities (i.e. rules with a [cost](#auto cost) segment). Continuous effects or triggers cannot be coded in `autohand=` lines.
 
 # alias
 
