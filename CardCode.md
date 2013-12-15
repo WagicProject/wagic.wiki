@@ -736,29 +736,29 @@ The `may` keyword is used to represent the text "When ... comes into play, you m
 
 A wide (and ever-increasing) range of effects is available for auto= rules. The following effects are currently supported:
 
-* [`cost:`](#auto cost)` bury `[`target`](#auto target) - destroys target, it cannot be regenerated
+* `[cost:] bury [target]` - destroys target, it cannot be regenerated
 
-* [`cost:`](#auto cost)` destroy `[`target`](#auto target) - destroys target
+* `[cost:] destroy [target]` - destroys target
 
-* [`cost:`](#auto cost)` damage:n `[`target`](#auto target)|[`playertarget`](#auto playertarget) - does n damage to target. n may be a [variable](#auto parsed integers).
+* `[cost:] damage:n [target|playertarget]` - does n damage to target. n may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)` regenerate `[`target`](#auto target) - regenerates target creature
+* `[cost:] regenerate [target]` - regenerates target creature
 
-* [`cost:`](#auto cost)` tap `[`target`](#auto target) - taps a target. If no target is available, taps the card itself
+* `[cost:] tap [target]` - taps a target. If no target is available, taps the card itself
 
-* [`cost:`](#auto cost)` untap `[`target`](#auto target) - untaps a target. If no target is available, untaps the card itself
+* `[cost:] untap [target]` - untaps a target. If no target is available, untaps the card itself
 
-* [`cost:`](#auto cost)` moveTo(zone) `[`target`](#auto target) - moves target card into specified zone. Allowed keywords for `zone` are those listed under [`target zone`](#target zones).
+* `[cost:] moveTo($zone) [target]` - moves target card into specified zone. Allowed keywords for `zone` are those listed under [`target zone`](#target zones).
 
-* [ [`cost:`](#auto cost)][-][[#abilities|ability]]  [ [`target`](#auto target) ] * - gives ability to target. "ability" can be any of the keywords described in the ability section previously. For auras, instants and sorceries, cost is usually empty. For instants, sorceries, and activated abilities, the effect lasts until end of turn. For auras, it lasts as long as the aura is present. If a minus sign is used, this removes the ability from the target.
+* `[cost:] [$ability] [target]` * - gives ability to target. "ability" can be any of the keywords described in the ability section previously. For auras, instants and sorceries, cost is usually empty. For instants, sorceries, and activated abilities, the effect lasts until end of turn. For auras, it lasts as long as the aura is present. If a minus sign is used, this removes the ability from the target.
 
-* [`cost:`](#auto cost)` n/m `[`target`](#auto target) - gives +n/+m (+n power and +m toughness) to the target creature. n and m can be negative, or zero, or [variables](#auto parsed integers). For auras, instants and sorceries, cost is usually empty. For instants, sorceries, and activated abilities, the effect lasts until end of turn. For auras, it lasts as long as the aura is present.
+* `[cost:] n/m [target]` - gives +n/+m (+n power and +m toughness) to the target creature. n and m can be negative, or zero, or [variables](#auto parsed integers). For auras, instants and sorceries, cost is usually empty. For instants, sorceries, and activated abilities, the effect lasts until end of turn. For auras, it lasts as long as the aura is present.
 
-* [`cost:`](#auto cost)` counter(p/t,n,name) `[`target`](#auto target) - put n p/t counters on target creature. If n is negative, remove -n p/t counters from target creature. n defaults to 1. Name can be any name you can imagine acommon example counters with the name `Charge`: `counter(0/0,1,Charge)`.
+* `[cost:] counter(p/t,n,name) [target]` - put n p/t counters on target creature. If n is negative, remove -n p/t counters from target creature. n defaults to 1. Name can be any name you can imagine acommon example counters with the name `Charge`: `counter(0/0,1,Charge)`.
 
-* [`cost:`](#auto cost)`add{mana}` - Mana producer. Adds mana if the user pays [[#auto cost|cost]]. [[#auto cost|Cost]] can be emtpy, or contain only {t}, which is the case for basic lands.
+* `[cost:] add{mana}` - Mana producer. Adds mana if the user pays [cost](#auto cost) . [cost](#auto cost) can be emtpy, or contain only `{t}`, which is the case for basic lands.
 
-* [ [`cost:`](#auto cost)]token([[#name|name]],[[#subtype|types]], p/t,[[#abilities|abilities]] [[#color|colors]])[  * n]* - puts n tokens with name "name", types "types", power p, toughness t, abilities "abilities" and colors "colors" into play. Default value for n is 1. n may also be a [[#auto parsed integers|variable]]. An example (Dragon Roost (10E)): 
+* `[cost:] token(name,types], p/t, [[$abilities]] [[$colors]])[  * n]` * - puts n tokens with name "name", types "types", power p, toughness t, abilities "abilities" and colors "colors" into play. Default value for n is 1. n may also be a [variable](#auto parsed integers). An example (Dragon Roost (10E)): 
 
 ```
 auto={5}{R}{R}:token(Dragon,creature dragon, 5/5,flying red)
@@ -766,52 +766,52 @@ auto={5}{R}{R}:token(Dragon,creature dragon, 5/5,flying red)
 
 Note: If you have specified the token in any _cards.dat file as its own card (with [rarity](#rarity) `T` and [id](#id) `i`), then you can simplify the command to: _ `cost:token(i)[  * n]`. It is recommended to use the negative id of the token-creating card as the id for the token, to prevent incompatibilities.
 
-* [`cost:`](#auto cost)`cycling` - sends the card to the graveyard and draws a new one from the library
+* `[$cost:] cycling` - sends the card to the graveyard and draws a new one from the library
 
-* [`cost:`](#auto cost)`fizzle `[`target`](#auto target) - cancel a spell on the stack. The [target zone](#target zones) defaults to `stack`.
+* `[$cost:] fizzle $target` - cancel a spell on the stack. The [target zone](#target zones) defaults to `stack`.
 
-* [`cost:`](#auto cost)]`copy `[`target`](#auto target) - become a copy of target (used for clone)
+* `[$cost:] copy $target` - become a copy of target (used for clone)
 
-* [`cost:`](#auto cost)]`becomes(subtype, p/t, abilities, colors) `[`target`](#auto target) - target becomes a card of types "types", power p, toughness t, abilities "abilities" and colors "colors". p and t may be [[#auto parsed integers|variables]]. Cannot be used for activated abilities yet. Note: This feature is still experimental and needs thorough testing.
+* `[$cost:] becomes(subtype, p/t, abilities, colors) $target` - target becomes a card of types "types", power p, toughness t, abilities "abilities" and colors "colors". p and t may be [[#auto parsed integers|variables]]. Cannot be used for activated abilities yet. Note: This feature is still experimental and needs thorough testing.
 
-* [`cost:`](#auto cost)]`transforms(types or subtypes,color,ability)` - similar to `becomes`. The main difference is that you can change single parameters of a permanent like only color or type. -- (Card examples:`Memnarch`, `Wild Mongrel`)
+* `[$cost:] transforms($types or $subtypes,$color,$ability)` - similar to `becomes`. The main difference is that you can change single parameters of a permanent like only color or type. -- (Card examples:`Memnarch`, `Wild Mongrel`)
 
-* [`cost:`](#auto cost)]`equip `[`target`](#auto target) - equips target with the card. target defaults to `creature|myBattlefield`. Can only be activated in the controller's main phases.
+* `[$cost:] equip [$target]` - equips target with the card. target defaults to `creature|myBattlefield`. Can only be activated in the controller's main phases.
 
-* [`cost:`](#auto cost)]`attach  `[`target`](#auto target) - same as `equip`, but can be used anytime its controller has priority.
+* `[$cost:] attach [$target]` - same as `equip`, but can be used anytime its controller has priority.
 
-* `protection from(`[`target`](#auto target)`)` - gives the card protection from all cards that match the criteria specified in target. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.)
+* `protection from($target)` - gives the card protection from all cards that match the criteria specified in target. Cannot be used in activated abilities or sorceries/instants. Can be used as continuous effect (as a permanent ability of the card, or transferred via aura / lord / etc.)
 
-* `cantbeblockedby(`[`target`](#auto target)`)` - makes the card unblockable by creatures that match the criteria specified in target. Can be used in anything if you use the ueot ability wrapper.
+* `cantbeblockedby($target)` - makes the card unblockable by creatures that match the criteria specified in target. Can be used in anything if you use the ueot ability wrapper.
 
-* `cantbeblockeof([`[`target`](#auto target)`)` - makes the target unable to block creatures that match the criteria specified in target. Can be used in anything if you use the ueot ability wrapper.
+* `cantbeblockeof($target)` - makes the target unable to block creatures that match the criteria specified in target. Can be used in anything if you use the ueot ability wrapper.
 
 * `cantbeblockerof(this)` - makes the source card unblockable by the targeted creatures. Can
 be used in anything if you use the ueot ability wrapper.
 
-* [`cost:`](#auto cost)`maxCast(`[`target`](#auto target)`)n` - sets the Maximum number of spells (defined by target) a player can cast (move to the stack) per turn
+* `[$cost:] maxCast($target) $n` - sets the Maximum number of spells (defined by target) a player can cast (move to the stack) per turn
 
-* [`cost:`](#auto cost)`maxPlay(`[`target`](#auto target)`)n` - sets the Maximum number of cards (defined by target) a player can put into play (move to the battlefield) per turn. The difference with maxCast is that maxPlay can be used on cards that don't use the stack, such as lands.
+* `[$cost:] maxPlay($target) $n` - sets the Maximum number of cards (defined by target) a player can put into play (move to the battlefield) per turn. The difference with maxCast is that maxPlay can be used on cards that don't use the stack, such as lands.
 
-* [`cost:`](#auto cost)`preventallcombatdamage [to(`[`target1`](#auto target)] `[from(`[`target2`](#auto target)`)]` - no combat damage can be dealt from creatures matching the target2 specification to targets matching the target1 specification, for the duration of this effect. `from()` and `to()` are both optional and default to "anyone". This is a fairly recent feature, thorough testing is advised.
+* `[$cost:] preventallcombatdamage [to($target1] [from($target2)]` - no combat damage can be dealt from creatures matching the target2 specification to targets matching the target1 specification, for the duration of this effect. `from()` and `to()` are both optional and default to "anyone". This is a fairly recent feature, thorough testing is advised.
 
-* [`cost:`](#auto cost)`fog` - This is similar to `preventallcombatdamage`, which only worked for instants and sorceries. `Fog` works only for permanents and is used in combination with `oneshot`
+* `[$cost:] fog` - This is similar to `preventallcombatdamage`, which only worked for instants and sorceries. `Fog` works only for permanents and is used in combination with `oneshot`
 
-* [`cost:`](#auto cost)`preventallnoncombatdamage [to(`[`target1`](#auto target)] `[from(`[`target2`](#auto target)`)]` - Extension of preventallcombatdamage, prevents all noncombat damage [from a target to a target].
+* `[$cost:] preventallnoncombatdamage [to($target1] [from($target2)]` - Extension of preventallcombatdamage, prevents all noncombat damage [from a target to a target].
 
-* [`cost:`](#auto cost)`preventalldamage [to(`[`target1`](#auto target)] `[from(`[`target2`](#auto target)`)]` - Extension of `preventallcombatdamage`, prevents all damage (=combat damage + noncombat damage) [from a target to a target].</font>
+* `[$cost:] preventalldamage [to($target1] [from($target2)]` - Extension of `preventallcombatdamage`, prevents all damage (=combat damage + noncombat damage) [from a target to a target].
 
-* [`cost:`](#auto cost)`prevent:x` - damage prevention to single creatures and players. (Card examples:`Healing Salve`, `Battlefield Medic`)
+* `[$cost:] prevent:x` - damage prevention to single creatures and players. (Card examples:`Healing Salve`, `Battlefield Medic`)
 
-* [`cost:`](#auto cost)`rampage(p/t,n) `[`target`](#auto target) - Whenever target creature gets blocked, it gets `+p/+t` for each blocker beyond the `n`th. `n` defaults to `1`.
+* `[$cost:] rampage(p/t,n) [$target]` - Whenever target creature gets blocked, it gets `+p/+t` for each blocker beyond the `n`th. `n` defaults to `1`.
 
-* [`cost:`](#auto cost)`draw:n `[`playertarget`](#auto playertarget) - draw `n` cards. `n` may be a [variable](#auto parsed integers).
+* `[$cost:] draw:n [$playertarget]` - draw `n` cards. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`life:n  `[`playertarget`](#auto playertarget) - gain `n` life. If `n` is negative, lose `-n` life. `n` may be a [variable](#auto parsed integers).
+* `[$cost:] life:n [$playertarget]` - gain `n` life. If `n` is negative, lose `-n` life. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`deplete:n `[`playertarget`](#auto playertarget) - move `n` cards from the top of the library to the graveyard. `n` may be a [variable](#auto parsed integers).
+* `[cost:] deplete:n [$playertarget]` - move `n` cards from the top of the library to the graveyard. `n` may be a [variable](#auto parsed integers).
 
-* [`cost:`](#auto cost)`discard:n `[`playertarget`](#auto playertarget) - randomly discard `n` cards
+* `[$cost:] discard:n [$playertarget]` - randomly discard `n` cards
 
 * `[$cost:] shuffle  [$playertarget]` - shuffles the library of playertarget. Usually used in conjunction with other effect that affect the library without shuffling it by themselves. For example, "Pay {U}: Shuffle this card back into your library" can be coded as `{U}:moveto(this|mylibrary) && shuffle`
 
