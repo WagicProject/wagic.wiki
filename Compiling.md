@@ -64,7 +64,8 @@ Linux is one of the main development environment of Wagic developers. So, Linux 
 1. Install QtCreator using your Linux distribution package installation mechanism.
 2. Open QtCreator
 3. Navigate where you stored wagic sources and open "{where you stored Wagic sources}/projects/mtg/wagic-qt.pro"
-4. Go into "build" menu and select "rebuild all".
+4. By default, the console wagic without UI is built. To build the graphic version, go into projects/build steps/qmake and adds CONFIG+=graphics.
+5. Go into "build" menu and select "rebuild all".
 5. To run the program simply press the green "run" arrow.
 
 Troubleshooting:
