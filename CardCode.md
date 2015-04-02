@@ -264,7 +264,7 @@ toughness=5
 <a name="text"/>
 # text
 
-**Description:** text is a text describing the effects of the card.
+**Description:** text is a text describing the effects of the card. If the text contains a nel line (\n or back returns), then the remaining text would not be displayed, the cpncention is to sepparate with " -- " instead of a new line. 
 
 **Example:** 
 ```
