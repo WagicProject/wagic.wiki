@@ -146,38 +146,38 @@ These instructions are command-line compiling on Linux for Android, but will als
 - Apache Ant directory = /apache-ant
 
 #### Steps
-*NOTE:* as of commit c3583ade01ae3c76677bf97a0d683219cafa3f67, the ndk process fails because it cannot resolve "WAGIC_RESOURCE_NAME".  An attempt to call this in the root mtg folder allowed compilation, but the running APK could not download the resources file on startup:
-```
-$ ant update
-```
+**NOTE:** as of commit [c3583ad](https://github.com/WagicProject/wagic/commit/c3583ade01ae3c76677bf97a0d683219cafa3f67), the ndk process fails because it cannot resolve "WAGIC_RESOURCE_NAME".  This build process has been updated with workarounds to alleviate that issue.  For explanation, refer to issue #[608](https://github.com/WagicProject/wagic/issues/608) 
 
-1. Compile the Wagic source using the NDK.
-In the terminal type:
-```
-$ /android-ndk/ndk-build -C /wagic/projects/mtg/Android
-```
-where **-C** sets the Wagic Android source directory. After it has finished compiling, you will have two folders (armeabi and armeabi-v7a) in /wagic/projects/mtg/Android/libs.
+##### Issue Workaround
+1. Create required environment variable  
+`$ export RELEASE_NAME=latest-master`
 
-1. Set target Android platform.
-In the terminal type:
-```
-$ /android-sdk/tools/android list targets
-```
-It will list all of the installed Android target IDs for the platform we will use. In my case the target id is 11 (yours will most likely be different) for Android 2.3.3, so in the terminal type:
-```
-$ /android-sdk/tools/android update project -t 11 -p /wagic/projects/mtg/Android
-```
+1. Update projects/mtg/include/Wagic_Version.h
+   1. navigate to projects/mtg/ directory  
+   1. In the terminal type:  
+`$ ant build.wagic.header`
+
+
+##### Build process
+1. Compile the Wagic source using the NDK.  
+In the terminal type:  
+`$ /android-ndk/ndk-build -C /wagic/projects/mtg/Android`  <p>
+where **-C** sets the Wagic Android source directory. You can also add the switch -j with a number of jobs (aka -j8 for 8 jobs) to compile faster.
+After it has finished compiling, you will have two folders (armeabi and armeabi-v7a) in /wagic/projects/mtg/Android/libs.
+
+1. Set target Android platform.  
+In the terminal type:  
+`$ /android-sdk/tools/android list targets`  <p>
+It will list all of the installed Android target IDs for the platform we will use. In my case the target id is 11 (yours will most likely be different) for Android 2.3.3, so in the terminal type:  
+`$ /android-sdk/tools/android update project -t 11 -p /wagic/projects/mtg/Android`  <p>
 where **-t** is the target ID and **-p** is the path for the Wagic Android source directory.
 
-1. Compile apk using Apache Ant. 
-In the terminal type:
-```
-$ /apache-ant/bin/ant debug -f /wagic/projects/mtg/Android
-```
+1. Compile apk using Apache Ant.  
+In the terminal type:  
+`$ /apache-ant/bin/ant debug -f /wagic/projects/mtg/Android`  <p>
 where **-f** indicates the path of the Wagic Android source directory and **debug** is for the debug version.  Alternatively, you can compile a release build by using **release** instead of **debug**.  You will have to enter in 2 passwords for the signing key,  which at this time are both 'password'.
 
 If successful, the apk (named Wagic-debug.apk or Wagic-release.apk) will be located in the /wagic/projects/mtg/Android/bin folder.
-
 ## General Notes
 
 This is probably obvious, but you don't need two different copies of the sources if you want to create both a Windows/Linux and a PSP version.
