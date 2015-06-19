@@ -146,6 +146,11 @@ These instructions are command-line compiling on Linux for Android, but will als
 - Apache Ant directory = /apache-ant
 
 #### Steps
+1. NOTE: as of commit #c3583ade01ae3c76677bf97a0d683219cafa3f67 you have to first run this in the root mtg folder in order to get "WAGIC_RESOURCE_NAME" to resolve:
+```
+$ ant update
+```
+
 1. Compile the Wagic source using the NDK.
 In the terminal type:
 ```
