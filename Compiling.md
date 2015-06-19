@@ -146,7 +146,7 @@ These instructions are command-line compiling on Linux for Android, but will als
 - Apache Ant directory = /apache-ant
 
 #### Steps
-1. NOTE: as of commit #c3583ade01ae3c76677bf97a0d683219cafa3f67 you have to first run this in the root mtg folder in order to get "WAGIC_RESOURCE_NAME" to resolve:
+*NOTE:* as of commit #c3583ade01ae3c76677bf97a0d683219cafa3f67, the ndk process fails because it cannot resolve "WAGIC_RESOURCE_NAME".  An attempt to call this in the root mtg folder allowed compilation, but the running APK could not download the resources file on startup:
 ```
 $ ant update
 ```
