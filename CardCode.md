@@ -282,6 +282,7 @@ The following abilities are supported:
 
 - `absorb`
 - `affinityartifacts` / `affinityforests` / `affinitygreencreatures` / `affinityislands` / `affinitymountains` / `affinityplains` / `affinityswamps`
+- `canplayfromgraveyard` *(controller can play cards from graveyard as though it were in your hand)*
 - `cantattack`
 - `cantblock`
 - `cantlifelose` *(controller can't lose by getting to 0 life or below)*
@@ -312,10 +313,14 @@ The following abilities are supported:
 - `infect`
 - `intimidate`
 - `leyline` *Enables the coding of the Leyline cycles*
+- `librarydeath` / `shufflelibrarydeath` *(cards are moved to the library instead of putting in graveyard)*
 - `lifelink`
+- `lure`
 - `mustattack`
+- `mygraveexiler` / `oppgraveexiler` *(exile cards instead of putting in graveyard)*
 - `nofizzle` *(cannot be countered)*
 - `nomaxhand` *(controller has no maximum max hand)*
+- `nolegend` *(legendary supertypes are not limited)*
 - `opponentshroud` *(cannot be targeted by spells or abilities that the opponent controls)*
 - `persist`
 - `phantom` *(prevents damage and remove one +1/+1 counter. Card examples:Phantom Centaur,Phantom Nishoba)*
@@ -328,8 +333,10 @@ The following abilities are supported:
 - `retrace`
 - `shadow`
 - `shroud`
+- `soulbond`
 - `storm`
 - `sunburst`
+- `tokenizer` *(doubles the amount of tokens produced.. cumulative)*
 - `trample`
 - `treason` *(card with `abilities=treason` will be sacrificed at the end of the turn. Card example:Sneak Attack)*
 - `unblockable` *(note that there's also `cantbeblockedby(target_type)` available as an auto rule)*
@@ -423,7 +430,7 @@ A target can be followed by a string inside brackets (`[]`) to give more specifi
 - `redandwhite`
 
 
-Keywords inside brackets can be prefixed by a minus (`-`) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped.
+Keywords inside brackets can be prefixed by a minus (`-`) sign that means "not". For example, `-tapped` means "not tapped", i.e. untapped, or `-multicolor` means "not multicolored", i.e. monocolored.
 
 Keywords inside brackets are separated by a semicolon (`;`). Currently, the relation between these restrictions is "or" if there is no minus sign inside the brackets and if the restrictions are of the same kind (for example, both are colors, or both are abilities), and "and" otherwise. (??) This has led to confusion and will probably change in the future.
 
@@ -538,9 +545,11 @@ If an auto rule has a cost, then this denotes an activated ability of this card.
 - `{E}/{E(target|zone)}` _(Exiles something as additional casting/activation cost)_
 - `{H}/{H(target|zone)}` _(Returns something to your hand as additional casting/activation cost)_
 - `{L}` _(life loss as additional casting/activation cost)_
+- `{L:number}` _(specific life loss as additional casting/activation cost)_
 - `{D}` _(Discarding a random card as additional casting/activation cost)_
 - `{M}` _(Puts a card from the top of you library as additional casting/activation cost)_
 - `{N}` _(cost of returning an unblocked attacker to your hand)_
+- `{Q}` _(Untap as a cost)_
 - `{discard(target|zone)}` _targeted discard cost
 Note: 
 You have to type in one `{L}` for each single point of life to pay for the autoline's activation (see "Examples"). The same is true for `{D}` and `{M}`.
