@@ -1085,8 +1085,8 @@ Using nonstatic applies it on top, meaning if the creature has a default 1/1 Pow
 
 cdaactive keyword
 
-auto=type:*:myhand/type:*:myhand cdaactive
-A Creature card with */* where * is the number of any card in your hand(* is also dynamic)
+auto=type: *:myhand/type: *:myhand cdaactive
+A Creature card with */ * where * is the number of any card in your hand( * is also dynamic )
 
 On the otherhand cdaactive applies directly. If * is  5, The power and toughness of the creature will be 5/5.
 
