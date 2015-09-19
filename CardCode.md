@@ -1069,6 +1069,27 @@ auto=lord(cat) 1/1
 auto=lord(cat) unblockable ueot
 ```
 
+<a name="nonstatic & cdaactive"/>
+### nonstatic & cdaactive
+
+**Description:** nonstatic means dynamic and the effect of power and toughness changes are applied above the default power and toughness. cdaactive is also dynamic but has the lowest priority and applied directly to the card's power and toughness.
+
+**Example**:
+
+nonstatic keyword
+
+auto=type:artifact:mybattlefield/0 nonstatic
+A Creature card with +X/+0 where X is the number of Artifact you control(the number of X is dynamic)  
+
+Using nonstatic applies it on top, meaning if the creature has a default 1/1 Power and toughness, and X is 3, the final value of Power and Toughness is 4/1.
+
+cdaactive keyword
+
+auto=type:*:myhand/type:*:myhand cdaactive
+A Creature card with */* where * is the number of any card in your hand(* is also dynamic)
+
+On the otherhand cdaactive applies directly. If * is  5, The power and toughness of the creature will be 5/5.
+
 ## auto parsed integers
 
 Many [[#auto effects|effects]] in [[#auto|auto]] rules have numbers as parameters: how many cards to draw, how much life to give, how much power to add, etc. Usually, you simply write a fixed number into the rule. In many places, you can also use a variable instead of a fixed number. The following variables are available:
@@ -1175,7 +1196,7 @@ The alias= key has led to confusion and may be removed from the parser in the fu
 
 # Final Words
 
-Now, the best piece of advice we can give you is to look at the existing _cards.dat files and get inspiration from there. If you have question or run into problems, ask for help in our [Cards/Sets creation forum](http://wololo.net/forum/viewforum.php?f=8).
+Now, the best piece of advice we can give you is to look at the existing primitives and get inspiration from there. If you have question or run into problems, ask for help in our [Cards/Sets creation forum](http://wololo.net/forum/viewforum.php?f=8).
 
 If you're planning to code many cards, then you will appreciate a comfortable way of testing their functions. Check the [Suite Reference]]([Wagic/TestSuite|Test) for that.
 
