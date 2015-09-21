@@ -319,6 +319,8 @@ The following abilities are supported:
 - `mustattack`
 - `mygraveexiler` / `oppgraveexiler` *(exile cards instead of putting in graveyard)*
 - `nofizzle` *(cannot be countered)*
+- `nolifegain` *(controller cannot gain life)*
+- `nolifegainopponent` *(opponent cannot gain life)*
 - `nomaxhand` *(controller has no maximum max hand)*
 - `nolegend` *(legendary supertypes are not limited)*
 - `opponentshroud` *(cannot be targeted by spells or abilities that the opponent controls)*
@@ -353,6 +355,7 @@ The following abilities are supported:
 - `weak` *(cant block creatures with more power)*
 - `phasing`
 - `split second`
+- `spellmastery` *(special keyword ability used in conjunction for alternative cost.)*
 
 Note that despite being supported, some of the abilities don't work like you would expect them to, due to some limitations in the engine.
 
