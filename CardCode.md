@@ -282,6 +282,7 @@ The following abilities are supported:
 
 - `absorb`
 - `affinityartifacts` / `affinityforests` / `affinitygreencreatures` / `affinityislands` / `affinitymountains` / `affinityplains` / `affinityswamps`
+- `auraward` *(aura cards with this ability has an exception from protection from quality)*
 - `canplayfromgraveyard` *(controller can play cards from graveyard as though it were in your hand)*
 - `cantattack`
 - `cantblock`
