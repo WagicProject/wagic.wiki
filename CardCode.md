@@ -7,7 +7,7 @@
 
 Information in <font color="#008000">green writing</font> pertains only to the SVN version of Wagic, these features have been added *after* the latest release version.
 
-Information is current as of 02/20/2011.
+Information is current as of 10/22/2015(WIP).
 
 This is a work in progress. Please report any errors, ambiguities, or incomprehensible passages to our forum. Some statements in this document still require checking, these have been marked with (??).
 
@@ -614,6 +614,9 @@ The following triggers are available in Wagic:
 *Limitation:*
   *  It is currently not possible to pay a [[#auto cost|cost]] during a triggered effect.
 
+*Specific Trigger:*
+  *  These trigger/s below are for parsing current controller and current opponent of the card.
+  *  [`@damageof`](#@damageof): trigger on a card controller being damaged
 <a name="phase-based triggers"/>
 ### phase-based triggers
 
