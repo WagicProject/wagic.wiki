@@ -606,7 +606,7 @@ The following triggers are available in Wagic:
   *  [`@vampired`](#@vampired): triggers when a card is put in graveyard this turn that was damaged by source
   *  [`@lifed`](#@lifed): trigger related to life gain
   *  [`@lifeloss`](#@lifeloss): trigger related to lifeloss
-  *  [`@targeted`](#@targeted:): trigger related to a card being targeted
+  *  [`@targeted`](#@targeted): trigger related to a card being targeted
   *  [`@discarded`](#@discarded): trigger related to cards being discarded
   *  [`@sacrificed`](#@sacrificed): trigger related to cards being sacrificed
   *  [`@attackedalone`](#@attackedalone): trigger related to when a card attacked alone
@@ -616,7 +616,13 @@ The following triggers are available in Wagic:
 
 *Specific Trigger:*
   *  These trigger/s below are for parsing current controller and current opponent of the card.
-  *  [`@damageof`](#@damageof): trigger on a card controller being damaged
+  *  [`@damageof(player)`](#@damageof): trigger on a **card/s current controller** being damaged.
+  *  [`@combatdamageof(player)`](#@combatdamageof): trigger on a **card/s current controller** being damaged from combat.
+  *  [`@noncombatdamageof(player)`](#@noncombatdamageof): trigger on a **card/s current controller** being damaged noncombat.
+  *  [`@damagefoeof(player)`](#@damagefoeof): trigger on a **card/s current opponent** being damaged.
+  *  [`@combatdamagefoeof(player)`](#@combatdamagefoeof): trigger on a **card/s current opponent** being damaged from combat.
+  *  [`@noncombatdamagefoeof(player)`](#@noncombatdamagefoeof): trigger on a **card/s current opponent** being damaged 
+
 <a name="phase-based triggers"/>
 ### phase-based triggers
 
