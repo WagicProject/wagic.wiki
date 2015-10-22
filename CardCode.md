@@ -623,6 +623,16 @@ The following triggers are available in Wagic:
   *  [`@combatdamagefoeof(player)`](#@combatdamagefoeof): trigger on a **card/s current opponent** being damaged from combat.
   *  [`@noncombatdamagefoeof(player)`](#@noncombatdamagefoeof): trigger on a **card/s current opponent** being damaged 
 
+  * the examples above for specific trigger is also available for:
+    **card/s current controller**
+    [`@drawof(player)`](#@drawof)
+    [`@lifeof(player)`](#@lifeof)
+    [`@lifelostof(player)`](#@lifelostof)
+    **card/s current opponent**
+    [`@drawfoeof(player)`](#@drawfoeof)
+    [`@lifefoeof(player)`](#@lifefoeof)
+    [`@lifelostfoeof(player)`](#@lifelostfoeof)
+
 <a name="phase-based triggers"/>
 ### phase-based triggers
 
