@@ -614,16 +614,16 @@ The following triggers are available in Wagic:
 *Limitation:*
   *  It is currently not possible to pay a [[#auto cost|cost]] during a triggered effect.
 
-*Specific Trigger:*
-  *  These trigger/s below are for parsing current controller and current opponent of the card.
-  *  [`@damageof(player)`](#@damageof): trigger on a **card/s current controller** being damaged.
-  *  [`@combatdamageof(player)`](#@combatdamageof): trigger on a **card/s current controller** being damaged from combat.
-  *  [`@noncombatdamageof(player)`](#@noncombatdamageof): trigger on a **card/s current controller** being damaged noncombat.
-  *  [`@damagefoeof(player)`](#@damagefoeof): trigger on a **card/s current opponent** being damaged.
-  *  [`@combatdamagefoeof(player)`](#@combatdamagefoeof): trigger on a **card/s current opponent** being damaged from combat.
-  *  [`@noncombatdamagefoeof(player)`](#@noncombatdamagefoeof): trigger on a **card/s current opponent** being damaged 
+*Controller Trigger:*
+  *  These trigger/s below are for parsing **current controller** and **current opponent** of the card/s.
+  *  [`@damageof(player)`](#@damageof): trigger on a _card/s current controller_ being damaged.
+  *  [`@combatdamageof(player)`](#@combatdamageof): trigger on a _card/s current controller_ being damaged from combat.
+  *  [`@noncombatdamageof(player)`](#@noncombatdamageof): trigger on a _card/s current controller_ being damaged noncombat.
+  *  [`@damagefoeof(player)`](#@damagefoeof): trigger on a _card/s current opponent_ being damaged.
+  *  [`@combatdamagefoeof(player)`](#@combatdamagefoeof): trigger on a _card/s current opponent_ being damaged from combat.
+  *  [`@noncombatdamagefoeof(player)`](#@noncombatdamagefoeof): trigger on a _card/s current opponent_ being damaged 
 
-  * the examples above for specific trigger is also available for:
+  * the examples above for controller trigger is also available for:
 
     **card/s current controller**
 
