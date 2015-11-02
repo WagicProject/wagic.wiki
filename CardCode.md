@@ -847,6 +847,10 @@ be used in anything if you use the ueot ability wrapper.
 
 * `[cost:] deplete:n [$playertarget]` - move `n` cards from the top of the library to the graveyard. `n` may be a [variable](#auto parsed integers).
 
+* `[cost:] hmodifier:n [$playertarget]` - increases or decreases player/s hand size. `n` may be a [variable](#auto parsed integers).
+
+* `[cost:] ingest:n [$playertarget]` - move `n` cards from the top of the library to the exile. `n` may be a [variable](#auto parsed integers).
+
 * `[$cost:] discard:n [$playertarget]` - randomly discard `n` cards
 
 * `[$cost:] shuffle  [$playertarget]` - shuffles the library of playertarget. Usually used in conjunction with other effect that affect the library without shuffling it by themselves. For example, "Pay {U}: Shuffle this card back into your library" can be coded as `{U}:moveto(this|mylibrary) && shuffle`
