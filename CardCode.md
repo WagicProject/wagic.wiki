@@ -142,15 +142,19 @@ The `T` rarity can be used to create tokens with complex rules (see below).
 
 **Description:** mana denotes the cost needed to play the card from the hand. Each part of the cost is enclosed in braces {}. Valid values are `{W}`, `{U}`, `{B}`, `{R}`, and `{G}` (meaning (W)hite, bl(U)e, (B)lack, (R)ed, and (G)reen respectively), and also integers like `{3}`, `{16}`, or `{0}`, which denote costs that can be paid with mana of any color.
 
+**Colorless Mana** `{c}` are costs which can be paid by colorless mana only. All permanents that produce colorless mana produces `{c}` now.
+
 To represent _hybrid mana_, you put two mana symbols inside the same braces.
 
 Additional valid values:
 - `{D}` _(Discarding a random card)_
 - `{E}/{E(target|zone)}` _(Exiles something)_
 - `{H}/{H(target|zone)}` _(Returns something to your hand)_
+- `{i}` _(For Snow costs. Any mana produced by snow permanents can be used)_
 - `{L}` _(life loss)_
 - `{M}` _(Puts a card from the top of you library)_
 - `{s2l}` _(put   * target|whereever  *  on top of your library)_
+- `{s2g}` _(put   * target|whereever  *  on graveyard)_ (useful for cards that moves from exile to graveyard)
 - `{X}` or `{X}{X}` _(now 2 {X} are possible! (Card example:Decree of Justice))_
 - `{l2e}` _(Exiles the top card of you library )_
 
