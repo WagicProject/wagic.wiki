@@ -1,14 +1,14 @@
-# Supported Card List for 0.19.2.xxx
+# Supported Card List for 0.19.2.x
 
 # Introduction
 
-Supported Card list for 0.19.2.xxx (as of build _**0.19.2.963**_)
+Supported Card list for 0.19.2.x (as of build _**0.19.2.963**_)
 
 # Details
 
 There are a total of 11871 cards supported in this release.
 
-[B](SupportedCardList019#b-679)[C](SupportedCardList019#c-793)[D](SupportedCardList019#d-716)[E](SupportedCardList019#e-397)[F](SupportedCardList019#f-534)[G](SupportedCardList019#g-637)[H](SupportedCardList019#h-430)[I](SupportedCardList019#i-246)[J](SupportedCardList019#j-133)[K](SupportedCardList019#k-345)[L](SupportedCardList019#l-359)[M](SupportedCardList019#m-746)[N](SupportedCardList019#n-261)[O](SupportedCardList019#o-210)[P](SupportedCardList019#p-558)[Q](SupportedCardList019#q-42)[R](SupportedCardList019#r-639)[S](SupportedCardList019#s-1687)[T](SupportedCardList019#t-689)[U](SupportedCardList019#u-151)[V](SupportedCardList019#v-335)[W](SupportedCardList019#w-460)[X](SupportedCardList019#x-11)[Y](SupportedCardList019#y-43)[Z](SupportedCardList019#z-71)
+[B](SupportedCardList_0.19.2.x#b-679)[C](SupportedCardList_0.19.2.x#c-793)[D](SupportedCardList_0.19.2.x#d-716)[E](SupportedCardList_0.19.2.x#e-397)[F](SupportedCardList_0.19.2.x#f-534)[G](SupportedCardList_0.19.2.x#g-637)[H](SupportedCardList_0.19.2.x#h-430)[I](SupportedCardList_0.19.2.x#i-246)[J](SupportedCardList_0.19.2.x#j-133)[K](SupportedCardList_0.19.2.x#k-345)[L](SupportedCardList_0.19.2.x#l-359)[M](SupportedCardList_0.19.2.x#m-746)[N](SupportedCardList_0.19.2.x#n-261)[O](SupportedCardList_0.19.2.x#o-210)[P](SupportedCardList_0.19.2.x#p-558)[Q](SupportedCardList_0.19.2.x#q-42)[R](SupportedCardList_0.19.2.x#r-639)[S](SupportedCardList_0.19.2.x#s-1687)[T](SupportedCardList_0.19.2.x#t-689)[U](SupportedCardList_0.19.2.x#u-151)[V](SupportedCardList_0.19.2.x#v-335)[W](SupportedCardList_0.19.2.x#w-460)[X](SupportedCardList_0.19.2.x#x-11)[Y](SupportedCardList_0.19.2.x#y-43)[Z](SupportedCardList_0.19.2.x#z-71)
 
 
 ## A (699)
