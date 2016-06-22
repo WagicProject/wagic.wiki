@@ -2,7 +2,7 @@
 
 # Introduction
 
-Supported Card list for 0.19.2.x (as of build _**0.19.2.963**_)
+Supported Card list for 0.19.2.x (as of build _**0.19.2.963**_ 6/22/2016)
 
 # Details
 
