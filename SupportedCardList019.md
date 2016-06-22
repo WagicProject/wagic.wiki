@@ -8,7 +8,8 @@ Supported Card list for 0.19.2.xxx (as of build _**0.19.2.963**_)
 
 There are a total of 11871 cards supported in this release.
 
-[B](SupportedCardList019#b-679[C](SupportedCardList019#c-793[D](SupportedCardList019#d-716[E](SupportedCardList019#e-397[F](SupportedCardList019#f-534[G](SupportedCardList019#g-637[H](SupportedCardList019#h-430[I](SupportedCardList019#i-246[J](SupportedCardList019#j-133[K](SupportedCardList019#k-345[L](SupportedCardList019#l-359[M](SupportedCardList019#m-746[N](SupportedCardList019#n-261[O](SupportedCardList019#o-210[P](SupportedCardList019#p-558[Q](SupportedCardList019#q-42[R](SupportedCardList019#r-639[S](SupportedCardList019#s-1687[T](SupportedCardList019#t-689[U](SupportedCardList019#u-151[V](SupportedCardList019#v-335[W](SupportedCardList019#w-460[X](SupportedCardList019#x-11[Y](SupportedCardList019#y-43[Z](SupportedCardList019#z-71
+[B](SupportedCardList019#b-679)[C](SupportedCardList019#c-793)[D](SupportedCardList019#d-716)[E](SupportedCardList019#e-397)[F](SupportedCardList019#f-534)[G](SupportedCardList019#g-637)[H](SupportedCardList019#h-430)[I](SupportedCardList019#i-246)[J](SupportedCardList019#j-133)[K](SupportedCardList019#k-345)[L](SupportedCardList019#l-359)[M](SupportedCardList019#m-746)[N](SupportedCardList019#n-261)[O](SupportedCardList019#o-210)[P](SupportedCardList019#p-558)[Q](SupportedCardList019#q-42)[R](SupportedCardList019#r-639)[S](SupportedCardList019#s-1687)[T](SupportedCardList019#t-689)[U](SupportedCardList019#u-151)[V](SupportedCardList019#v-335)[W](SupportedCardList019#w-460)[X](SupportedCardList019#x-11)[Y](SupportedCardList019#y-43)[Z](SupportedCardList019#z-71)
+
 
 ## A (699)
 1. AErathi Berserker
