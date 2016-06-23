@@ -6,9 +6,9 @@ Supported Card list for 0.19.2.x (as of build _**0.19.2.963**_ 6/22/2016)
 
 # Details
 
-There are a total of 11871 cards supported in this release.
+There are a total of 11867 cards supported in this release.
 
-[B](SupportedCardList_0.19.2.x#b-679)[C](SupportedCardList_0.19.2.x#c-793)[D](SupportedCardList_0.19.2.x#d-716)[E](SupportedCardList_0.19.2.x#e-397)[F](SupportedCardList_0.19.2.x#f-534)[G](SupportedCardList_0.19.2.x#g-637)[H](SupportedCardList_0.19.2.x#h-430)[I](SupportedCardList_0.19.2.x#i-246)[J](SupportedCardList_0.19.2.x#j-133)[K](SupportedCardList_0.19.2.x#k-345)[L](SupportedCardList_0.19.2.x#l-359)[M](SupportedCardList_0.19.2.x#m-746)[N](SupportedCardList_0.19.2.x#n-261)[O](SupportedCardList_0.19.2.x#o-210)[P](SupportedCardList_0.19.2.x#p-558)[Q](SupportedCardList_0.19.2.x#q-42)[R](SupportedCardList_0.19.2.x#r-639)[S](SupportedCardList_0.19.2.x#s-1687)[T](SupportedCardList_0.19.2.x#t-689)[U](SupportedCardList_0.19.2.x#u-151)[V](SupportedCardList_0.19.2.x#v-335)[W](SupportedCardList_0.19.2.x#w-460)[X](SupportedCardList_0.19.2.x#x-11)[Y](SupportedCardList_0.19.2.x#y-43)[Z](SupportedCardList_0.19.2.x#z-71)
+[B](SupportedCardList_0.19.2.x#b-678)[C](SupportedCardList_0.19.2.x#c-793)[D](SupportedCardList_0.19.2.x#d-716)[E](SupportedCardList_0.19.2.x#e-397)[F](SupportedCardList_0.19.2.x#f-534)[G](SupportedCardList_0.19.2.x#g-637)[H](SupportedCardList_0.19.2.x#h-429)[I](SupportedCardList_0.19.2.x#i-246)[J](SupportedCardList_0.19.2.x#j-133)[K](SupportedCardList_0.19.2.x#k-345)[L](SupportedCardList_0.19.2.x#l-359)[M](SupportedCardList_0.19.2.x#m-746)[N](SupportedCardList_0.19.2.x#n-261)[O](SupportedCardList_0.19.2.x#o-209)[P](SupportedCardList_0.19.2.x#p-558)[Q](SupportedCardList_0.19.2.x#q-42)[R](SupportedCardList_0.19.2.x#r-639)[S](SupportedCardList_0.19.2.x#s-1686)[T](SupportedCardList_0.19.2.x#t-689)[U](SupportedCardList_0.19.2.x#u-151)[V](SupportedCardList_0.19.2.x#v-335)[W](SupportedCardList_0.19.2.x#w-460)[X](SupportedCardList_0.19.2.x#x-11)[Y](SupportedCardList_0.19.2.x#y-43)[Z](SupportedCardList_0.19.2.x#z-71)
 
 
 ## A (699)
@@ -712,7 +712,7 @@ There are a total of 11871 cards supported in this release.
 1. Azure Mage
 1. Azusa, Lost but Seeking
 
-## B (679)
+## B (678)
 1. Back to Basics
 1. Back to Nature
 1. Backfire
@@ -947,7 +947,6 @@ There are a total of 11871 cards supported in this release.
 1. Black Carriage
 1. Black Cat
 1. Black Knight
-1. Black Knight Token
 1. Black Lotus
 1. Black Mana Battery
 1. Black Market
@@ -4480,7 +4479,7 @@ There are a total of 11871 cards supported in this release.
 1. Gwyllion Hedge-Mage
 1. Gyre Sage
 
-## H (430)
+## H (409)
 1. Haazda Exonerator
 1. Haazda Snare Squad
 1. Hada Freeblade
@@ -4848,7 +4847,6 @@ There are a total of 11871 cards supported in this release.
 1. Hulking Goblin
 1. Hulking Ogre
 1. Human Frailty
-1. Human Token
 1. Humble
 1. Humble Budoka
 1. Humble Defector
@@ -7014,7 +7012,7 @@ There are a total of 11871 cards supported in this release.
 1. Nyx-Fleece Ram
 1. Nyxathid
 
-## O (210)
+## O (209)
 1. O-Naginata
 1. Oak Street Innkeeper
 1. Oakenform
@@ -7073,7 +7071,6 @@ There are a total of 11871 cards supported in this release.
 1. Ogre Shaman
 1. Ogre Slumlord
 1. Ogre Taskmaster
-1. Ogre Token
 1. Ogre Warrior
 1. Ogre's Cleaver
 1. Ohran Viper
@@ -8471,7 +8468,7 @@ There are a total of 11871 cards supported in this release.
 1. Rysorian Badger
 1. Ryusei, the Falling Star
 
-## S (1687)
+## S (1686)
 1. Saber Ants
 1. Saberclaw Golem
 1. Sabertooth Alley Cat
@@ -9668,7 +9665,6 @@ There are a total of 11871 cards supported in this release.
 1. Spirit Mantle
 1. Spirit Mirror
 1. Spirit Shackle
-1. Spirit Token
 1. Spirit Weaver
 1. Spirit en-Dal
 1. Spirit of Resistance
