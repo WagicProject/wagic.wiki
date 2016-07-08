@@ -1,14 +1,14 @@
- Supported Card List for 0.19.2.x
+# Supported Card List for 0.19.2.x
 
 # Introduction
 
-Supported Card list for 0.19.2.x (as of build _**0.19.2.1088**_ 7/5/2016)
+Supported Card list for 0.19.2.x (as of build _**0.19.2.1113**_ 7/8/2016)
 
 # Details
 
-There are a total of 12921 cards supported in this release (tokens are excluded, flip cards included).
+There are a total of 12929 cards supported in this release (tokens are excluded, flip cards included).
 
-[B](SupportedCardList_0.19.2.x#b-739)[C](SupportedCardList_0.19.2.x#c-868)[D](SupportedCardList_0.19.2.x#d-770)[E](SupportedCardList_0.19.2.x#e-449)[F](SupportedCardList_0.19.2.x#f-569)[G](SupportedCardList_0.19.2.x#g-697)[H](SupportedCardList_0.19.2.x#h-470)[I](SupportedCardList_0.19.2.x#i-273)[J](SupportedCardList_0.19.2.x#j-143)[K](SupportedCardList_0.19.2.x#k-372)[L](SupportedCardList_0.19.2.x#l-387)[M](SupportedCardList_0.19.2.x#m-809)[N](SupportedCardList_0.19.2.x#n-297)[O](SupportedCardList_0.19.2.x#o-239)[P](SupportedCardList_0.19.2.x#p-598)[Q](SupportedCardList_0.19.2.x#q-45)[R](SupportedCardList_0.19.2.x#r-687)[S](SupportedCardList_0.19.2.x#s-1837)[T](SupportedCardList_0.19.2.x#t-756)[U](SupportedCardList_0.19.2.x#u-168)[V](SupportedCardList_0.19.2.x#v-367)[W](SupportedCardList_0.19.2.x#w-494)[X](SupportedCardList_0.19.2.x#x-11)[Y](SupportedCardList_0.19.2.x#y-43)[Z](SupportedCardList_0.19.2.x#z-79)
+[B](SupportedCardList_0.19.2.x#b-740)[C](SupportedCardList_0.19.2.x#c-868)[D](SupportedCardList_0.19.2.x#d-773)[E](SupportedCardList_0.19.2.x#e-449)[F](SupportedCardList_0.19.2.x#f-569)[G](SupportedCardList_0.19.2.x#g-696)[H](SupportedCardList_0.19.2.x#h-470)[I](SupportedCardList_0.19.2.x#i-274)[J](SupportedCardList_0.19.2.x#j-143)[K](SupportedCardList_0.19.2.x#k-372)[L](SupportedCardList_0.19.2.x#l-387)[M](SupportedCardList_0.19.2.x#m-809)[N](SupportedCardList_0.19.2.x#n-297)[O](SupportedCardList_0.19.2.x#o-239)[P](SupportedCardList_0.19.2.x#p-598)[Q](SupportedCardList_0.19.2.x#q-45)[R](SupportedCardList_0.19.2.x#r-688)[S](SupportedCardList_0.19.2.x#s-1837)[T](SupportedCardList_0.19.2.x#t-757)[U](SupportedCardList_0.19.2.x#u-168)[V](SupportedCardList_0.19.2.x#v-367)[W](SupportedCardList_0.19.2.x#w-494)[X](SupportedCardList_0.19.2.x#x-11)[Y](SupportedCardList_0.19.2.x#y-44)[Z](SupportedCardList_0.19.2.x#z-80)
 
 ## A (754)
 1. AErathi Berserker
@@ -766,7 +766,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Azure Mage
 1. Azusa, Lost but Seeking
 
-## B (739)
+## B (740)
 1. Back to Basics
 1. Back to Nature
 1. Backfire
@@ -1465,6 +1465,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Bull Hippo
 1. Bull Rush
 1. Bullwhip
+1. Bulwark
 1. Bump in the Night
 1. Buoyancy
 1. Burden of Greed
@@ -2377,7 +2378,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Cytoplast Root-Kin
 1. Cytospawn Shambler
 
-## D (770)
+## D (773)
 1. D'Avenant Archer
 1. D'Avenant Healer
 1. Daggerback Basilisk
@@ -2418,6 +2419,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Dark Betrayal
 1. Dark Confidant
 1. Dark Dabbling
+1. Dark Deal
 1. Dark Depths
 1. Dark Favor
 1. Dark Hatchling
@@ -2430,6 +2432,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Dark Revenant
 1. Dark Ritual
 1. Dark Supplicant
+1. Dark Suspicions
 1. Dark Temper
 1. Dark Triumph
 1. Dark Tutelage
@@ -2649,6 +2652,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Delraich
 1. Deluge
 1. Delusions of Mediocrity
+1. Delver of Secrets
 1. Dematerialize
 1. Dementia Bat
 1. Demigod of Revenge
@@ -4171,7 +4175,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Fyndhorn Elves
 1. Fyndhorn Pollen
 
-## G (697)
+## G (696)
 1. Gaea's Anthem
 1. Gaea's Avenger
 1. Gaea's Blessing
@@ -4583,7 +4587,6 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Godtoucher
 1. Godtracker of Jund
 1. Goham Djinn
-1. Gold
 1. Gold Myr
 1. Gold-Forged Sentinel
 1. Golden Bear
@@ -5342,7 +5345,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Hystrodon
 1. Hythonia the Cruel
 
-## I (273)
+## I (274)
 1. Ib Halfheart, Goblin Tactician
 1. Icatian Crier
 1. Icatian Javelineers
@@ -5511,6 +5514,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Inquisitor's Snare
 1. Insatiable Harpy
 1. Insatiable Souleater
+1. Insectile Aberration
 1. Inside Out
 1. Insidious Bookworms
 1. Insidious Mist
@@ -8523,7 +8527,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Quirion Trailblazer
 1. Qumulox
 
-## R (687)
+## R (688)
 1. Rabble-Rouser
 1. Rabid Bite
 1. Rabid Bloodsucker
@@ -9073,6 +9077,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Rohgahh of Kher Keep
 1. Roil Spout
 1. Roil's Retribution
+1. Roiling Horror
 1. Roiling Terrain
 1. Roilmage's Trick
 1. Rollick of Abandon
@@ -11051,7 +11056,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Syphon Soul
 1. Szadek, Lord of Secrets
 
-## T (756)
+## T (757)
 1. Tablet of Epityr
 1. Tahngarth's Rage
 1. Tahngarth, Talruum Hero
@@ -11130,6 +11135,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Tarox Bladewing
 1. Tarpan
 1. Tasigur's Cruelty
+1. Tasigur, the Golden Fang
 1. Task Force
 1. Taste for Mayhem
 1. Taste of Blood
@@ -12857,7 +12863,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Xira Arien
 1. Xun Yu, Wei Advisor
 
-## Y (43)
+## Y (44)
 1. Yamabushi's Flame
 1. Yamabushi's Storm
 1. Yavimaya Ancients
@@ -12886,6 +12892,7 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Yeva's Forcemage
 1. Yeva, Nature's Herald
 1. Yew Spirit
+1. Yisan, the Wanderer Bard
 1. Yoke of the Damned
 1. Yoked Ox
 1. Yoked Plowbeast
@@ -12902,8 +12909,9 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Yuki-Onna
 1. Yukora, the Prisoner
 
-## Z (79)
+## Z (80)
 1. Zada's Commando
+1. Zameck Guildmage
 1. Zanam Djinn
 1. Zanikev Locust
 1. Zap
@@ -12982,4 +12990,3 @@ There are a total of 12921 cards supported in this release (tokens are excluded,
 1. Zuran Spellcaster
 1. Zurgo Bellstriker
 1. Zurgo Helmsmasher
-
