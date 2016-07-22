@@ -146,17 +146,6 @@ These instructions are command-line compiling on Linux for Android, but will als
 - Apache Ant directory = /apache-ant
 
 #### Steps
-**NOTE:** as of commit [c3583ad](https://github.com/WagicProject/wagic/commit/c3583ade01ae3c76677bf97a0d683219cafa3f67), the ndk process fails because it cannot resolve "WAGIC_RESOURCE_NAME".  This build process has been updated with workarounds to alleviate that issue.  For explanation, refer to issue #[608](https://github.com/WagicProject/wagic/issues/608) 
-
-##### Issue Workaround
-1. Create required environment variable  
-`$ export RELEASE_NAME=latest-master`
-
-1. Update projects/mtg/include/Wagic_Version.h
-   1. navigate to projects/mtg/ directory  
-   1. In the terminal type:  
-`$ ant build.wagic.header`
-
 
 ##### Build process
 1. Compile the Wagic source using the NDK.  
