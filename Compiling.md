@@ -87,6 +87,7 @@ Troubleshooting:
 ### Compiling on Linux for Linux x11
 
 TODO: complete steps, but basically:
+
 1. cd to JGE/
 1. $ make linux
 1. cd to projects/mtg/
