@@ -93,8 +93,10 @@ TODO: complete steps, but basically:
 1. cd to projects/mtg/
 1. ```$ make x11```
 1. the resulting executable is projects/mtg/bin/wagic
-NOTE: not included in instructions was resolving dependencies.
-NOTE: at one time there was also a step to include FMOD for sound I think, but it may have been deprecated to the point of no return IIRC
+
+**NOTE**: not included in instructions was resolving dependencies.
+
+**NOTE**: at one time there was also a step to include FMOD for sound I think, but it may have been deprecated to the point of no return IIRC
 
 ### Compiling on Linux for PSP
 
