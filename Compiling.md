@@ -58,7 +58,7 @@ To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method describ
 - _So, if you want to navigate to a directory called Games\WagTheSource\JGE, which sits on drive E:, you have to first type **E:** (and press Enter) and then type **cd \Games\WagTheSource\JGE** (and press Enter).
 
 ## Compiling on GNU/Linux
-Linux is one of the main development environment of Wagic developers. So, Linux has not one but 3 possible projects using either X, Qt or SDL. The most maintained Wagic frontend is Qt, so we'll cover only this method. Note that the same method works on Mac and Windows as well.
+Linux is one of the main development environment of Wagic developers. So, Linux has not one but 3 possible projects using either X, Qt or SDL. The most maintained Wagic frontend is Qt. Note that the same method works on Mac and Windows as well.
 
 ### Compiling on Linux for Linux using QtCreator
 
