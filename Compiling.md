@@ -61,6 +61,7 @@ To run Wagic on the PSP, you need to compile a new EBOOT.PBP. The method describ
 Linux is one of the main development environment of Wagic developers. So, Linux has not one but 3 possible projects using either X, Qt or SDL. The most maintained Wagic frontend is Qt, so we'll cover only this method. Note that the same method works on Mac and Windows as well.
 
 ### Compiling on Linux for Linux using QtCreator
+
 1. Install QtCreator using your Linux distribution package installation mechanism.
 2. Open QtCreator
 3. Navigate where you stored wagic sources and open "{where you stored Wagic sources}/projects/mtg/wagic-qt.pro"
@@ -73,6 +74,26 @@ Troubleshooting:
 1. Sometimes, the compiler might just not complete the compilation because of WARNING messages getting treated as ERRORS. If you come across one of those warnings, report it on the forums.
 2. To continue the compilation, edit the "wagic-qt.pro", and then search for "-Werror", removing it from anywhere you find it.
 3. Sometimes, when generating the executable, the console may output a message saying that it skipped an incompatible "libboost_thread.a". This is generally not an issue. None the less, in some 64 bits systems, the compiled executable will give a "Segmentation Fault" error when trying to run it.
+
+### Compiling on Linux for Linux using QMake
+
+1. Resolve Dependancies
+```sudo apt-get -qq install qt5-qmake qtbase5-dev qtdeclarative5-dev qttools5-dev qtmultimedia5-dev pulseaudio libpulse-dev```
+1. mkdir qt-gui-build
+1. cd qt-gui-build
+1. qmake ../projects/mtg/wagic-qt.pro CONFIG+=release CONFIG+=graphics
+1. the resulting executable is qt-gui-build/wagic
+
+### Compiling on Linux for Linux x11
+
+TODO: complete steps, but basically:
+1. cd to JGE/
+1. $ make linux
+1. cd to projects/mtg/
+1. $ make xll
+1. the resulting executable is projects/mtg/bin/wagic
+NOTE: not included in instructions was resolving dependencies.
+NOTE: at one time there was also a step to include FMOD for sound I think, but it may have been deprecated to the point of no return IIRC
 
 ### Compiling on Linux for PSP
 
