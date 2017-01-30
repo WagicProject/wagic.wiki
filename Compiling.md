@@ -79,9 +79,10 @@ Troubleshooting:
 
 1. Resolve Dependancies
 ```sudo apt-get -qq install qt5-qmake qtbase5-dev qtdeclarative5-dev qttools5-dev qtmultimedia5-dev pulseaudio libpulse-dev```
-1. mkdir qt-gui-build
-1. cd qt-gui-build
-1. qmake ../projects/mtg/wagic-qt.pro CONFIG+=release CONFIG+=graphics
+1. $ mkdir qt-gui-build
+1. $ cd qt-gui-build
+1. $ qmake ../projects/mtg/wagic-qt.pro CONFIG+=release CONFIG+=graphics
+1. $ make -j8
 1. the resulting executable is qt-gui-build/wagic
 
 ### Compiling on Linux for Linux x11
