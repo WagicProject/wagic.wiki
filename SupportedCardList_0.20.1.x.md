@@ -2,15 +2,15 @@
 
 # Introduction
 
-Supported Card list for 0.20.1.x (as of build _**0.20.1.1676**_ 1/29/2017)
+Supported Card list for 0.20.1.x (as of build _**0.20.1.1752**_ 2/10/2017)
 
 # Details
 
-There are a total of 13673 cards supported in this release (tokens are excluded, flip cards included).
+There are a total of 13842 cards supported in this release (tokens are excluded, flip cards included).
 
-[B](SupportedCardList_0.20.1.x#b-781)[C](SupportedCardList_0.20.1.x#c-925)[D](SupportedCardList_0.20.1.x#d-823)[E](SupportedCardList_0.20.1.x#e-478)[F](SupportedCardList_0.20.1.x#f-612)[G](SupportedCardList_0.20.1.x#g-740)[H](SupportedCardList_0.20.1.x#h-491)[I](SupportedCardList_0.20.1.x#i-296)[J](SupportedCardList_0.20.1.x#j-147)[K](SupportedCardList_0.20.1.x#k-383)[L](SupportedCardList_0.20.1.x#l-410)[M](SupportedCardList_0.20.1.x#m-853)[N](SupportedCardList_0.20.1.x#n-319)[O](SupportedCardList_0.20.1.x#o-259)[P](SupportedCardList_0.20.1.x#p-632)[Q](SupportedCardList_0.20.1.x#q-46)[R](SupportedCardList_0.20.1.x#r-718)[S](SupportedCardList_0.20.1.x#s-1920)[T](SupportedCardList_0.20.1.x#t-804)[U](SupportedCardList_0.20.1.x#u-179)[V](SupportedCardList_0.20.1.x#v-380)[W](SupportedCardList_0.20.1.x#w-532)[X](SupportedCardList_0.20.1.x#x-12)[Y](SupportedCardList_0.20.1.x#y-45)[Z](SupportedCardList_0.20.1.x#z-80)
+[B](SupportedCardList_0.20.1.x#b-784)[C](SupportedCardList_0.20.1.x#c-934)[D](SupportedCardList_0.20.1.x#d-831)[E](SupportedCardList_0.20.1.x#e-481)[F](SupportedCardList_0.20.1.x#f-621)[G](SupportedCardList_0.20.1.x#g-749)[H](SupportedCardList_0.20.1.x#h-499)[I](SupportedCardList_0.20.1.x#i-306)[J](SupportedCardList_0.20.1.x#j-147)[K](SupportedCardList_0.20.1.x#k-385)[L](SupportedCardList_0.20.1.x#l-417)[M](SupportedCardList_0.20.1.x#m-860)[N](SupportedCardList_0.20.1.x#n-322)[O](SupportedCardList_0.20.1.x#o-261)[P](SupportedCardList_0.20.1.x#p-641)[Q](SupportedCardList_0.20.1.x#q-48)[R](SupportedCardList_0.20.1.x#r-734)[S](SupportedCardList_0.20.1.x#s-1939)[T](SupportedCardList_0.20.1.x#t-812)[U](SupportedCardList_0.20.1.x#u-182)[V](SupportedCardList_0.20.1.x#v-383)[W](SupportedCardList_0.20.1.x#w-538)[X](SupportedCardList_0.20.1.x#x-12)[Y](SupportedCardList_0.20.1.x#y-47)[Z](SupportedCardList_0.20.1.x#z-80)
 
-## A (808)
+## A (829)
 1. AErathi Berserker
 1. AEther Adept
 1. AEther Barrier
@@ -134,26 +134,39 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Advice from the Fae
 1. Advocate of the Beast
 1. Aegis Angel
+1. Aegis Automaton
 1. Aegis of the Gods
 1. Aegis of the Meek
 1. Aeolipile
 1. Aeon Chronicler
 1. Aerial Caravan
 1. Aerial Maneuver
+1. Aerial Modification
 1. Aerial Predation
 1. Aerial Responder
 1. Aerie Bowmasters
 1. Aerie Mystics
 1. Aerie Ouphes
 1. Aerie Worshippers
+1. Aeronaut Admiral
 1. Aeronaut Tinkerer
 1. Aesthir Glider
+1. Aether Chaser
+1. Aether Herder
 1. Aether Hub
+1. Aether Inspector
 1. Aether Meltdown
+1. Aether Poisoner
+1. Aether Swooper
 1. Aether Theorist
 1. Aetherflux Reservoir
+1. Aethergeode Miner
+1. Aethersphere Harvester
 1. Aethersquall Ancient
+1. Aetherstream Leopard
+1. Aethertide Whale
 1. Aethertorch Renegade
+1. Aetherwind Basker
 1. Aetherworks Marvel
 1. Affa Guard Hound
 1. Affa Protector
@@ -191,15 +204,19 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Air Elemental
 1. Air Servant
 1. Airborne Aid
+1. Airdrop Aeronauts
 1. Airdrop Condor
 1. Aisling Leprechaun
 1. Ajani Goldmane
 1. Ajani Steadfast
+1. Ajani Unyielding
 1. Ajani Vengeant
+1. Ajani's Comrade
 1. Ajani's Mantra
 1. Ajani's Pridemate
 1. Ajani's Sunstriker
 1. Ajani, Caller of the Pride
+1. Ajani, Valiant Protector
 1. Akki Avalanchers
 1. Akki Blizzard-Herder
 1. Akki Coalflinger
@@ -271,7 +288,9 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. All Is Dust
 1. All Suns' Dawn
 1. Allay
+1. Alley Evasion
 1. Alley Grifters
+1. Alley Strangler
 1. Allied Reinforcements
 1. Allied Strategies
 1. Allosaurus Rider
@@ -684,7 +703,9 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Attrition
 1. Attune with Aether
 1. Attunement
+1. Audacious Infiltrator
 1. Auger Spree
+1. Augmenting Automaton
 1. Augur il-Vec
 1. Augur of Bolas
 1. Augur of Skulls
@@ -820,7 +841,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Azure Mage
 1. Azusa, Lost but Seeking
 
-## B (781)
+## B (784)
 1. Back to Basics
 1. Back to Nature
 1. Backfire
@@ -894,6 +915,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Bant Sojourners
 1. Bant Sureblade
 1. Bar the Door
+1. Baral's Expertise
 1. Barbarian General
 1. Barbarian Guides
 1. Barbarian Horde
@@ -927,6 +949,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Barren Moor
 1. Barrenton Cragtreads
 1. Barrenton Medic
+1. Barricade Breaker
 1. Barrin's Codex
 1. Barrin, Master Wizard
 1. Barrow Ghoul
@@ -945,6 +968,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Basilisk Collar
 1. Basking Rootwalla
 1. Bassara Tower Archer
+1. Bastion Enforcer
+1. Bastion Inventor
 1. Bastion Mastodon
 1. Bathe in Dragonfire
 1. Bathe in Light
@@ -1219,7 +1244,6 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Blood Speaker
 1. Blood Tithe
 1. Blood Tribute
-1. Blood Tyrant
 1. Blood Vassal
 1. Blood-Chin Fanatic
 1. Blood-Chin Rager
@@ -1603,7 +1627,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Bygone Bishop
 1. Byway Courier
 
-## C (925)
+## C (934)
 1. Cabal Archon
 1. Cabal Coffers
 1. Cabal Executioner
@@ -1635,6 +1659,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Caldera Kavu
 1. Caldera Lake
 1. Call for Blood
+1. Call for Unity
 1. Call of the Conclave
 1. Call of the Full Moon
 1. Call of the Herd
@@ -1759,6 +1784,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Cathedral Sanctifier
 1. Cathedral of War
 1. Cathodion
+1. Caught in the Brights
 1. Cauldron Dance
 1. Cauldron Haze
 1. Cauldron of Souls
@@ -1869,6 +1895,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Chandra's Outrage
 1. Chandra's Phoenix
 1. Chandra's Pyrohelix
+1. Chandra's Revolution
 1. Chandra's Spitfire
 1. Chandra, Flamecaller
 1. Chandra, Pyrogenius
@@ -2121,6 +2148,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Coffin Puppets
 1. Coffin Purge
 1. Cognivore
+1. Cogwork Assembler
 1. Cogworker's Puzzleknot
 1. Coiled Tinviper
 1. Coiling Oracle
@@ -2200,7 +2228,10 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Constricting Tendrils
 1. Consul's Lieutenant
 1. Consul's Shieldguard
+1. Consulate Crackdown
+1. Consulate Dreadnought
 1. Consulate Skygate
+1. Consulate Turret
 1. Consult the Necrosages
 1. Consume Spirit
 1. Consume the Meek
@@ -2294,6 +2325,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Countermand
 1. Counterspell
 1. Countersquall
+1. Countless Gears Renegade
 1. Countryside Crusher
 1. Courageous Outrider
 1. Courier Griffin
@@ -2409,6 +2441,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Cruel Deceiver
 1. Cruel Edict
 1. Cruel Fate
+1. Cruel Finality
 1. Cruel Revival
 1. Cruel Sadist
 1. Cruel Tutor
@@ -2530,7 +2563,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Cytoplast Root-Kin
 1. Cytospawn Shambler
 
-## D (823)
+## D (831)
 1. D'Avenant Archer
 1. D'Avenant Healer
 1. Dack's Duplicate
@@ -2560,6 +2593,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Dangerous Wager
 1. Daraja Griffin
 1. Darba
+1. Daredevil Dragster
 1. Daretti, Scrap Savant
 1. Darien, King of Kjeldor
 1. Darigaaz's Attendant
@@ -2567,6 +2601,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Darigaaz's Charm
 1. Darigaaz, the Igniter
 1. Daring Apprentice
+1. Daring Demolition
 1. Daring Leap
 1. Daring Skyjek
 1. Daring Sleuth
@@ -2653,6 +2688,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Dawn's Reflection
 1. Dawnbreak Reclaimer
 1. Dawnbringer Charioteers
+1. Dawnfeather Eagle
 1. Dawnfluke
 1. Dawnglare Invoker
 1. Dawnglow Infusion
@@ -2677,6 +2713,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Deadapult
 1. Deadbridge Goliath
 1. Deadbridge Shaman
+1. Deadeye Harpooner
 1. Deadeye Navigator
 1. Deadfall
 1. Deadlock Trap
@@ -2753,6 +2790,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Decimator of the Provinces
 1. Declaration in Stone
 1. Decoction Module
+1. Decommission
 1. Decompose
 1. Decomposition
 1. Deconstruct
@@ -2796,6 +2834,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Defiant Elf
 1. Defiant Falcon
 1. Defiant Ogre
+1. Defiant Salvager
 1. Defiant Stand
 1. Defiant Strike
 1. Defiant Vanguard
@@ -3014,6 +3053,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Dispeller's Capsule
 1. Dispense Justice
 1. Dispersal Shield
+1. Dispersal Technician
 1. Disperse
 1. Dispersing Orb
 1. Displace
@@ -3263,6 +3303,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Drudge Spell
 1. Druid Lyrist
 1. Druid of the Anima
+1. Druid of the Cowl
 1. Druid's Call
 1. Druid's Deliverance
 1. Druid's Familiar
@@ -3355,7 +3396,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Dynavolt Tower
 1. Dystopia
 
-## E (478)
+## E (481)
 1. Eager Cadet
 1. Eagle of the Watch
 1. Early Frost
@@ -3407,6 +3448,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Edric, Spymaster of Trest
 1. Eerie Interlude
 1. Eerie Procession
+1. Efficient Construction
 1. Efreet Weaponmaster
 1. Ego Erasure
 1. Eidolon of Blossoms
@@ -3542,6 +3584,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Embodiment of Insight
 1. Embodiment of Spring
 1. Embraal Bruiser
+1. Embraal Gear-Smasher
 1. Emerald Charm
 1. Emerald Dragonfly
 1. Emerald Medallion
@@ -3622,6 +3665,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Enlistment Officer
 1. Enormous Baloth
 1. Enrage
+1. Enraged Giant
 1. Enraged Revolutionary
 1. Enshrined Memories
 1. Enshrouding Mist
@@ -3835,7 +3879,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Ezuri's Brigade
 1. Ezuri, Renegade Leader
 
-## F (612)
+## F (621)
 1. Fable of Wolf and Owl
 1. Fabled Hero
 1. Fabricate
@@ -3924,6 +3968,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Fatal Blow
 1. Fatal Frenzy
 1. Fatal Fumes
+1. Fatal Push
 1. Fate Foretold
 1. Fate Forgotten
 1. Fate Unraveler
@@ -3973,6 +4018,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Felhide Petrifier
 1. Felhide Spiritbinder
 1. Felidar Cub
+1. Felidar Guardian
 1. Felidar Sovereign
 1. Fell Shepherd
 1. Fellwar Stone
@@ -3981,6 +4027,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Femeref Healer
 1. Femeref Knight
 1. Femeref Scouts
+1. Fen Hauler
 1. Fen Stalker
 1. Fencer Clique
 1. Fencer's Magemark
@@ -4051,6 +4098,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Fighting Drake
 1. Figure of Destiny
 1. Filigree Angel
+1. Filigree Crawler
 1. Filigree Familiar
 1. Filigree Fracture
 1. Filigree Sages
@@ -4337,7 +4385,9 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Foul Spirit
 1. Foul-Tongue Invocation
 1. Foul-Tongue Shriek
+1. Foundry Assembler
 1. Foundry Champion
+1. Foundry Hornet
 1. Foundry Inspector
 1. Foundry Screecher
 1. Foundry Street Denizen
@@ -4345,6 +4395,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Fountain Watch
 1. Fountain of Cho
 1. Fountain of Youth
+1. Fourth Bridge Prowler
 1. Foxfire
 1. Foxfire Oak
 1. Fractured Loyalty
@@ -4355,6 +4406,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Frantic Search
 1. Frazzle
 1. Freed from the Real
+1. Freejam Regent
 1. Freewind Equenaut
 1. Freewind Falcon
 1. Frenetic Efreet
@@ -4384,6 +4436,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Frontier Bivouac
 1. Frontier Guide
 1. Frontier Mastodon
+1. Frontline Rebel
 1. Frontline Sage
 1. Frontline Strategist
 1. Frost Breath
@@ -4449,7 +4502,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Fyndhorn Elves
 1. Fyndhorn Pollen
 
-## G (740)
+## G (749)
 1. Gaea's Anthem
 1. Gaea's Avenger
 1. Gaea's Blessing
@@ -4521,6 +4574,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Gaze of Granite
 1. Gaze of Justice
 1. Gearseeker Serpent
+1. Gearshift Ace
 1. Geier Reach Bandit
 1. Geier Reach Sanitarium
 1. Geist Snatch
@@ -4584,6 +4638,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Ghirapur Gearcrafter
 1. Ghirapur Guide
 1. Ghirapur Orrery
+1. Ghirapur Osprey
 1. Ghitu Encampment
 1. Ghitu Fire-Eater
 1. Ghitu Firebreathing
@@ -4667,6 +4722,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Gift of the Deity
 1. Gift of the Gargantuan
 1. Gift of the Woods
+1. Gifted Aetherborn
 1. Gigantiform
 1. Gigantomancer
 1. Gigantoplasm
@@ -4725,6 +4781,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Glint-Eye Nephilim
 1. Glint-Nest Crane
 1. Glint-Sleeve Artisan
+1. Glint-Sleeve Siphoner
 1. Glintwing Invoker
 1. Glissa's Courier
 1. Glissa's Scorn
@@ -4921,6 +4978,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Goliath Sphinx
 1. Goliath Spider
 1. Gone Missing
+1. Gonti's Aether Heart
+1. Gonti's Machinations
 1. Gore Swine
 1. Gore Vassal
 1. Gore-House Chainwalker
@@ -5030,12 +5089,15 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Green Scarab
 1. Green Sun's Zenith
 1. Green Ward
+1. Greenbelt Rampager
 1. Greener Pastures
 1. Greenhilt Trainee
 1. Greenseeker
 1. Greenside Watcher
 1. Greenwarden of Murasa
 1. Greenweaver Druid
+1. Greenwheel Liberator
+1. Gremlin Infestation
 1. Grenzo's Cutthroat
 1. Grid Monitor
 1. Gridlock
@@ -5191,7 +5253,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Gwyllion Hedge-Mage
 1. Gyre Sage
 
-## H (491)
+## H (499)
 1. Haazda Exonerator
 1. Haazda Snare Squad
 1. Hada Freeblade
@@ -5329,6 +5391,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Heart Sliver
 1. Heart Warden
 1. Heart of Bogardan
+1. Heart of Kiran
 1. Heart of Light
 1. Heart of Ramos
 1. Heart of Yavimaya
@@ -5414,6 +5477,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Henge Guardian
 1. Henge of Ramos
 1. Herald of Anafenza
+1. Herald of Anguish
 1. Herald of Dromoka
 1. Herald of Kozilek
 1. Herald of Serra
@@ -5439,6 +5503,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Heroes Remembered
 1. Heroes' Bane
 1. Heroes' Reunion
+1. Heroic Intervention
 1. Heron's Grace Champion
 1. Hesitation
 1. Hewed Stone Retainers
@@ -5451,12 +5516,14 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Hidden Dragonslayer
 1. Hidden Gibbons
 1. Hidden Guerrillas
+1. Hidden Herbalists
 1. Hidden Herd
 1. Hidden Horror
 1. Hidden Path
 1. Hidden Predators
 1. Hidden Retreat
 1. Hidden Spider
+1. Hidden Stockpile
 1. Hideous End
 1. Hideous Visage
 1. Hidetsugu's Second Rite
@@ -5472,6 +5539,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Highland Lake
 1. Highland Weald
 1. Highspire Artisan
+1. Highspire Infusion
 1. Highspire Mantis
 1. Hightide Hermit
 1. Highway Robber
@@ -5483,6 +5551,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Hindering Touch
 1. Hindervines
 1. Hint of Insanity
+1. Hinterland Drake
 1. Hinterland Harbor
 1. Hinterland Logger
 1. Hired Giant
@@ -5553,6 +5622,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Hope Against Hope
 1. Hope Charm
 1. Hope and Glory
+1. Hope of Ghirapur
 1. Hopeful Eidolon
 1. Hopping Automaton
 1. Horde of Boggarts
@@ -5684,7 +5754,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Hystrodon
 1. Hythonia the Cruel
 
-## I (296)
+## I (306)
 1. Ib Halfheart, Goblin Tactician
 1. Icatian Crier
 1. Icatian Javelineers
@@ -5696,6 +5766,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Icatian Town
 1. Ice Cage
 1. Ice Floe
+1. Ice Over
 1. Ice Storm
 1. Iceberg
 1. Icefall
@@ -5732,6 +5803,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Illusionary Forces
 1. Illusionary Servant
 1. Illusionary Wall
+1. Illusionist's Stratagem
 1. Illusions of Grandeur
 1. Illusory Ambusher
 1. Illusory Angel
@@ -5758,6 +5830,11 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Imperial Seal
 1. Imperious Perfect
 1. Impetuous Sunchaser
+1. Implement of Combustion
+1. Implement of Examination
+1. Implement of Ferocity
+1. Implement of Improvement
+1. Implement of Malice
 1. Implements of Sacrifice
 1. Implode
 1. Imposing Sovereign
@@ -5874,6 +5951,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Inspired Sprite
 1. Inspiring Call
 1. Inspiring Captain
+1. Inspiring Roar
 1. Inspiring Vantage
 1. Inspirit
 1. Instigator
@@ -5932,6 +6010,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Iron Will
 1. Iron-Barb Hellion
 1. Iron-Heart Chimera
+1. Ironclad Revolutionary
 1. Ironclad Slayer
 1. Ironclaw Buzzardiers
 1. Ironclaw Orcs
@@ -5939,6 +6018,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Ironhoof Ox
 1. Ironroot Treefolk
 1. Ironshell Beetle
+1. Irontread Crusher
 1. Ironwright's Cleansing
 1. Irradiate
 1. Irrigation Ditch
@@ -6131,7 +6211,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Jwari Scuttler
 1. Jwari Shapeshifter
 
-## K (383)
+## K (385)
 1. Kaalia of the Vast
 1. Kabira Crossroads
 1. Kabira Evangel
@@ -6180,6 +6260,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Karametra's Favor
 1. Karametra, God of Harvests
 1. Kargan Dragonlord
+1. Kari Zev's Expertise
+1. Kari Zev, Skyship Raider
 1. Karlov of the Ghost Council
 1. Karma
 1. Karmic Guide
@@ -6516,7 +6598,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Kytheon's Irregulars
 1. Kytheon's Tactics
 
-## L (410)
+## L (417)
 1. Lab Rats
 1. Laboratory Brute
 1. Laboratory Maniac
@@ -6578,6 +6660,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Latch Seeker
 1. Latchkey Faerie
 1. Lathnu Hellion
+1. Lathnu Sailback
 1. Latulla's Orders
 1. Latulla, Keldon Overseer
 1. Launch
@@ -6626,6 +6709,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Leashling
 1. Leatherback Baloth
 1. Leave No Trace
+1. Leave in the Dust
 1. Leeching Sliver
 1. Leechridden Swamp
 1. Leering Emblem
@@ -6689,6 +6773,10 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Lifebane Zombie
 1. Lifeblood
 1. Lifeblood Hydra
+1. Lifecraft Awakening
+1. Lifecraft Cavalry
+1. Lifecrafter's Bestiary
+1. Lifecrafter's Gift
 1. Lifeforce
 1. Lifegift
 1. Lifelace
@@ -6726,6 +6814,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Lightning Prowess
 1. Lightning Reaver
 1. Lightning Rift
+1. Lightning Runner
 1. Lightning Serpent
 1. Lightning Shrieker
 1. Lightning Strike
@@ -6928,7 +7017,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Lys Alana Huntmaster
 1. Lys Alana Scarblade
 
-## M (853)
+## M (860)
 1. Ma Chao, Western Warrior
 1. Maalfeld Twins
 1. Macabre Waltz
@@ -7199,10 +7288,12 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Matter Reshaper
 1. Maul Splicer
 1. Maulfist Doorbuster
+1. Maulfist Revolutionary
 1. Maulfist Squad
 1. Mausoleum Guard
 1. Mausoleum Turnkey
 1. Mausoleum Wanderer
+1. Maverick Thopterist
 1. Maw of Kozilek
 1. Maw of the Mire
 1. Maw of the Obzedat
@@ -7221,6 +7312,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Meadowboon
 1. Meandering River
 1. Measure of Wickedness
+1. Mechanized Production
 1. Medicine Bag
 1. Meditate
 1. Meditation Puzzle
@@ -7309,6 +7401,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Messenger's Speed
 1. Metal Fatigue
 1. Metallic Mastery
+1. Metallic Mimic
+1. Metallic Rebuke
 1. Metallic Sliver
 1. Metallurgeon
 1. Metallurgic Summonings
@@ -7330,6 +7424,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Midnight Charm
 1. Midnight Covenant
 1. Midnight Duelist
+1. Midnight Entourage
 1. Midnight Guard
 1. Midnight Haunting
 1. Midnight Ritual
@@ -7520,6 +7615,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Mob Justice
 1. Mob Rule
 1. Mobile Fort
+1. Mobile Garrison
 1. Mobilization
 1. Mobilize
 1. Mockery of Nature
@@ -7783,7 +7879,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Myth Realized
 1. Mythic Proportions
 
-## N (319)
+## N (322)
 1. Nacatl Hunt-Pride
 1. Nacatl Outlander
 1. Nacatl Savage
@@ -7811,6 +7907,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Narcolepsy
 1. Narcomoeba
 1. Narnam Cobra
+1. Narnam Renegade
 1. Narrow Escape
 1. Narset, Enlightened Master
 1. Narstad Scrapper
@@ -7822,6 +7919,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Natural Connection
 1. Natural Emergence
 1. Natural End
+1. Natural Obsolescence
 1. Natural Order
 1. Natural Selection
 1. Natural Spring
@@ -7945,6 +8043,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Nicol Bolas
 1. Nicol Bolas, Planeswalker
 1. Night Dealings
+1. Night Market Aeronaut
 1. Night Market Lookout
 1. Night Revelers
 1. Night Soil
@@ -8104,13 +8203,14 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Nyxborn Triton
 1. Nyxborn Wolf
 
-## O (259)
+## O (261)
 1. O-Naginata
 1. Oak Street Innkeeper
 1. Oakenform
 1. Oakgnarl Warrior
 1. Oakheart Dryads
 1. Oasis
+1. Oath of Ajani
 1. Oath of Chandra
 1. Oath of Ghouls
 1. Oath of Gideon
@@ -8328,6 +8428,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Otherworldly Journey
 1. Otherworldly Outburst
 1. Outbreak
+1. Outland Boar
 1. Outland Colossus
 1. Outnumber
 1. Outrage Shaman
@@ -8365,7 +8466,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Oxidize
 1. Oyobi, Who Split the Heavens
 
-## P (632)
+## P (641)
+1. Pacification Array
 1. Pacifism
 1. Pack Guardian
 1. Pack Hunt
@@ -8409,6 +8511,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Paradigm Shift
 1. Paradise Mantle
 1. Paradise Plume
+1. Paradox Engine
 1. Paradoxical Outcome
 1. Paragon of Eternal Wilds
 1. Paragon of Fierce Defiance
@@ -8473,6 +8576,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Peace and Quiet
 1. Peace of Mind
 1. Peacekeeper
+1. Peacewalker Colossus
 1. Peach Garden Oath
 1. Peak Eruption
 1. Pearl Dragon
@@ -8485,6 +8589,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Pedantic Learning
 1. Peek
 1. Peel from Reality
+1. Peema Aether-Seer
 1. Peema Outrider
 1. Peer Pressure
 1. Peer Through Depths
@@ -8497,6 +8602,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Pendelhaven Elder
 1. Pendrell Drake
 1. Pendrell Mists
+1. Pendulum of Patterns
 1. Pennon Blade
 1. Pensive Minotaur
 1. Pentad Prism
@@ -8515,6 +8621,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Perfected Form
 1. Perilous Forays
 1. Perilous Myr
+1. Perilous Predicament
 1. Perilous Research
 1. Perilous Shadow
 1. Perilous Vault
@@ -8699,6 +8806,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Plaguemaw Beast
 1. Plains
 1. Planar Birth
+1. Planar Bridge
 1. Planar Cleansing
 1. Planar Collapse
 1. Planar Despair
@@ -8778,6 +8886,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Prakhata Club Security
 1. Prakhata Pillar-Bug
 1. Precinct Captain
+1. Precise Strike
 1. Precognition
 1. Predator Dragon
 1. Predator Ooze
@@ -8868,6 +8977,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Prized Amalgam
 1. Prized Elephant
 1. Prized Unicorn
+1. Prizefighter Construct
 1. Probe
 1. Processor Assault
 1. Proclamation of Rebirth
@@ -8999,7 +9109,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Pyrrhic Revival
 1. Python
 
-## Q (46)
+## Q (48)
 1. Qal Sisma Behemoth
 1. Qarsi Sadist
 1. Qasali Pridemage
@@ -9029,6 +9139,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Quicksilver Gargantuan
 1. Quicksilver Geyser
 1. Quicksmith Genius
+1. Quicksmith Rebel
+1. Quicksmith Spy
 1. Quiet Contemplation
 1. Quiet Purity
 1. Quietus Spike
@@ -9047,7 +9159,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Quirion Trailblazer
 1. Qumulox
 
-## R (718)
+## R (734)
 1. Rabble-Rouser
 1. Rabid Bite
 1. Rabid Bloodsucker
@@ -9200,6 +9312,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Ravenous Baloth
 1. Ravenous Bloodseeker
 1. Ravenous Demon
+1. Ravenous Intruder
 1. Ravenous Leucrocota
 1. Ravenous Rats
 1. Ravenous Skirge
@@ -9276,6 +9389,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Reckless Imp
 1. Reckless Ogre
 1. Reckless One
+1. Reckless Racer
 1. Reckless Reveler
 1. Reckless Scholar
 1. Reckless Spite
@@ -9337,6 +9451,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Rekindled Flame
 1. Reknit
 1. Relearn
+1. Release the Gremlins
 1. Relentless Assault
 1. Relentless Hunter
 1. Relentless Rats
@@ -9367,9 +9482,13 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Renegade Demon
 1. Renegade Firebrand
 1. Renegade Freighter
+1. Renegade Map
+1. Renegade Rallier
 1. Renegade Tactics
 1. Renegade Troops
 1. Renegade Warlord
+1. Renegade Wheelsmith
+1. Renegade's Getaway
 1. Renewal
 1. Renewed Faith
 1. Renewing Dawn
@@ -9396,6 +9515,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Rescind
 1. Rescue
 1. Research Assistant
+1. Reservoir Walker
 1. Reset
 1. Reshape
 1. Resilient Wanderer
@@ -9408,6 +9528,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Resounding Silence
 1. Resounding Thunder
 1. Resounding Wave
+1. Resourceful Return
 1. Respite
 1. Resplendent Mentor
 1. Rest for the Weary
@@ -9418,6 +9539,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Restock
 1. Restoration Angel
 1. Restoration Gearsmith
+1. Restoration Specialist
 1. Restore
 1. Restore Balance
 1. Restore the Peace
@@ -9462,11 +9584,13 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Reverent Hunter
 1. Reverent Mantra
 1. Reverent Silence
+1. Reverse Engineer
 1. Revive
 1. Reviving Dose
 1. Reviving Melody
 1. Reviving Vapors
 1. Revoke Existence
+1. Revoke Privileges
 1. Revolutionary Rebuff
 1. Reward the Faithful
 1. Rewards of Diversity
@@ -9495,6 +9619,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Ridge Rannet
 1. Ridged Kusite
 1. Ridgeline Rager
+1. Ridgescale Tusker
 1. Ridgetop Raptor
 1. Riding Red Hare
 1. Riding the Dilu Horse
@@ -9560,6 +9685,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Rishadan Footpad
 1. Rishadan Pawnshop
 1. Rishadan Port
+1. Rishkar's Expertise
+1. Rishkar, Peema Renegade
 1. Rising Miasma
 1. Rising Waters
 1. Rite of Consumption
@@ -9613,6 +9740,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Rofellos, Llanowar Emissary
 1. Rogue Elephant
 1. Rogue Kavu
+1. Rogue Refiner
 1. Rogue Skycaptain
 1. Rogue's Gloves
 1. Rogue's Passage
@@ -9767,7 +9895,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Rysorian Badger
 1. Ryusei, the Falling Star
 
-## S (1920)
+## S (1939)
 1. Saber Ants
 1. Saberclaw Golem
 1. Sabertooth Alley Cat
@@ -9832,6 +9960,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Salvage
 1. Salvage Drone
 1. Salvage Scout
+1. Salvage Scuttler
 1. Salvage Slasher
 1. Salvage Titan
 1. Salvaging Station
@@ -10034,10 +10163,12 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Scragnoth
 1. Scrap
 1. Scrap Mastery
+1. Scrap Trawler
 1. Scrapbasket
 1. Scrapdiver Serpent
 1. Scrapheap
 1. Scrapheap Scrounger
+1. Scrapper Champion
 1. Scrapskin Drake
 1. Scrapyard Mongrel
 1. Scrapyard Salvo
@@ -10062,6 +10193,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Scroll of the Masters
 1. Scrounge
 1. Scrounged Scythe
+1. Scrounging Bandar
 1. Scrubland
 1. Scryb Ranger
 1. Scryb Sprites
@@ -10134,6 +10266,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Second Sunrise
 1. Second Thoughts
 1. Second Wind
+1. Secret Salvage
 1. Secretkeeper
 1. Secrets of the Dead
 1. Secure the Wastes
@@ -10276,6 +10409,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Servant of the Conduit
 1. Servant of the Scale
 1. Servo Exhibition
+1. Servo Schematic
 1. Seshiro the Anointed
 1. Set Adrift
 1. Setessan Battle Priest
@@ -10376,6 +10510,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Shield of the Ages
 1. Shield of the Oversoul
 1. Shield of the Righteous
+1. Shielded Aether Thief
 1. Shielded Passage
 1. Shielded by Faith
 1. Shieldhide Dragon
@@ -10402,6 +10537,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Shinewend
 1. Shinka Gatekeeper
 1. Shinka, the Bloodsoaked Keep
+1. Shipwreck Moray
 1. Shipwreck Singer
 1. Shisato, Whispering Hunter
 1. Shiv's Embrace
@@ -10487,6 +10623,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Sidisi, Undead Vizier
 1. Siege Dragon
 1. Siege Mastodon
+1. Siege Modification
 1. Siege Rhino
 1. Siege Wurm
 1. Siege-Gang Commander
@@ -10535,6 +10672,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Silkenfist Fighter
 1. Silkenfist Order
 1. Silklash Spider
+1. Silkweaver Elite
 1. Silkwing Scout
 1. Silkwrap
 1. Silt Crawler
@@ -10705,6 +10843,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Skyrider Trainee
 1. Skyscribing
 1. Skyshaper
+1. Skyship Plunderer
 1. Skyship Stalker
 1. Skyship Weatherlight
 1. Skyshooter
@@ -10801,6 +10940,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Slum Reaper
 1. Slumbering Dragon
 1. Slumbering Tora
+1. Sly Requisitioner
 1. Smallpox
 1. Smash
 1. Smash to Smithereens
@@ -10875,6 +11015,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Soldier of Fortune
 1. Soldier of the Pantheon
 1. Solemn Offering
+1. Solemn Recruit
 1. Solemn Simulacrum
 1. Solfatara
 1. Solidarity
@@ -11031,6 +11172,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Spectral Shepherd
 1. Spectral Shield
 1. Spectral Sliver
+1. Speedway Fanatic
 1. Spell Blast
 1. Spell Burst
 1. Spell Contortion
@@ -11107,8 +11249,10 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Spire Golem
 1. Spire Monitor
 1. Spire Owl
+1. Spire Patrol
 1. Spire Serpent
 1. Spire Tracer
+1. Spire of Industry
 1. Spirebluff Canal
 1. Spireside Infiltrator
 1. Spirespine
@@ -11208,6 +11352,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Squirrel Mob
 1. Squirrel Nest
 1. Squirrel Wrangler
+1. Sram's Expertise
+1. Sram, Senior Edificer
 1. Stab Wound
 1. Stabbing Pain
 1. Stabwhisker the Odious
@@ -11618,6 +11764,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Swat
 1. Sway of Illusion
 1. Sway of the Stars
+1. Sweatworks Brawler
 1. Sweep Away
 1. Swell of Courage
 1. Swell of Growth
@@ -11689,7 +11836,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Syphon Soul
 1. Szadek, Lord of Secrets
 
-## T (804)
+## T (812)
 1. Tablet of Epityr
 1. Tahngarth's Rage
 1. Tahngarth, Talruum Hero
@@ -11715,6 +11862,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Take Inventory
 1. Take Possession
 1. Take Up Arms
+1. Take into Custody
 1. Takeno's Cavalry
 1. Takenuma Bleeder
 1. Talara's Bane
@@ -11918,10 +12066,14 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Tetsuo Umezawa
 1. Teysa, Envoy of Ghosts
 1. Teysa, Orzhov Scion
+1. Tezzeret the Schemer
 1. Tezzeret the Seeker
 1. Tezzeret's Ambition
 1. Tezzeret's Gambit
+1. Tezzeret's Simulacrum
+1. Tezzeret's Touch
 1. Tezzeret, Agent of Bolas
+1. Tezzeret, Master of Metal
 1. Thada Adel, Acquisitor
 1. Thalakos Deceiver
 1. Thalakos Dreamsower
@@ -11987,6 +12139,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Thirsting Axe
 1. Thistledown Duo
 1. Thistledown Liege
+1. Thopter Arrest
 1. Thopter Assembly
 1. Thopter Engineer
 1. Thopter Foundry
@@ -12350,6 +12503,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Treasure Cruise
 1. Treasure Hunt
 1. Treasure Hunter
+1. Treasure Keeper
 1. Treasure Mage
 1. Treasure Trove
 1. Treasured Find
@@ -12423,6 +12577,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Trolls of Tel-Jilad
 1. Tromp the Domains
 1. Trophy Hunter
+1. Trophy Mage
 1. Tropical Island
 1. Tropical Storm
 1. Trostani's Judgment
@@ -12495,7 +12650,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Tyrant's Machine
 1. Tyrranax
 
-## U (179)
+## U (182)
 1. Ubul Sar Gatekeepers
 1. Ugin's Construct
 1. Ugin's Insight
@@ -12533,6 +12688,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Umezawa's Jitte
 1. Unbender Tine
 1. Unbreathing Horde
+1. Unbridled Growth
 1. Unburden
 1. Unburial Rites
 1. Uncaged Fury
@@ -12590,6 +12746,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Unimpeded Trespasser
 1. Uninvited Geist
 1. Unity of Purpose
+1. Universal Solvent
 1. Unknown Shores
 1. Unlicensed Disintegration
 1. Unlikely Alliance
@@ -12619,6 +12776,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Untamed Hunger
 1. Untamed Might
 1. Untamed Wilds
+1. Untethered Express
 1. Unwilling Recruit
 1. Unwinding Clock
 1. Unworthy Dead
@@ -12676,7 +12834,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Utvara Scalper
 1. Uyo, Silent Prophet
 
-## V (380)
+## V (383)
 1. Vaevictis Asmadi
 1. Vagrant Plowbeasts
 1. Valakut Fireboar
@@ -12780,6 +12938,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Vengeful Dead
 1. Vengeful Firebrand
 1. Vengeful Pharaoh
+1. Vengeful Rebel
 1. Vengeful Vampire
 1. Vengevine
 1. Venom
@@ -12793,6 +12952,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Venser, the Sojourner
 1. Vent Sentinel
 1. Ventifact Bottle
+1. Verdant Automaton
 1. Verdant Catacombs
 1. Verdant Eidolon
 1. Verdant Embrace
@@ -12826,6 +12986,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Veteran Cathar
 1. Veteran Cavalier
 1. Veteran Explorer
+1. Veteran Motorist
 1. Veteran Swordsmith
 1. Veteran Warleader
 1. Veteran of the Depths
@@ -13058,7 +13219,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Vulturous Aven
 1. Vulturous Zombie
 
-## W (532)
+## W (538)
 1. Wail of the Nim
 1. Wailing Ghoul
 1. Waiting in the Weeds
@@ -13075,6 +13236,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Walker of the Wastes
 1. Walking Archive
 1. Walking Atlas
+1. Walking Ballista
 1. Walking Corpse
 1. Walking Dead
 1. Walking Desecration
@@ -13213,6 +13375,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Wastes
 1. Watchdog
 1. Watcher Sliver
+1. Watchful Automaton
 1. Watchwing Scarecrow
 1. Watchwolf
 1. Water Elemental
@@ -13272,6 +13435,8 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Weirded Vampire
 1. Weirding Shaman
 1. Weirding Wood
+1. Welder Automaton
+1. Weldfast Engineer
 1. Weldfast Monitor
 1. Weldfast Wingsmith
 1. Welding Jar
@@ -13402,6 +13567,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Wind Shear
 1. Wind Spirit
 1. Wind Zendikon
+1. Wind-Kin Raiders
 1. Wind-Scarred Crag
 1. Windborn Muse
 1. Windborne Charge
@@ -13560,6 +13726,7 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Worthy Cause
 1. Wound Reflection
 1. Wrack with Madness
+1. Wrangle
 1. Wrap in Flames
 1. Wrap in Vigor
 1. Wrath of God
@@ -13606,7 +13773,9 @@ There are a total of 13673 cards supported in this release (tokens are excluded,
 1. Xira Arien
 1. Xun Yu, Wei Advisor
 
-## Y (45)
+## Y (47)
+1. Yahenni's Expertise
+1. Yahenni, Undying Partisan
 1. Yamabushi's Flame
 1. Yamabushi's Storm
 1. Yavimaya Ancients
