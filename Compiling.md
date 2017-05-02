@@ -153,7 +153,7 @@ the "wagic.prx" and "data.psp" back to the "projects/mtg/" folder, overriding an
 
 That should be doable with g++ but the make need to be changed and I don’t know how to do that.
 
-## Compiling for Android
+## Compiling for Android (SDK Tools, Revision before 25.3.0)
 
 These instructions are command-line compiling on Linux for Android, but will also work on Windows using the appropriate command-line format.
 
