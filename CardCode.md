@@ -116,7 +116,7 @@ id=174908
 ```
 
 **Usage:** To keep ids unique, it's best (for Magic cards) to use the id referenced at the Gatherer site. For example:
-http://ww2.wizards.com/gatherer/CardDetails.aspx?&id=49  (Bad Moon alpha), the id is 49, as you can see from the number at the end of the URL.
+http://www.wizards.com/gatherer/CardDetails.aspx?&id=49  (Bad Moon alpha), the id is 49, as you can see from the number at the end of the URL.
 
 For your own sets, try to choose an id range that no other sets use. Official sets use ids between 1 and about 250,000, so for your own sets, we suggest using values between 1,000,000 (one million) and 2,000,000,000 (two billion).
 
