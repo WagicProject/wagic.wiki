@@ -151,7 +151,7 @@ Additional valid values:
 - `{E}/{E(target|zone)}` _(Exiles something)_
 - `{H}/{H(target|zone)}` _(Returns something to your hand)_
 - `{i}` _(For Snow costs. Any mana produced by snow permanents can be used)_
-- `{L}` _(life loss)_
+- `{L:number}` _(life loss)_
 - `{M}` _(Puts a card from the top of you library)_
 - `{s2l}` _(put   * target|whereever  *  on top of your library)_
 - `{s2g}` _(put   * target|whereever  *  on graveyard)_ (useful for cards that moves from exile to graveyard)
@@ -560,7 +560,7 @@ If an auto rule has a cost, then this denotes an activated ability of this card.
 - `{Q}` _(Untap as a cost)_
 - `{discard(target|zone)}` _targeted discard cost
 Note: 
-You have to type in one `{L}` for each single point of life to pay for the autoline's activation (see "Examples"). The same is true for `{D}` and `{M}`.
+You have to type in one `{D}` and `{M}` for each of the autoline's activation (see "Examples").
 
 - `{s2l}` _(put   * target|whereever  *  on top of your library as additional casting/activation cost)_
 - `{l2e}` _(Exiles the top card of you library as additional casting/activation cost.Card example:Arc-Slogger)_
@@ -572,7 +572,7 @@ You have to type in one `{L}` for each single point of life to pay for the autol
 - `{1}{S(goblin|mybattlefield)}:` - _(pay 1 mana and sacrifice a goblin you control)_
 - `{S(  `*` |myhand)}:` - _(choose and discard a card - discarding is technically very similar to "sacrificing from the hand")_ (??)
 - `{0}:` - _(This ability can be activated without any cost, but it needs to be activated, it does not fire automatically or continuously)_
-- `{L}{L}{L}{B}{S(creature|mybattlefield)}:` - _(pay 3 life, 1 black mana and sacrifice a creature you control)_
+- `{L:3}{B}{S(creature|mybattlefield)}:` - _(pay 3 life, 1 black mana and sacrifice a creature you control)_
 - `{E(  * |mygraveyard)}{T}:` - _(exile a card from your graveyard and tap this card)_
 - `{T(elf|mybattlefield)}{T(elf|mybattlefield)}:` - _(tap 2 elves you control)_
 As you can see, there are no limitations in combining the different auto costs.
