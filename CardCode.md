@@ -552,7 +552,7 @@ If an auto rule has a cost, then this denotes an activated ability of this card.
 *  one sacrifice, which can be specified either as `{S}` (for "sacrifice this permanent"), or `{S([target])}`, where target is anything that could be represented in a [target](#target) key. 
 - `{E}/{E(target|zone)}` _(Exiles something as additional casting/activation cost)_
 - `{H}/{H(target|zone)}` _(Returns something to your hand as additional casting/activation cost)_
-- `{L}` _(life loss as additional casting/activation cost,correct usage must be {L:1}, only {L} causes bugs)_
+- `{L:number}` _(life loss as additional casting/activation cost,correct use must be {L:1} for 1 life, only {L} causes bugs)_
 - `{L:number}` _(specific life loss as additional casting/activation cost)_
 - `{D}` _(Discarding a random card as additional casting/activation cost)_
 - `{M}` _(Puts a card from the top of you library as additional casting/activation cost)_
