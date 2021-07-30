@@ -503,7 +503,7 @@ All this sounds pretty complex, but it's not. Let's see some working examples:
 |  `* graveyard` | (any card in any graveyard) |
 | `creature,player` | (any creature or player in play) |
 | `mountains` | (one or more mountains in play) |
-| `artifact,enchantment|mygraveyard` | (any artifact or enchantment in your graveyard) |
+| `artifact,enchantment mygraveyard` | (any artifact or enchantment in your graveyard) |
 | `creature[-black;-artifact]` | _(any non black, non artifact creature in play (that's what actually used for Terror)_ |
 |  `* stack` | _(any spell on the stack)_ |
 
