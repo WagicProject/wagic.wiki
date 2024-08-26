@@ -164,7 +164,7 @@ Additional valid values:
 - `mana={U}{WB}`   _(1 blue mana, and one mana which can be either white or black)_
 - `mana={2R}{2R}{2R}`   _(3 red mana, but each one of those could also be paid by 2 mana of any other colors)_
 
-**Limitation:** While it is possible in kicker costs (see [kicker (cost)](#kicker_cost) for these), alternate costs, buyback or flashback costs, it is currently not possible to specify any additional or alternative costs (like sacrificing or tapping cards) in the mana= line. Some kinds of additional costs can be snuck in by other means, see [cost of activated abilities](#auto cost).
+It is possible to specify any additional or alternative costs (like sacrificing or tapping cards) in the mana= line. Some kinds of additional costs can be snuck in by other means, see [cost of activated abilities](#auto cost).
 
 <a name="kicker_cost"/>
 # kicker (cost)
