@@ -313,6 +313,7 @@ The following abilities are supported:
 - `forestwalk` / `islandwalk` / `mountainwalk` / `plainswalk` / `swampwalk`
 - `frozen` *(card/target will not untap on its controllers next untap phase. Card example:Tangle)_
 - `haste`
+- `hexproof` *(cannot be targeted by spells or abilities that the opponent controls)*
 - `horsemanship`
 - `indestructible`
 - `infect`
@@ -328,7 +329,7 @@ The following abilities are supported:
 - `nolifegainopponent` *(opponent cannot gain life)*
 - `nomaxhand` *(controller has no maximum max hand)*
 - `nolegend` *(legendary supertypes are not limited)*
-- `opponentshroud` *(cannot be targeted by spells or abilities that the opponent controls)*
+- <strike>`opponentshroud`</strike> replaced by hexproof
 - `persist`
 - `phantom` *(prevents damage and remove one +1/+1 counter. Card examples:Phantom Centaur,Phantom Nishoba)*
 - `playershroud` *???*
