@@ -3,7 +3,7 @@
 
 # Create your own cards!
 
-**This is an explanation on how to add your own cards to Wagic. Please try to create your own sets and share them with everyone! If you have questions, feel free to ask them in our [Cards/Sets creation forum](http://wololo.net/forum/viewforum.php?f=8).**
+**This is an explanation on how to add your own cards to Wagic. Please try to create your own sets and share them with everyone! If you have questions, feel free to ask them in our [Discord](https://discord.com/channels/575377000978710562/575377966088060930).**
 
 Information in <font color="#008000">green writing</font> pertains only to the SVN version of Wagic, these features have been added *after* the latest release version.
 
