@@ -5,11 +5,7 @@
 
 **This is an explanation on how to add your own cards to Wagic. Please try to create your own sets and share them with everyone! If you have questions, feel free to ask them in our [Discord](https://discord.com/channels/575377000978710562/575377966088060930).**
 
-Information in <font color="#008000">green writing</font> pertains only to the SVN version of Wagic, these features have been added *after* the latest release version.
-
-Information is current as of 10/22/2015(WIP).
-
-This is a work in progress. Please report any errors, ambiguities, or incomprehensible passages to our forum. Some statements in this document still require checking, these have been marked with (??).
+This is a work in progress. Please report any errors, ambiguities, or incomprehensible passages to our Discord. Some statements in this document still require checking, these have been marked with (??).
 
 # File structure
 
