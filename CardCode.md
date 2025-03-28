@@ -210,7 +210,12 @@ auto=life:1 controller
 color=red
 ```
 
-**Limitation:** You can only set one color this way. It is not possible to specify several different colors.
+It is possible to specify several different colors.
+
+**Example:** 
+```
+color=white,red,green
+```
 
 <a name="type"/>
 # type
@@ -235,7 +240,7 @@ color=red
 - `subtype=human wizard ally`
 - `subtype=aura`
 
-**Usage:** Just as [[#type|type]]([#mana|mana]])s, you can specify a list of several subtypes.
+**Usage:** Just as [type](#type), you can specify a list of several subtypes.
 
 <a name="power"/>
 # power
@@ -484,8 +489,6 @@ These prefixes are always seen from the perspective of the player who controls t
 
 **Limitations:**
 - Anything that allows a player to look into a library will cause the library to be shuffled after the effect has resolved.
-
-- Some zones are not supported by the interface (although the engine can handle them). For example, the `exile` zone cannot be displayed at all, although the engine can address it and move cards to it.
 
 - `mybattlefield` really means "the zone formed by all permanents on the battlefield which I control". It does *not* mean "my half of the duel screen". This is important for auras cast on opponent creatures: these are displayed in their opponent's half of the screen, but nevertheless belong to their controller's `battlefield`.
 
@@ -1228,7 +1231,7 @@ The alias= key has led to confusion and may be removed from the parser in the fu
 
 # Final Words
 
-Now, the best piece of advice we can give you is to look at the existing primitives and get inspiration from there. If you have question or run into problems, ask for help in our [Cards/Sets creation forum](http://wololo.net/forum/viewforum.php?f=8).
+Now, the best piece of advice we can give you is to look at the existing primitives and get inspiration from there. If you have question or run into problems, ask for help in our [Discord](https://discord.com/channels/575377000978710562/575377966088060930).
 
 If you're planning to code many cards, then you will appreciate a comfortable way of testing their functions. Check the [Suite Reference]]([Wagic/TestSuite|Test) for that.
 
